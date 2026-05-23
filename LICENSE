@@ -1,0 +1,64 @@
+Covely Source-Available License v0.3
+
+Copyright (c) 2026 Covely and contributors
+
+Permission is granted to any person obtaining a copy of the software contained in this public repository (the “Software”) to use, copy, and modify the Software solely for Local Use, subject to the terms below.
+
+1. Definitions
+
+1.1. “Software” means the Covely Core source code contained in this public repository.
+
+1.2. “Local Use” means running the Software on systems controlled by you for personal or internal business use, without offering the Software or any modified version of it to third parties as a hosted, managed, or network-accessible service.
+
+2. Grant of Rights
+
+Subject to the terms of this license, Covely grants you a limited, non-exclusive, non-transferable, revocable license to:
+
+- view the source code;
+- copy the Software for Local Use;
+- modify the Software for Local Use;
+- run the Software locally;
+- create private derivative works for your own internal use.
+
+3. Restrictions
+
+You may not:
+
+- offer the Software, or any modified version of it, as a hosted service, SaaS, API, managed service, or any other network-accessible service to third parties;
+- commercially redistribute the Software without prior written permission from Covely;
+- publish or distribute modified versions of the Software without prior written permission from Covely;
+- remove or obscure copyright, license, or attribution notices;
+- use Covely trademarks, logos, or branding without permission;
+- use the Software to build a competing product or service intended to replace Covely’s paid offerings.
+
+4. Excluded Components
+
+This license applies only to the Software in this public repository. Paid components, licensing and entitlement systems, encryption-related code, hosted services, private infrastructure, trademarks, logos, and brand assets are not included in this repository and are not licensed under this license.
+
+5. Contributions
+
+Covely is not currently seeking external contributions. If you submit patches, pull requests, bug fixes, or other contributions, Covely may accept or reject them at its sole discretion. Submission of a contribution does not grant any additional rights except as expressly agreed in writing.
+
+6. Internal Sharing
+
+You may share unmodified copies of the Software within your organization for Local Use only, provided this license and all copyright notices remain intact.
+
+7. No Warranty
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+8. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL COVELY OR ITS CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+9. Termination
+
+This license is automatically terminated if you breach any term of this license. Upon termination, you must stop using and distributing the Software and delete all copies in your possession or control, except where prohibited by law.
+
+10. Reservation of Rights
+
+All rights not expressly granted are reserved by Covely.
+
+11. Governing Law
+
+This license shall be governed by the laws of Queensland, Australia, unless Covely specifies otherwise in writing.

@@ -1,0 +1,11 @@
+[package]
+name = "core-rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-sql = { version = "2.4.0", features = ["sqlite"] }
+
+[target.'cfg(any(target_os = "macos", target_os = "windows", target_os = "ios", target_os = "android"))'.dependencies]
+robius-authentication = "0.1.1"

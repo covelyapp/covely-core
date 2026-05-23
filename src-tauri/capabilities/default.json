@@ -1,0 +1,34 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "opener:default",
+    "sql:default",
+    "sql:allow-execute",
+    "fs:allow-app-read-recursive",
+    "fs:allow-app-write-recursive",
+    "fs:allow-exists",
+    "fs:allow-write-file",
+    "fs:allow-copy-file",
+    "dialog:default",
+    "http:default",
+    "os:default",
+    "iap:default",
+    "iap:allow-get-products",
+    "iap:allow-purchase",
+    "iap:allow-restore-purchases",
+    "notification:default",
+    {
+      "identifier": "http:allow-fetch",
+      "allow": [
+        "https://query1.finance.yahoo.com/v8/finance/chart/*",
+        "http://localhost:3001/*"
+      ]
+    }
+  ]
+}

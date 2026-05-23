@@ -1,0 +1,1148 @@
+{
+  "nav": {
+    "dashboard": "控制台",
+    "accounts": "账户",
+    "transactions": "交易明细",
+    "budgets": "预算管理",
+    "wealth": "资产管理",
+    "reports": "报表分析",
+    "recurring": "周期性付款",
+    "settings": "系统设置",
+    "help": "帮助与支持"
+  },
+  "recurring": {
+    "title": "周期性付款",
+    "subtitle": "管理您的订阅、账单和自动储蓄。",
+    "patterns_tab": "有效订阅",
+    "calendar_tab": "日历",
+    "discovery_tab": "发现智能",
+    "discovery_hint": "我们扫描了您的历史记录，发现了 {count} 笔潜在的周期性付款。",
+    "empty_patterns": "尚未设置有效的周期性模式。",
+    "empty_discovery": "尚未检测到新模式。请尝试导入更多历史记录。",
+    "upcoming_bills": "即将到来的账单",
+    "due_soon": "即将到期",
+    "overdue": "已逾期",
+    "due_in_days": "{count} 天后到期",
+    "due_today": "今天到期",
+    "confidence_score": "{pct}% 匹配置信度",
+    "approve_btn": "确认订阅",
+    "ignore_btn": "忽略",
+    "frequencies": {
+      "weekly": "每周",
+      "biweekly": "每两周",
+      "monthly": "每月",
+      "quarterly": "每季度",
+      "annual": "每年"
+    },
+    "form": {
+      "payee": "收款人名称",
+      "amount": "典型金额",
+      "frequency": "频率",
+      "next_date": "下次截止日期",
+      "is_active": "活跃",
+      "save": "保存模式",
+      "delete": "停止追踪"
+    }
+  },
+  "header": {
+    "good_morning": "早上好",
+    "good_afternoon": "下午好",
+    "good_evening": "晚上好",
+    "greeting_subtitle": "这是您今天的财务状况概览。",
+    "new_btn": "新建",
+    "new_transaction": "新交易",
+    "new_account": "新账户",
+    "import_data": "导入数据"
+  },
+  "dashboard": {
+    "title": "控制台",
+    "net_worth": "净资产",
+    "total_assets": "总资产",
+    "total_liabilities": "总负债",
+    "cash_flow": "现金流",
+    "recent_transactions": "最近交易",
+    "net_worth_history": "净资产历史",
+    "net_worth_history_hint": "导入更多数据以查看随时间变化的趋势",
+    "loading_metrics": "正在加载指标...",
+    "view_all": "查看全部",
+    "ai_insights": "AI 洞察",
+    "demo_mode_alert": "演示模式：您正在使用示例数据探索 Covely。准备好追踪您的真实财务状况了吗？",
+    "clear_demo_btn": "清除演示数据并重新开始",
+    "clear_demo_failed": "清除演示数据失败：{error}",
+    "history_rebuilt": "历史记录已重建！更新了 {count} 个周快照。",
+    "history_rebuild_failed": "刷新历史记录失败：{error}",
+    "refresh_history_tooltip": "从交易记录重新计算历史",
+    "spending_breakdown": "支出细目",
+    "edit_transaction": "编辑交易",
+    "allocation_detail": "分配详情",
+    "kpi": {
+      "no_change": "— 无变化",
+      "liabilities_growing": "↑ 负债增加",
+      "liabilities_reducing": "↓ 负债减少",
+      "up_from_last": "↑ 较上期增长",
+      "down_from_last": "↓ 较上期下降",
+      "vs_last_period": "较上期"
+    },
+    "allocation": {
+      "title": "资产分配",
+      "subtitle": "当前资产按类型分布",
+      "empty": "暂无资产余额可显示",
+      "of_total": "占总资产的 {pct}%"
+    },
+    "spending": {
+      "title": "支出分类",
+      "subtitle": "过去 30 天的支出分布",
+      "empty": "过去 30 天内暂无支出",
+      "last_30_days": "最近 30 天",
+      "of_spending": "占支出的 {pct}%",
+      "uncategorised": "未分类"
+    },
+    "ranges": {
+      "1m": "1个月",
+      "3m": "3个月",
+      "6m": "6个月",
+      "1y": "1年",
+      "all": "全部"
+    },
+    "insights": {
+      "negative_balance": "⚠️ {name} 余额为负 — 请检查是否存在未对账的交易。",
+      "nw_up": "✅ 净资产自上个月以来有所增长。",
+      "nw_down": "📉 净资产自上个月以来有所下降 — 请审视支出情况。",
+      "nw_flat": "📊 净资产保持稳定。导入更多交易以查看趋势。",
+      "high_debt": "💳 您有 {count} 个负债账户超过 {amount} — 请追踪还款进度。",
+      "healthy_debt": "ℹ️ 未检测到高余额负债账户。"
+    },
+    "snapshots": {
+      "title": "净资产快照",
+      "take_btn": "📸 记录今日快照",
+      "empty": "暂无快照。点击“记录今日快照”开始追踪。",
+      "success_saved": "已保存 {date} 的快照",
+      "delete_confirm": "永久删除此快照？",
+      "delete_btn": "删除",
+      "columns": {
+        "date": "日期",
+        "assets": "资产",
+        "liabilities": "负债",
+        "net_worth": "净资产"
+      }
+    },
+    "health": {
+      "title": "财务健康",
+      "liquidity": "流动性",
+      "liquidity_desc": "紧急备用金：您当前的流动资产可以覆盖多少个月的平均支出。（良好：6+，正常：3+，需注意：< 1.5）",
+      "liquidity_value": "{count} 个月",
+      "savings": "储蓄率",
+      "savings_desc": "支付所有支出和债务后的月收入百分比。（良好：20%+，正常：10%+，需注意：< 0%）",
+      "savings_value": "{pct}%",
+      "dti": "债务收入比",
+      "dti_desc": "月收入用于偿还债务的百分比。（良好：< 30%，正常：< 36%，需注意：> 43%）",
+      "dti_value": "{pct}%",
+      "risk": "风险资产",
+      "risk_desc": "高波动性账户（投资 + 加密货币）占总资产的百分比。（良好：20-70%，正常：< 20%）",
+      "risk_value": "{pct}%",
+      "ratings": {
+        "good": "良好",
+        "okay": "正常",
+        "to_improve": "需改进",
+        "bad": "需注意"
+      }
+    }
+  },
+  "accounts": {
+    "title": "账户管理",
+    "add_account": "添加账户",
+    "view_import_history": "查看导入历史",
+    "edit_account": "编辑账户",
+    "new_account": "新账户",
+    "audit_results": "账户审计结果",
+    "audit_desc": "此计算按时间顺序回放所有交易，以重建原始历史账簿。",
+    "txn_count": "交易数量",
+    "date_range": "日期范围",
+    "start_balance": "起始余额",
+    "end_balance": "计算出的期末余额",
+    "audit_failed": "审计失败",
+    "show_archived": "显示已归档",
+    "columns": {
+      "name": "名称",
+      "type": "类型",
+      "classification": "分类",
+      "txns": "交易数",
+      "balance": "当前余额",
+      "actions": "操作"
+    },
+    "actions": {
+      "view": "查看",
+      "edit": "编辑",
+      "txns": "明细",
+      "import": "导入",
+      "audit": "审计",
+      "archive": "归档",
+      "unarchive": "取消归档"
+    },
+    "types": {
+      "checking": "活期/支票",
+      "savings": "储蓄",
+      "credit_card": "信用卡",
+      "loan": "贷款",
+      "investment": "投资",
+      "property": "房产",
+      "cash": "现金",
+      "crypto": "加密货币",
+      "vehicle": "车辆",
+      "other": "其他"
+    },
+    "classifications": {
+      "asset": "资产",
+      "liability": "负债"
+    },
+    "form": {
+      "acc_name": "账户名称",
+      "acc_name_placeholder": "例如：日常储蓄",
+      "opening_balance": "开户余额",
+      "opening_date": "余额日期",
+      "institution": "金融机构",
+      "institution_placeholder": "例如：招商银行",
+      "notes": "备注",
+      "notes_placeholder": "可选备注...",
+      "loan_details": "贷款详情",
+      "interest_rate": "利率 (%)",
+      "rate_type": "利率类型",
+      "fixed": "固定",
+      "variable": "浮动",
+      "term": "期限 (月)",
+      "term_placeholder": "例如：360",
+      "original_balance": "原始贷款总额",
+      "original_balance_placeholder": "留空则自动检测",
+      "save_changes": "保存更改"
+    },
+    "detail": {
+      "back": "返回账户列表",
+      "archived": "已归档",
+      "market_value": "总市值",
+      "current_balance": "当前余额",
+      "opening_balance": "开户余额",
+      "as_of": "截至",
+      "interest_rate": "利率",
+      "fixed_short": "固",
+      "var_short": "浮",
+      "term_remaining": "剩余期限",
+      "est_payment": "预计月供",
+      "recent_txns": "最近交易",
+      "no_txns": "未发现交易记录。"
+    },
+    "validation": {
+      "name_req": "账户名称是必填项",
+      "name_len": "名称必须在 1 到 100 个字符之间",
+      "type_req": "请选择账户类型",
+      "class_req": "请选择分类",
+      "currency_req": "币种代码是必填项",
+      "currency_format": "必须是 3 位币种代码 (如 CNY)",
+      "balance_req": "开户余额是必填项"
+    }
+  },
+  "transactions": {
+    "title": "交易明细",
+    "add_transaction": "添加交易",
+    "transfer_funds": "转账",
+    "edit_transaction": "编辑交易",
+    "new_transaction": "新交易",
+    "edit_investment": "编辑投资交易",
+    "create_rule": "创建自动化规则",
+    "stats": {
+      "total_count": "交易总数",
+      "uncategorised": "未分类",
+      "income": "收入",
+      "expense": "支出",
+      "loan_payment": "贷款还款",
+      "transfer": "转账",
+      "adjustment": "余额调整",
+      "transfer_in": "转入",
+      "transfer_out": "转出"
+    },
+    "filters": {
+      "all_categories": "所有分类",
+      "uncategorised_only": "仅未分类",
+      "all_accounts": "所有账户",
+      "search_placeholder": "搜索描述或商户...",
+      "loading": "加载中..."
+    },
+    "actions": {
+      "mark_transfer": "标记为转账",
+      "create_rule": "创建规则",
+      "delete_confirm_title": "确认删除",
+      "delete_confirm_desc": "您确定要删除此交易吗？",
+      "convert_transfer_title": "转换为转账",
+      "convert_transfer_desc": "为金额为 {amount} 的交易选择另一个涉及的账户：",
+      "select_account": "选择账户",
+      "convert": "转换",
+      "convert_success": "交易已转换为转账",
+      "bulk_apply": "应用到全部",
+      "clear_category": "清除分类 (设为未分类)",
+      "select_category": "选择分类",
+      "items_selected": "已选择 {count} 项",
+      "item_selected": "已选择 {count} 项",
+      "save_changes": "保存更改",
+      "confirm_transfer": "确认转账"
+    },
+    "columns": {
+      "date": "日期",
+      "account": "账户",
+      "description": "描述",
+      "category": "分类",
+      "type": "类型",
+      "status": "状态",
+      "amount": "金额",
+      "actions": "操作"
+    },
+    "types": {
+      "transfer_in": "内部转入",
+      "transfer_out": "内部转出",
+      "wealth": "资产交易",
+      "unknown": "未知"
+    },
+    "status": {
+      "posted": "已入账",
+      "pending": "处理中",
+      "reconciled": "已对账",
+      "void": "作废"
+    },
+    "form": {
+      "acc_placeholder": "选择账户",
+      "desc_placeholder": "例如：超市买菜",
+      "merchant_placeholder": "例如：沃尔玛",
+      "tags": "标签",
+      "tags_placeholder": "按回车添加标签...",
+      "notes_placeholder": "可选备注...",
+      "from_acc": "支付账户",
+      "to_acc": "接收账户",
+      "source_placeholder": "选择付款账户...",
+      "dest_placeholder": "选择收款账户...",
+      "transfer_desc_placeholder": "例如：每月的定期储蓄",
+      "transfer_optional_hint": "留空将使此转账保持未匹配状态。选择账户将自动在目标账户中创建对应的转账交易。",
+      "jump_hint": "跳转到关联账户中的此交易"
+    },
+    "import": {
+      "csv_title": "从 CSV 导入交易",
+      "qif_title": "从 QIF 导入交易",
+      "ofx_title": "从 OFX 导入交易",
+      "setup": "设置",
+      "mapping": "字段映射",
+      "preview": "预览并确认",
+      "load_template": "加载已保存的模板",
+      "select_template": "选择模板",
+      "apply_template": "应用模板设置",
+      "target_acc": "目标账户",
+      "csv_file": "CSV 文件",
+      "qif_file": "QIF 文件",
+      "ofx_file": "OFX 文件",
+      "header_row": "包含表头",
+      "delimiter": "分隔符",
+      "date_format": "日期格式",
+      "amt_format": "金额格式",
+      "select_file": "选择文件",
+      "select_qif": "选择 QIF 文件",
+      "select_ofx": "选择 OFX 文件",
+      "mapping_desc": "将必填字段与 CSV 中的列进行匹配。",
+      "ofx_desc": "OFX 是一种高度结构化的格式。应用将自动处理日期、金额和唯一的交易标识符。",
+      "debit_label": "支出 (借方)",
+      "credit_label": "收入 (贷方)",
+      "ext_id": "外部 ID (可选)",
+      "save_as_template": "将映射保存为模板",
+      "preview_data": "预览数据",
+      "save_template_title": "保存导入模板",
+      "template_name_placeholder": "例如：某银行 CSV 格式",
+      "template_desc": "保存当前的分隔符、日期/金额格式和列映射，以便将来使用。",
+      "save_template_btn": "保存模板",
+      "total": "总计",
+      "valid": "有效",
+      "invalid": "无效",
+      "fuzzy_dupes": "模糊重复",
+      "exact_dupes": "完全重复",
+      "dupe": "重复",
+      "dupes": "重复",
+      "import_rows": "导入 {count} 行",
+      "preview_limit_note": "* 最多显示 50 行预览。无效和重复行将被跳过。",
+      "exact_dupe_tag": "完全重复",
+      "fuzzy_dupe_tag": "模糊重复",
+      "include_checkbox": "包含？",
+      "error_tag": "错误",
+      "valid_tag": "有效",
+      "assigned_tag": "已分配",
+      "status_col": "状态",
+      "errors_col": "错误信息",
+      "payee_memo": "收款人 / 备注",
+      "ext_id_col": "外部 ID (FITID)",
+      "validation": {
+        "file_type_err": "请选择有效的 CSV 文件 (.csv)",
+        "qif_type_err": "请选择有效的 QIF 文件 (.qif)",
+        "ofx_type_err": "请选择有效的 OFX 文件 (.ofx)",
+        "acc_req": "请选择账户。",
+        "file_req": "请选择 CSV 文件。",
+        "qif_req": "请上传 QIF 文件。",
+        "ofx_req": "请上传 OFX 文件。",
+        "parse_err": "解析 CSV 失败：{error}",
+        "empty_err": "文件内容为空。",
+        "date_map_req": "日期列映射是必填项。",
+        "desc_map_req": "描述列映射是必填项。",
+        "amt_map_req": "金额列映射是必填项。",
+        "debit_credit_req": "支出或收入列中至少需要映射一个。",
+        "template_save_err": "保存模板失败：{error}"
+      }
+    },
+    "import_review": {
+      "title": "导入后审核",
+      "suggested_transfers": "建议转账 ({count})",
+      "suggested_transfers_desc": "这些导入的交易与在其他账户中已存在的交易相匹配。连接它们将使它们合并为一个转账配对。",
+      "link_as_transfer": "标记为配对转账",
+      "link_all": "确认并合并所有转账",
+      "no_suggested_transfers": "未发现建议的转账交易"
+    },
+    "resolve_btn": "解决",
+    "validation": {
+      "acc_req": "请选择一个账户",
+      "type_req": "请选择交易类型",
+      "status_req": "请选择交易状态",
+      "amt_req": "金额是必填项",
+      "amt_zero": "金额不能为零",
+      "amt_positive": "金额必须大于零",
+      "currency_req": "币种是必填项",
+      "currency_format": "必须是 3 位币种代码 (如 CNY)",
+      "date_req": "日期是必填项",
+      "income_cat_err": "收入交易必须使用收入分类",
+      "expense_cat_err": "支出交易必须使用支出分类",
+      "loan_cat_err": "贷款还款必须使用支出分类",
+      "source_acc_req": "请选择支付账户",
+      "dest_acc_req": "请选择接收账户",
+      "diff_acc_err": "接收账户必须与支付账户不同"
+    },
+    "rules": {
+      "limit_reached_title": "已达到自动化规则限制",
+      "limit_reached_desc": "免费用户限制使用 20 条自动化规则。升级到 Pro 版可创建无限规则，实现全流程自动化。",
+      "i_understand": "我明白了",
+      "upgrade_pro": "升级到 Pro 版",
+      "apply_existing_title": "应用到现有交易？",
+      "apply_existing_desc": "您想现在对现有的交易运行此规则吗？",
+      "yes_apply": "是，立即应用",
+      "later": "稍后",
+      "success_msg": "自动化规则已创建并保存",
+      "apply_success": "规则应用成功。已更新 {count} 条现有交易。"
+    },
+    "investment": {
+      "buy": "买入",
+      "sell": "卖出",
+      "deposit": "投资入金",
+      "withdrawal": "投资出金",
+      "trade": "交易"
+    }
+  },
+  "budgets": {
+    "title": "预算管理",
+    "copy_from_btn": "复制预算自...",
+    "category_budget_title": "分类预算 — {ym}",
+    "hint": "点击任何预算单元格以设置或更新金额。按 Tab 键或点击外部即可保存。",
+    "empty_state": "{ym} 没有预算数据。点击单元格输入预算金额，或使用“复制预算自...”从其他月份复制。",
+    "copy_modal_title": "从其他月份复制预算",
+    "copy_no_months": "未发现其他有预算数据的月份。",
+    "copy_desc": "将预算金额复制到 {ym}，来源：",
+    "select_source_month": "选择来源月份...",
+    "copy_note": "仅会添加 {ym} 中尚未设置预算的分类。",
+    "copy_success": "已从 {month} 复制 {count} 项预算",
+    "copy_success_plural": "已从 {month} 复制 {count} 项预算",
+    "total_budgeted": "预算总额",
+    "total_spent": "已支出",
+    "remaining": "余额",
+    "over_budget": "超支",
+    "uncategorised_spend": "未分类支出",
+    "uncategorised_hint": "不包含在上述预算中",
+    "category": "{count} 个分类",
+    "categories": "{count} 个分类",
+    "columns": {
+      "category": "分类",
+      "budget": "预算",
+      "spent": "已支出",
+      "remaining": "余额",
+      "progress": "进度"
+    },
+    "set_budget_placeholder": "设置预算...",
+    "no_budget_set": "未设置预算",
+    "validation": {
+      "load_failed": "加载预算失败：{error}"
+    }
+  },
+  "reports": {
+    "title": "报表分析",
+    "tabs": {
+      "spending": "收入 vs 支出",
+      "cashflow": "现金流",
+      "heatmap": "支出热力图",
+      "forecast": "现金流预测",
+      "merchants": "热门商户"
+    },
+    "spending": {
+      "title": "收入 vs 支出",
+      "run_report": "生成报表",
+      "export_csv": "导出 CSV",
+      "summary": {
+        "income": "总收入",
+        "expenses": "总支出",
+        "loan_repayments": "贷款还款",
+        "net_cash_flow": "净现金流",
+        "savings_rate": "储蓄率"
+      },
+      "monthly_breakdown": "每月细目",
+      "monthly_table": {
+        "month": "月份",
+        "income": "收入",
+        "expenses": "支出",
+        "repayments": "贷款还款",
+        "net": "结余"
+      },
+      "category_table": {
+        "title": "按分类划分的 {kind}",
+        "no_data": "所选范围内没有 {kind} 交易。",
+        "columns": {
+          "category": "分类",
+          "total": "总计",
+          "txns": "笔数",
+          "pct": "占比"
+        }
+      },
+      "chart": {
+        "title": "每月收入 vs 支出",
+        "income": "收入",
+        "expenses": "支出",
+        "net": "结余"
+      },
+      "no_data": "所选范围内没有数据。",
+      "empty_state": "选择日期范围并点击生成报表。",
+      "detail_modal_title": "细目：{category}",
+      "fetching_details": "正在获取交易详情...",
+      "showing_txns": "显示所选期间的 {count} 笔交易。",
+      "detail_columns": {
+        "date": "日期",
+        "account": "账户",
+        "description": "描述",
+        "amount": "金额",
+        "actions": "操作"
+      }
+    },
+    "cash_flow": {
+      "title": "现金流",
+      "refresh": "刷新",
+      "periods": {
+        "30d": "30 天",
+        "90d": "90 天",
+        "365d": "365 天",
+        "ytd": "今年以来",
+        "custom": "自定义"
+      },
+      "summary": {
+        "total_inflow": "总流入",
+        "total_outflow": "总流出",
+        "surplus_deficit": "盈余 / 赤字"
+      },
+      "breakdown": {
+        "inflow": "流入来源",
+        "outflow": "支出构成",
+        "surplus": "盈余 (储蓄)"
+      },
+      "sankey": {
+        "empty_hint": "添加一些带分类的交易，即可查看现金流向图。",
+        "cash_flow": "现金流",
+        "surplus": "盈余",
+        "uncategorized": "未分类"
+      },
+      "no_data": "所选期间内未发现交易数据。"
+    },
+    "heatmap": {
+      "title": "每日支出热力图",
+      "run": "运行",
+      "visual": {
+        "high": "高",
+        "low": "低"
+      },
+      "days": [
+        "周日",
+        "周一",
+        "周二",
+        "周三",
+        "周四",
+        "周五",
+        "周六"
+      ],
+      "summary": {
+        "total_spent": "总支出",
+        "avg_active": "活跃日均支出",
+        "active_days": "支出活跃天数",
+        "highest_day": "单日最高支出"
+      },
+      "intensity": "支出强度 — {year}",
+      "no_data": "{year} 年未发现支出交易。",
+      "top_days": "支出最高的 10 天",
+      "table": {
+        "rank": "排名",
+        "date": "日期",
+        "amount": "金额"
+      }
+    },
+    "merchants": {
+      "title": "热门商户",
+      "run": "运行",
+      "top_n": "前 {n} 名",
+      "panel_title": "主要消费目的地",
+      "panel_subtitle": "与上一个同等期间相比",
+      "no_data": "所选期间内未发现支出交易。",
+      "prev_label": "上期: {amt}",
+      "no_history": "无历史记录",
+      "table": {
+        "rank": "#",
+        "name": "商户",
+        "spend": "总支出",
+        "trend": "环比趋势",
+        "activity": "活跃度 (期间)"
+      }
+    },
+    "forecast": {
+      "title": "现金流预测",
+      "refresh": "刷新",
+      "accounts": "账户：",
+      "all_cash": "所有现金账户",
+      "confidence": {
+        "high": "高",
+        "medium": "中",
+        "low": "低"
+      },
+      "frequency": {
+        "weekly": "每周",
+        "fortnightly": "每两周",
+        "monthly": "每月",
+        "quarterly": "每季度",
+        "yearly": "每年"
+      },
+      "summary": {
+        "today_balance": "今日余额",
+        "projected_horizon": "{n} 天后预计余额",
+        "lowest_balance": "预计最低余额",
+        "recurring_detected": "检测到的周期性项目",
+        "all_cash_accounts": "所有现金类账户",
+        "days_below_zero": "{count} 天低于零",
+        "no_negative_days": "没有低于零的天数",
+        "items_summary": "{income} 项收入 · {expense} 项支出"
+      },
+      "chart_title": "预计余额与每日事件 — 未来 {n} 天",
+      "chart": {
+        "projected_balance": "预计余额",
+        "incoming": "预计收入",
+        "outgoing": "预计支出",
+        "today": "今天",
+        "zero_line": "$0"
+      },
+      "recurring_title": "检测到的周期性交易",
+      "no_patterns": "未检测到周期性模式。导入更多交易以提高准确性。",
+      "table": {
+        "desc": "描述",
+        "type": "类型",
+        "freq": "频率",
+        "avg_amt": "平均金额",
+        "next_occurrence": "下次发生",
+        "confidence": "可信度",
+        "income_tag": "↑ 收入",
+        "expense_tag": "↓ 支出",
+        "more_count": "+还有 {count} 个"
+      },
+      "upcoming_title": "近期事件 (未来 14 天)",
+      "no_upcoming": "未来 14 天内没有预计的周期性事件。"
+    },
+    "pro_gate": {
+      "heatmap_title": "每日支出热力图",
+      "heatmap_desc": "查看全年每一天的支出强度 — 一目了然地发现习惯、异常值和季节性模式。",
+      "forecast_title": "现金流预测",
+      "forecast_desc": "自动检测周期性收入和支出，然后预测您未来 30、60 或 90 天的账户余额。",
+      "merchants_title": "热门商户分析",
+      "merchants_desc": "通过详细的商户细目、活跃趋势图以及周期环比对比，了解您的资金去向。",
+      "upgrade_btn": "升级到 Covely PRO",
+      "learn_more": "了解有关 Pro 功能的更多信息",
+      "feature_visual": "高级视觉流向分析",
+      "feature_unlimited": "无限的自动化与报表",
+      "premium_note": "包含所有高级功能且无限制。"
+    },
+    "validation": {
+      "txn_not_found": "未找到交易",
+      "load_txn_failed": "加载交易失败：{error}",
+      "update_success": "交易已更新",
+      "update_failed": "更新失败：{error}"
+    }
+  },
+  "wealth": {
+    "title": "资产管理",
+    "tabs": {
+      "portfolio": "📈 投资组合",
+      "securities": "🏛️ 证券列表"
+    },
+    "overview": "财富概览",
+    "refresh": "刷新",
+    "record_trade": "记录交易",
+    "kpi": {
+      "portfolio_value": "投资组合市值",
+      "cost_basis": "总成本基础",
+      "unrealized_gl": "浮盈/浮亏",
+      "realized_gl": "已实现盈亏"
+    },
+    "holdings": {
+      "title": "当前持仓",
+      "columns": {
+        "asset": "资产",
+        "units": "份额/数量",
+        "avg_cost": "持仓均价",
+        "price": "现价",
+        "value": "市值",
+        "gl_unrealized": "浮盈/浮亏"
+      },
+      "view_action": "查看",
+      "unknown": "未知"
+    },
+    "allocation": {
+      "by_asset": "按资产",
+      "by_type": "按类型",
+      "title": "资产类型分配",
+      "pro_message": "升级到 Pro 版以查看所有资产类别和分类的分配情况。",
+      "chart_asset": "资产分配",
+      "chart_type": "类型分配",
+      "other": "其他"
+    },
+    "securities": {
+      "title": "证券与资产",
+      "subtitle": "管理您的投资领域。价格需在此处手动跟踪。",
+      "sync_prices": "同步价格 (Yahoo)",
+      "add_new": "添加新资产",
+      "edit_asset": "编辑资产",
+      "update_price": "更新市场价格",
+      "columns": {
+        "symbol": "代码",
+        "name": "名称",
+        "type": "类型",
+        "latest_price": "最新价格",
+        "actions": "操作"
+      },
+      "types": {
+        "stock_etf": "股票/ETF",
+        "crypto": "加密货币",
+        "managed_fund": "管理基金",
+        "cash": "现金",
+        "other": "其他",
+        "stock": "股票",
+        "mf_etf": "MF/ETF",
+        "bonds": "Bonds",
+        "commodities": "Commodities"
+      },
+      "actions": {
+        "update_price": "更新价格",
+        "edit": "编辑",
+        "delete": "删除"
+      },
+      "delete_confirm": "移除 {symbol}？交易记录将保留但不再关联。",
+      "messages": {
+        "updated": "证券信息已更新",
+        "added": "证券已添加",
+        "removed": "证券已移除",
+        "price_updated": "价格已更新",
+        "sync_finished": "同步完成：{success} 个成功，{fail} 个失败。",
+        "sync_success_multi": "已更新 {count} 个证券的价格。"
+      },
+      "price_form": {
+        "updating_for": "正在更新价格：",
+        "price": "价格",
+        "as_of_date": "截至日期",
+        "cancel": "取消",
+        "update_btn": "更新价格"
+      },
+      "form": {
+        "labels": {
+          "symbol": "代码 / 标识符",
+          "name": "全称",
+          "type": "资产类型",
+          "currency": "币种",
+          "exchange": "交易所 (可选)"
+        },
+        "placeholders": {
+          "symbol": "例如：600519.SS, BTC, AAPL",
+          "name": "例如：贵州茅台",
+          "currency": "CNY",
+          "exchange": "例如：上证, 币安"
+        },
+        "feedback": {
+          "exchange_suffix": "Yahoo Finance 需要包含交易所后缀 (例如：.SS 为上证, .SZ 为深证, .HK 为港股)。"
+        },
+        "validation": {
+          "symbol_req": "代码是必填项",
+          "name_req": "名称是必填项",
+          "type_req": "类型是必填项"
+        },
+        "actions": {
+          "cancel": "取消",
+          "save_changes": "保存更改",
+          "add_asset": "添加资产"
+        },
+        "types": {
+          "stock_etf": "股票 / ETF",
+          "crypto": "加密货币",
+          "managed_fund": "管理基金",
+          "other": "其他手动资产",
+          "cash": "现金",
+          "stock": "股票",
+          "mf_etf": "MF / ETF",
+          "bonds": "Bonds",
+          "commodities": "Commodities"
+        }
+      },
+      "txn_list": {
+        "empty": "未发现此证券的交易记录。",
+        "unknown_acc": "未知账户",
+        "columns": {
+          "date": "日期",
+          "type": "类型",
+          "account": "账户",
+          "units": "份额",
+          "price": "价格",
+          "total": "总计",
+          "actions": "操作"
+        },
+        "actions": {
+          "edit": "编辑"
+        }
+      }
+    },
+    "form": {
+      "labels": {
+        "account": "账户",
+        "txn_type": "交易类型",
+        "date": "日期",
+        "security": "证券 / 资产",
+        "units": "份额/数量",
+        "price": "价格",
+        "commission": "佣金/手续费",
+        "notes": "备注",
+        "deposit_amt": "入金金额",
+        "withdraw_amt": "出金金额"
+      },
+      "types": {
+        "buy": "买入",
+        "sell": "卖出",
+        "deposit": "现金转入",
+        "withdraw": "现金转出"
+      },
+      "placeholders": {
+        "notes": "可选备注...",
+        "amount": "0.00"
+      },
+      "actions": {
+        "delete": "删除",
+        "cancel": "取消",
+        "save_changes": "保存更改",
+        "record_txn": "记录交易"
+      },
+      "confirm_delete": "您确定要删除此交易吗？",
+      "messages": {
+        "deleted": "交易已删除",
+        "saved": "更改已保存",
+        "recorded": "交易已记录",
+        "delete_failed": "删除失败：{error}",
+        "save_failed": "保存失败：{error}"
+      }
+    },
+    "modals": {
+      "record_txn": "记录投资交易",
+      "history": "交易历史",
+      "edit_txn": "编辑交易"
+    }
+  },
+  "settings": {
+    "title": "系统设置",
+    "tabs": {
+      "preferences": "个人偏好",
+      "subscription": "订阅管理",
+      "currency": "货币与汇率",
+      "categories": "分类管理",
+      "automation": "自动化规则",
+      "data": "数据与备份"
+    },
+    "user_profile": "个人资料",
+    "profile_desc": "管理您的个人信息以及在应用中的显示方式。",
+    "identity": "身份标识",
+    "display_name": "显示名称",
+    "enter_name": "输入您的名称",
+    "general_settings": "常规设置",
+    "general_desc": "管理您的区域格式和默认货币。",
+    "regional": "区域设置",
+    "app_language": "界面语言",
+    "default_currency": "默认货币",
+    "locale": "区域标识",
+    "date_format": "日期格式",
+    "preview": "预览",
+    "appearance": "外观设置",
+    "appearance_desc": "自定义应用程序的外观。",
+    "visual_theme": "视觉主题",
+    "menu_layout": "菜单布局",
+    "menu_layouts": {
+      "modern": "现代侧边栏",
+      "classic": "经典 MS Money 菜单"
+    },
+    "security": "安全设置",
+    "security_desc": "管理您的账户安全和身份验证方法。",
+    "biometric_auth": "生物识别身份验证",
+    "enable_biometric": "启用生物识别解锁",
+    "biometric_desc": "使用设备的生物识别传感器解锁应用程序。",
+    "sample_preview": "样式预览",
+    "about": "关于应用",
+    "version": "版本",
+    "about_tagline": "您的私密、本地优先的个人财务追踪专家。",
+    "updates": "软件更新",
+    "check_for_updates": "检查更新",
+    "check_for_updates_desc": "在应用程序启动时自动检查新版本。",
+    "pref_updated": "设置已更新",
+    "pref_failed": "保存设置失败",
+    "notifications": "通知设置",
+    "notifications_desc": "管理应用程序如何提醒您有关预算和活动的信息。",
+    "budget_alerts": "预算阈值提醒",
+    "budget_alerts_desc": "当您达到类别预算的 80%、100% 或 120% 时，接收原生操作系统通知。",
+    "data_management": "数据管理",
+    "data_desc": "备份、还原和导出您的个人财务数据。",
+    "privacy_note_title": "隐私说明",
+    "privacy_note_desc": "您的所有数据都存储在此机器本地。我们建议定期备份到外部驱动器或安全的云存储。",
+    "db_backup": "数据库备份",
+    "last_backup": "上次备份",
+    "never": "从未备份",
+    "backup_folder": "备份文件夹",
+    "no_folder": "未选择文件夹",
+    "select": "选择...",
+    "db_backup_desc": "创建数据库文件的直接副本。这是在不同机器间移动数据的最佳方式。",
+    "create_backup_btn": "立即创建备份",
+    "restore_btn": "还原...",
+    "history_maint": "历史数据维护",
+    "rebuild_history_desc": "通过重新计算过去 6 个月内每个周一的余额，重新生成您的净资产历史。",
+    "rebuild_history_btn": "重建每周历史数据",
+    "maintenance": "维护操作",
+    "destructive_ops": "破坏性操作，请谨慎使用。",
+    "reset_all_btn": "重置所有数据",
+    "load_demo_btn": "加载演示数据",
+    "reset_confirm": "这将永久删除所有账户和交易。您确定吗？",
+    "demo_confirm": "这将清除您当前的数据并替换为示例记录。是否继续？",
+    "demo_empty_only": "演示数据只能加载到空工作区中。请先执行“重置所有数据”。",
+    "backup_success": "数据库备份创建成功",
+    "backup_failed": "备份失败",
+    "restore_failed": "还原失败",
+    "reset_success": "所有数据已清除",
+    "demo_success": "演示数据加载成功",
+    "history_success": "历史数据重建完成！",
+    "export_data": "导出全部数据",
+    "export_data_desc": "将所有数据导出为 ZIP 压缩包，内含每张表的 CSV 文件。适合在 Excel 中分析或迁移到其他工具。",
+    "export_data_btn": "导出为 ZIP",
+    "export_data_success": "数据导出成功",
+    "export_data_failed": "导出失败",
+    "themes": {
+      "system": "跟随系统",
+      "light": "浅色模式",
+      "dark": "深色模式"
+    }
+  },
+  "help": {
+    "title": "帮助与支持",
+    "subtitle": "查找答案、了解基础知识并与我们联系。",
+    "getting_started": "快速入门",
+    "faq_title": "常见问题解答",
+    "security_title": "安全与隐私",
+    "still_need_help": "仍需帮助？",
+    "contact_support": "联系支持",
+    "guides": {
+      "accounts_title": "创建您的第一个账户",
+      "accounts_desc": "添加您的银行账户、信用卡或投资组合以开始追踪余额。",
+      "import_title": "导入您的交易记录",
+      "import_desc": "从银行下载 CSV、QIF 或 OFX 文件并将其导入以查看您的支出历史。",
+      "categories_title": "使用分类进行组织",
+      "categories_desc": "默认的分类集已准备就绪。根据您的生活方式自定义它们，解锁强大的支出洞察。",
+      "rollover_title": "掌握预算结转",
+      "rollover_desc": "将一个月的未用资金结转到下个月。按类别启用它，自动为未来的开支积累储蓄。"
+    },
+    "faqs": {
+      "import": {
+        "q": "如何导入我的银行交易？",
+        "a": "您可以使用 CSV、QIF 或 OFX 文件导入交易。可以从“账户”页面（针对特定账户）或“交易”页面（全局导入）触发导入过程。"
+      },
+      "import_transfers": {
+        "q": "Covely 如何在导入期间识别和链接转账？",
+        "a": "当您导入交易时，Covely 会自动扫描不同账户之间的潜在转账。它会寻找其他账户中金额完全相同但符号相反的交易（例如，从支票账户流出 50 美元与存入储蓄账户的 50 美元相匹配），这些交易发生时间在 +/- 2 天的窗口内。在导入后审核期间，系统会向您提示“建议转账”，您可以一键将它们配对并链接。"
+      },
+      "security": {
+        "q": "我的财务数据安全吗？",
+        "a": "绝对安全。Covely 是一个本地优先的应用程序。您的数据直接存储在您机器上的加密数据库中。我们绝不会将您的个人财务记录上传到任何云服务器。"
+      },
+      "backup": {
+        "q": "如何备份我的数据？",
+        "a": "您可以在“设置 > 安全”中设置自动备份路径。我们建议选择一个与安全云提供商（如 iCloud 或 Dropbox）同步的文件夹，以获得额外的安心。"
+      },
+      "currency": {
+        "q": "我可以管理多种货币吗？",
+        "a": "可以！您可以为每个账户单独设置货币。控制台将自动使用实时汇率将所有内容转换为您的“基础货币”（可在设置中配置）。"
+      },
+      "recurring": {
+        "q": "周期性付款功能如何运作？",
+        "a": "当您导入数据时，系统会自动分析过去 12 个月的交易，根据付款频率和金额稳定性来检测订阅和账单。您可以在“周期性”模块的“AI 发现”选项卡下确认这些项目。确认后，系统会在控制台上预测即将到来的到期日，并在导入匹配的付款记录时自动推进日期。"
+      },
+      "rollover": {
+        "q": "如何使用预算结转 (Budget Rollover)？",
+        "a": "预算结转允许您将一个月内未花完的钱结转到下个月。要启用此功能，请前往“系统设置 > 分类管理”，编辑任何支出类别，然后开启“启用预算结转”。您还可以设置“结转上限”来限制积累金额。结转金额将自动作为奖金出现在下个月的“预算管理”表格中。"
+      },
+      "windows_install": {
+        "q": "Windows 阻止安装 Covely 时该怎么办？",
+        "a": "在 Windows 11 (24H2/25H2) 上，智能应用控制 (Smart App Control) 可能会阻止安装未识别的应用。您可以临时将其关闭，安装 Covely，然后再重新打开：\n\n用户步骤：\n1. 打开“设置” → “隐私与安全” → “Windows 安全中心”\n2. 点击“应用和浏览器控制”\n3. 点击“智能应用控制设置”\n4. 点击“关闭”\n5. 安装 Covely\n6. 重启电脑（必须）\n7. 重新打开智能应用控制"
+      },
+      "classic_layout": {
+        "q": "什么是经典版式，如何切换到经典版式？",
+        "a": "经典版式（Classic Layout）提供了一种怀旧的、受 Microsoft Money 启发的桌面体验，其特色包括上下文相关的任务侧边栏、深层链接的快速操作以及经典排版。要切换到经典版式，请打开“系统设置 > 环境偏好”，找到“菜单样式”偏好，选择“经典版式”并应用您的选择。您可以随时切回现代版式。"
+      }
+    },
+    "security_desc": "Covely 构建在 **隐私优先** 的架构之上。与许多财务应用不同，您的敏感数据绝不会存储在我们的服务器上。",
+    "security_list": {
+      "local_db": "纯本地数据库",
+      "encryption": "AES-256-GCM 备份加密",
+      "no_tracking": "无追踪或遥测行为"
+    },
+    "support_desc": "找不到您要找的内容？请联系我们的支持团队，我们会尽快回复您。",
+    "app_info": "Covely Finance 桌面版 — 版本 {version}",
+    "modal": {
+      "title": "联系支持",
+      "topic": "主题",
+      "message": "消息内容",
+      "placeholder": "我们能为您提供什么帮助？",
+      "cancel": "取消",
+      "send": "通过邮件发送",
+      "opening_client": "正在打开您的邮件客户端...",
+      "failed": "无法打开邮件客户端。请直接发邮件至 covelysupport@ourcrmonline.com。",
+      "topics": {
+        "general": "常规咨询",
+        "bug": "问题反馈",
+        "feature": "功能建议"
+      }
+    }
+  },
+  "auth": {
+    "lock_vault": "锁定保险库"
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "edit": "编辑",
+    "date": "日期",
+    "account": "账户",
+    "description": "描述",
+    "amount": "金额",
+    "actions": "操作",
+    "payee": "收款人",
+    "name": "名称",
+    "balance": "余额",
+    "currency": "货币",
+    "number": "数值",
+    "import_csv": "导入 CSV",
+    "import_qif": "导入 QIF",
+    "import_ofx": "导入 OFX",
+    "per_page": "每页 {count} 条",
+    "merchant": "商户",
+    "category": "分类",
+    "status": "状态",
+    "type": "类型",
+    "tags": "标签",
+    "notes": "备注",
+    "back": "返回",
+    "next": "下一步",
+    "from_date": "起始日期",
+    "to_date": "截止日期",
+    "jump": "跳转"
+  },
+  "categories": {
+    "Income": "收入",
+    "Salary & Wages": "工资薪金",
+    "Dividend": "股息",
+    "Rental": "租金收入",
+    "Refund": "退款",
+    "Housing": "住房",
+    "Rent": "房租",
+    "Utilities": "公共事业",
+    "Electricity": "电费",
+    "Internet": "网费",
+    "Groceries": "杂货",
+    "Dining & Eating Out": "餐饮美食",
+    "Takeaway": "外卖",
+    "Transport": "交通",
+    "Entertainment": "娱乐",
+    "Streaming Services": "流媒体服务",
+    "Shopping": "购物",
+    "Financial": "金融",
+    "Loan Payment": "贷款还款",
+    "Interest Paid": "利息支出"
+  },
+  "classic_sidebar": {
+    "add_transaction": "添加交易",
+    "add_account": "添加新账户",
+    "global_search": "全局搜索",
+    "my_accounts": "我的账户",
+    "transactions_ledger": "交易分类账",
+    "cash_flow_analysis": "现金流分析",
+    "more": "更多",
+    "recurring_bills": "定期账单",
+    "bills_and_payments": "账单和付款",
+    "active_budgets": "有效预算",
+    "budget_planner": "预算规划",
+    "financial_reports": "财务报告",
+    "income_vs_expense": "收入与支出",
+    "cash_flow_forecast": "现金流预测",
+    "spend_heatmap": "支出热力图",
+    "wealth_portfolios": "财富与投资组合",
+    "portfolio_tracker": "投资组合跟踪",
+    "securities": "证券",
+    "settings": "设置",
+    "preferences": "偏好设置",
+    "categories": "分类",
+    "automation_rules": "自动化规则",
+    "subscription": "订阅",
+    "goal_planning": "目标规划",
+    "debt_reducer": "债务减轻",
+    "future_estimator": "未来估算",
+    "tax_summaries": "税务摘要",
+    "tax_calculator": "税务计算器",
+    "business_tax_sheet": "商业税务表",
+    "tax_write_offs": "税务减免",
+    "banking_badge": "银行",
+    "frequent_actions": "常用操作",
+    "create_new_account": "创建新账户",
+    "import_data": "导入数据",
+    "transfer_fund": "转账",
+    "configure_categories": "配置分类",
+    "useful_resources": "实用资源",
+    "currency_rates": "货币与汇率",
+    "export_data": "导出数据",
+    "budgeting_badge": "预算",
+    "analyze_expenses": "分析支出",
+    "assign_categories": "分配分类",
+    "investing_badge": "投资",
+    "wealth_tracking_tools": "财富跟踪工具",
+    "add_new_asset": "添加新资产",
+    "sync_price": "同步价格",
+    "record_trade": "记录交易",
+    "reports_badge": "报告",
+    "report_sheets": "报告表",
+    "merchant_analysis": "商家分析",
+    "recurring_badge": "定期付款",
+    "settings_support": "设置与支持",
+    "user_preferences": "用户偏好",
+    "currencies_rates": "货币与汇率",
+    "covely_license": "Covely 授权",
+    "help_center": "帮助中心",
+    "help_and_support": "帮助与支持",
+    "back_to_main_menu": "返回主菜单",
+    "lock_vault": "锁定保险库",
+    "lock_action": "锁定",
+    "go_to_dashboard": "前往仪表板",
+    "home_action": "首页"
+  }
+}

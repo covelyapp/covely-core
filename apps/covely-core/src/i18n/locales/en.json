@@ -1,0 +1,1162 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "date": "Date",
+    "account": "Account",
+    "description": "Description",
+    "amount": "Amount",
+    "actions": "Actions",
+    "payee": "Payee",
+    "name": "Name",
+    "balance": "Balance",
+    "currency": "Currency",
+    "number": "Number",
+    "import_csv": "Import CSV",
+    "import_qif": "Import QIF",
+    "import_ofx": "Import OFX",
+    "per_page": "{count} / page",
+    "merchant": "Merchant",
+    "category": "Category",
+    "status": "Status",
+    "type": "Type",
+    "tags": "Tags",
+    "notes": "Notes",
+    "back": "Back",
+    "next": "Next",
+    "from_date": "From date",
+    "to_date": "To date",
+    "memo": "Memo",
+    "select_category": "Select Category",
+    "total": "Total",
+    "jump": "Jump"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "accounts": "Accounts",
+    "transactions": "Transactions",
+    "budgets": "Budgets",
+    "wealth": "Wealth",
+    "reports": "Reports",
+    "recurring": "Recurring",
+    "settings": "Settings",
+    "help": "Help & Support"
+  },
+  "recurring": {
+    "title": "Recurring Payments",
+    "subtitle": "Manage your subscriptions, bills, and automated savings.",
+    "patterns_tab": "Active Subscriptions",
+    "calendar_tab": "Calendar",
+    "discovery_tab": "Discovery AI",
+    "discovery_hint": "We scanned your history and found {count} potential recurring payments.",
+    "empty_patterns": "No active recurring patterns set up yet.",
+    "empty_discovery": "No new patterns detected yet. Try importing more history.",
+    "upcoming_bills": "Upcoming Bills",
+    "due_soon": "Due Soon",
+    "overdue": "Overdue",
+    "due_in_days": "Due in {count} days",
+    "due_today": "Due Today",
+    "confidence_score": "{pct}% Match Confidence",
+    "approve_btn": "Confirm Subscription",
+    "ignore_btn": "Ignore",
+    "frequencies": {
+      "weekly": "Weekly",
+      "biweekly": "Bi-weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "annual": "Annual"
+    },
+    "form": {
+      "payee": "Payee Name",
+      "amount": "Typical Amount",
+      "frequency": "Frequency",
+      "next_date": "Next Due Date",
+      "is_active": "Active",
+      "save": "Save Pattern",
+      "delete": "Stop Tracking"
+    }
+  },
+  "header": {
+    "good_morning": "Good morning",
+    "good_afternoon": "Good afternoon",
+    "good_evening": "Good evening",
+    "greeting_subtitle": "Here's what's happening with your finances today.",
+    "new_btn": "New",
+    "new_transaction": "New Transaction",
+    "new_account": "New Account",
+    "import_data": "Import Data"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "net_worth": "Net Worth",
+    "total_assets": "Total Assets",
+    "total_liabilities": "Total Liabilities",
+    "cash_flow": "Cash Flow",
+    "recent_transactions": "Recent Transactions",
+    "net_worth_history": "Net Worth History",
+    "net_worth_history_hint": "Import more data to see trends over time",
+    "loading_metrics": "Loading metrics...",
+    "view_all": "View All",
+    "ai_insights": "AI Insights",
+    "demo_mode_alert": "Demo Mode Active: You are exploring Covely with sample data. Ready to track your real finances?",
+    "clear_demo_btn": "Clear Demo Data & Start Fresh",
+    "clear_demo_failed": "Failed to clear demo data: {error}",
+    "history_rebuilt": "History reconstructed! Updated {count} weekly snapshots.",
+    "history_rebuild_failed": "Failed to refresh history: {error}",
+    "refresh_history_tooltip": "Recalculate history from transactions",
+    "spending_breakdown": "Spending Breakdown",
+    "edit_transaction": "Edit Transaction",
+    "allocation_detail": "Allocation Detail",
+    "kpi": {
+      "no_change": "— No change",
+      "liabilities_growing": "↑ Liabilities growing",
+      "liabilities_reducing": "↓ Liabilities reducing",
+      "up_from_last": "↑ Up from last period",
+      "down_from_last": "↓ Down from last period",
+      "vs_last_period": "vs last period"
+    },
+    "allocation": {
+      "title": "Investment Allocation",
+      "subtitle": "Current asset balances by type",
+      "empty": "No asset balances to display",
+      "of_total": "{pct}% of total"
+    },
+    "spending": {
+      "title": "Spending by Category",
+      "subtitle": "Expenses over the last 30 days",
+      "empty": "No expenses in the last 30 days",
+      "last_30_days": "last 30 days",
+      "of_spending": "{pct}% of spending",
+      "uncategorised": "Uncategorised"
+    },
+    "ranges": {
+      "1m": "1M",
+      "3m": "3M",
+      "6m": "6M",
+      "1y": "1Y",
+      "all": "All"
+    },
+    "insights": {
+      "negative_balance": "⚠️ {name} has a negative balance — check for unreconciled transactions.",
+      "nw_up": "✅ Net worth has increased since last month.",
+      "nw_down": "📉 Net worth declined since last month — review expenses.",
+      "nw_flat": "📊 Net worth is holding steady. Import more transactions to see trends.",
+      "high_debt": "💳 You have {count} liability account(s) over {amount} — track payoff progress.",
+      "healthy_debt": "ℹ️ No high-balance liability accounts detected."
+    },
+    "snapshots": {
+      "title": "Net Worth Snapshots",
+      "take_btn": "📸 Snapshot Today",
+      "empty": "No snapshots yet. Click \"Snapshot Today\" to begin tracking.",
+      "success_saved": "Snapshot saved for {date}",
+      "delete_confirm": "Remove this snapshot permanently?",
+      "delete_btn": "Delete",
+      "columns": {
+        "date": "Date",
+        "assets": "Assets",
+        "liabilities": "Liabilities",
+        "net_worth": "Net Worth"
+      }
+    },
+    "health": {
+      "title": "Financial Health",
+      "liquidity": "Liquidity",
+      "liquidity_desc": "Emergency Fund: How many months you can cover average expenses with your current liquid assets. (Good: 6+, Okay: 3+, Bad: < 1.5)",
+      "liquidity_value": "{count} Months",
+      "savings": "Savings Rate",
+      "savings_desc": "Percentage of monthly income remaining after all expenses and debt. (Good: 20%+, Okay: 10%+, Bad: < 0%)",
+      "savings_value": "{pct}%",
+      "dti": "Debt-to-Income",
+      "dti_desc": "Percentage of monthly income used to pay debt obligations. (Good: < 30%, Okay: < 36%, Bad: > 43%)",
+      "dti_value": "{pct}%",
+      "risk": "Risk Assets",
+      "risk_desc": "Percentage of total assets held in high-volatility accounts (Investments + Crypto). (Good: 20-70%, Okay: < 20%)",
+      "risk_value": "{pct}%",
+      "ratings": {
+        "good": "Good",
+        "okay": "Okay",
+        "to_improve": "To Improve",
+        "bad": "Watch"
+      }
+    }
+  },
+  "accounts": {
+    "title": "Accounts",
+    "add_account": "Add Account",
+    "view_import_history": "View Import History",
+    "edit_account": "Edit Account",
+    "new_account": "New Account",
+    "audit_results": "Account Audit Results",
+    "audit_desc": "This recalculation replays all transactions in chronological order to reconstruct the raw historical ledger.",
+    "txn_count": "Transaction Count",
+    "date_range": "Date Range",
+    "start_balance": "Starting Balance",
+    "end_balance": "Calculated End Balance",
+    "audit_failed": "Audit failed",
+    "show_archived": "Show archived",
+    "columns": {
+      "name": "Name",
+      "type": "Type",
+      "classification": "Classification",
+      "txns": "# Txns",
+      "balance": "Current Balance",
+      "actions": "Actions"
+    },
+    "actions": {
+      "view": "View",
+      "edit": "Edit",
+      "txns": "Txns",
+      "import": "Import",
+      "audit": "Audit",
+      "archive": "Archive",
+      "unarchive": "Unarchive"
+    },
+    "types": {
+      "checking": "Checking",
+      "savings": "Savings",
+      "credit_card": "Credit Card",
+      "loan": "Loan",
+      "investment": "Investment",
+      "property": "Property",
+      "cash": "Cash",
+      "crypto": "Crypto",
+      "vehicle": "Vehicle",
+      "other": "Other"
+    },
+    "classifications": {
+      "asset": "Asset",
+      "liability": "Liability"
+    },
+    "form": {
+      "acc_name": "Account Name",
+      "acc_name_placeholder": "e.g. Everyday Savings",
+      "opening_balance": "Opening Balance",
+      "opening_date": "Opening Balance Date",
+      "institution": "Institution",
+      "institution_placeholder": "e.g. ANZ Bank",
+      "notes": "Notes",
+      "notes_placeholder": "Optional notes...",
+      "loan_details": "Loan Details",
+      "interest_rate": "Interest Rate (%)",
+      "rate_type": "Rate Type",
+      "fixed": "Fixed",
+      "variable": "Variable",
+      "term": "Term (Months)",
+      "term_placeholder": "e.g. 360",
+      "original_balance": "Original Balance",
+      "original_balance_placeholder": "Leave blank to auto-detect",
+      "save_changes": "Save Changes"
+    },
+    "detail": {
+      "back": "Back to Accounts",
+      "archived": "Archived",
+      "market_value": "Total Market Value",
+      "current_balance": "Current Balance",
+      "opening_balance": "Opening Balance",
+      "as_of": "as of",
+      "interest_rate": "Interest Rate",
+      "fixed_short": "Fixed",
+      "var_short": "Var",
+      "term_remaining": "Term Remaining",
+      "est_payment": "Estimated Payment",
+      "recent_txns": "Recent Transactions",
+      "no_txns": "No transactions found."
+    },
+    "validation": {
+      "name_req": "Account name is required",
+      "name_len": "Name must be between 1 and 100 characters",
+      "type_req": "Please select an account type",
+      "class_req": "Please select a classification",
+      "currency_req": "Currency code is required",
+      "currency_format": "Must be a 3-letter currency code (e.g. AUD)",
+      "balance_req": "Opening balance is required"
+    }
+  },
+  "transactions": {
+    "title": "Transactions",
+    "add_transaction": "Add Transaction",
+    "transfer_funds": "Transfer Funds",
+    "edit_transaction": "Edit Transaction",
+    "new_transaction": "New Transaction",
+    "edit_investment": "Edit Investment Trade",
+    "create_rule": "Create Automation Rule",
+    "stats": {
+      "total_count": "Total Count",
+      "uncategorised": "Uncategorised",
+      "income": "Income",
+      "expense": "Expense",
+      "loan_payment": "Loan Payment",
+      "transfer": "Transfer",
+      "adjustment": "Adjustment",
+      "transfer_in": "Transfer In",
+      "transfer_out": "Transfer Out"
+    },
+    "filters": {
+      "all_categories": "All Categories",
+      "uncategorised_only": "Uncategorised Only",
+      "all_accounts": "All Accounts",
+      "search_placeholder": "Search description/merchant...",
+      "loading": "Loading..."
+    },
+    "actions": {
+      "mark_transfer": "Mark as Transfer",
+      "create_rule": "Create Rule",
+      "delete_confirm_title": "Confirm Delete",
+      "delete_confirm_desc": "Are you sure you want to delete this transaction?",
+      "convert_transfer_title": "Convert to Transfer",
+      "convert_transfer_desc": "Select the other account involved in this transfer for the {amount} transaction:",
+      "select_account": "Select Account",
+      "convert": "Convert",
+      "convert_success": "Transaction converted to transfer",
+      "bulk_apply": "Apply to All",
+      "clear_category": "Clear Category (Uncategorised)",
+      "select_category": "Select Category",
+      "items_selected": "{count} items selected",
+      "item_selected": "{count} item selected",
+      "save_changes": "Save Changes",
+      "confirm_transfer": "Confirm Transfer",
+      "split": "Split"
+    },
+    "split": {
+      "remaining": "Remaining",
+      "add_line": "Add Line",
+      "unbalanced_error": "Total split amount must equal transaction total",
+      "category_required": "Category is required for all lines",
+      "unbalanced_hint": "Allocated items do not match the transaction total.",
+      "success": "Transaction successfully split",
+      "view_details_hint": "Click to view allocations",
+      "no_splits_found": "No split details found for this transaction."
+    },
+    "columns": {
+      "date": "Date",
+      "account": "Account",
+      "description": "Description",
+      "category": "Category",
+      "type": "Type",
+      "status": "Status",
+      "amount": "Amount",
+      "actions": "Actions"
+    },
+    "types": {
+      "transfer_in": "Transfer In",
+      "transfer_out": "Transfer Out",
+      "wealth": "Wealth",
+      "unknown": "Unknown"
+    },
+    "status": {
+      "posted": "Posted",
+      "pending": "Pending",
+      "reconciled": "Reconciled",
+      "void": "Void"
+    },
+    "form": {
+      "acc_placeholder": "Select account",
+      "desc_placeholder": "e.g. Grocery shopping",
+      "merchant_placeholder": "e.g. Woolworths",
+      "tags": "Tags",
+      "tags_placeholder": "Press Enter to add tags...",
+      "notes_placeholder": "Optional notes...",
+      "from_acc": "From Account",
+      "to_acc": "To Account",
+      "source_placeholder": "Select source account...",
+      "dest_placeholder": "Select destination account...",
+      "transfer_desc_placeholder": "e.g. Monthly savings transfer",
+      "transfer_optional_hint": "Leaving this blank keeps the transfer unmatched. Selecting an account will automatically create the counterpart transaction in that account.",
+      "jump_hint": "Jump to this transaction in the linked account"
+    },
+    "import": {
+      "csv_title": "Import Transactions from CSV",
+      "qif_title": "Import Transactions from QIF",
+      "ofx_title": "Import Transactions from OFX",
+      "setup": "Setup",
+      "mapping": "Mapping",
+      "preview": "Preview & Confirm",
+      "load_template": "Load a Saved Template",
+      "select_template": "Select a template",
+      "apply_template": "Apply Template Settings",
+      "target_acc": "Target Account",
+      "csv_file": "CSV File",
+      "qif_file": "QIF File",
+      "ofx_file": "OFX File",
+      "header_row": "Header Row",
+      "delimiter": "Delimiter",
+      "date_format": "Date Format",
+      "amt_format": "Amount Format",
+      "select_file": "Select File",
+      "select_qif": "Select QIF File",
+      "select_ofx": "Select OFX File",
+      "mapping_desc": "Match the required fields with the columns found in your CSV.",
+      "ofx_desc": "OFX is highly structured. The app will automatically handle dates, amounts, and unique transaction identifiers.",
+      "debit_label": "Debit (Expense)",
+      "credit_label": "Credit (Income)",
+      "ext_id": "External ID (Optional)",
+      "save_as_template": "Save Mapping as Template",
+      "preview_data": "Preview Data",
+      "save_template_title": "Save Import Template",
+      "template_name_placeholder": "e.g. CommBank CSV format",
+      "template_desc": "Saves the current delimiter, date/amount formats, and column mappings for future use.",
+      "save_template_btn": "Save Template",
+      "total": "Total",
+      "valid": "Valid",
+      "invalid": "Invalid",
+      "fuzzy_dupes": "Fuzzy Dupes",
+      "exact_dupes": "Exact Dupes",
+      "dupe": "Duplicate",
+      "dupes": "Duplicates",
+      "import_rows": "Import {count} Rows",
+      "preview_limit_note": "* Displaying up to 50 preview rows. Invalid and duplicate rows will be skipped.",
+      "exact_dupe_tag": "Exact Duplicate",
+      "fuzzy_dupe_tag": "Fuzzy Dupe",
+      "include_checkbox": "Include?",
+      "error_tag": "Error",
+      "valid_tag": "Valid",
+      "assigned_tag": "Assigned",
+      "status_col": "Status",
+      "errors_col": "Errors",
+      "payee_memo": "Payee / Memo",
+      "ext_id_col": "Ext ID (FITID)",
+      "validation": {
+        "file_type_err": "Please select a valid CSV file (.csv)",
+        "qif_type_err": "Please select a valid QIF file (.qif)",
+        "ofx_type_err": "Please select a valid OFX file (.ofx)",
+        "acc_req": "Please select an account.",
+        "file_req": "Please select a CSV file.",
+        "qif_req": "Please upload a QIF file.",
+        "ofx_req": "Please upload an OFX file.",
+        "parse_err": "Failed to parse CSV: {error}",
+        "empty_err": "File is empty.",
+        "date_map_req": "Date column mapping is required.",
+        "desc_map_req": "Description column mapping is required.",
+        "amt_map_req": "Amount column mapping is required.",
+        "debit_credit_req": "At least one of Debit or Credit columns is required.",
+        "template_save_err": "Failed to save template: {error}"
+      }
+    },
+    "import_review": {
+      "title": "Post-Import Review",
+      "suggested_transfers": "Suggested Transfers ({count})",
+      "suggested_transfers_desc": "These imported transactions match existing transactions in other accounts. Linking them will convert them into a single transfer pair.",
+      "link_as_transfer": "Link as Transfer",
+      "link_all": "Link All Transfers",
+      "no_suggested_transfers": "No suggested transfers found"
+    },
+    "resolve_btn": "Resolve",
+    "validation": {
+      "acc_req": "Please select an account",
+      "type_req": "Please select a transaction type",
+      "status_req": "Please select a status",
+      "amt_req": "Amount is required",
+      "amt_zero": "Amount cannot be zero",
+      "amt_positive": "Amount must be greater than zero",
+      "currency_req": "Currency is required",
+      "currency_format": "Must be a 3-letter currency code (e.g. AUD)",
+      "date_req": "Date is required",
+      "income_cat_err": "Income transactions must use an Income category",
+      "expense_cat_err": "Expenses must use an Expense category",
+      "loan_cat_err": "Loan payments must use an Expense category",
+      "source_acc_req": "Please select a source account",
+      "dest_acc_req": "Please select a destination account",
+      "diff_acc_err": "Destination account must be different from source account"
+    },
+    "rules": {
+      "limit_reached_title": "Automation Rule Limit Reached",
+      "limit_reached_desc": "Free users are limited to 20 automation rules. Upgrade to Pro to create unlimited rules and automate your entire workflow.",
+      "i_understand": "I Understand",
+      "upgrade_pro": "Upgrade to Pro",
+      "apply_existing_title": "Apply Rule to Existing?",
+      "apply_existing_desc": "Would you like to run this rule against your existing transactions now?",
+      "yes_apply": "Yes, Apply Now",
+      "later": "Later",
+      "success_msg": "Automation rule created and saved",
+      "apply_success": "Rule applied successfully. Updated {count} existing transactions."
+    },
+    "investment": {
+      "buy": "Buy",
+      "sell": "Sell",
+      "deposit": "Investment Deposit",
+      "withdrawal": "Investment Withdrawal",
+      "trade": "Trade"
+    }
+  },
+  "budgets": {
+    "title": "Budget",
+    "copy_from_btn": "Copy Budgets From...",
+    "category_budget_title": "Budget by Category — {ym}",
+    "hint": "Click any budget cell to set or update the amount. Press Tab or click away to save.",
+    "empty_state": "No budget data for {ym}. Click a cell to enter budget amounts, or use \"Copy Budgets From...\" to copy from another month.",
+    "copy_modal_title": "Copy Budgets From Another Month",
+    "copy_no_months": "No other months with budgets found.",
+    "copy_desc": "Copy budget amounts into {ym} from:",
+    "select_source_month": "Select source month...",
+    "copy_note": "Only categories not yet budgeted in {ym} will be added.",
+    "copy_success": "Copied {count} budget from {month}",
+    "copy_success_plural": "Copied {count} budgets from {month}",
+    "total_budgeted": "Total Budgeted",
+    "total_spent": "Total Spent",
+    "remaining": "Remaining",
+    "over_budget": "Over Budget",
+    "uncategorised_spend": "Uncategorised Spend",
+    "uncategorised_hint": "Not included in budgets above",
+    "category": "{count} category",
+    "categories": "{count} categories",
+    "columns": {
+      "category": "Category",
+      "budget": "Budget",
+      "spent": "Spent",
+      "remaining": "Remaining",
+      "progress": "Progress"
+    },
+    "set_budget_placeholder": "Set budget...",
+    "no_budget_set": "No budget set",
+    "validation": {
+      "load_failed": "Failed to load budget: {error}"
+    }
+  },
+  "reports": {
+    "title": "Reports",
+    "tabs": {
+      "spending": "Income vs Expense",
+      "cashflow": "Cash Flow",
+      "heatmap": "Spend Heatmap",
+      "forecast": "Cash Flow Forecast",
+      "merchants": "Top Merchants"
+    },
+    "spending": {
+      "title": "Income vs Expense",
+      "run_report": "Run Report",
+      "export_csv": "Export CSV",
+      "summary": {
+        "income": "Income",
+        "expenses": "Expenses",
+        "loan_repayments": "Loan Payment",
+        "net_cash_flow": "Net Cash Flow",
+        "savings_rate": "Savings Rate"
+      },
+      "monthly_breakdown": "Monthly Breakdown",
+      "monthly_table": {
+        "month": "Month",
+        "income": "Income",
+        "expenses": "Expenses",
+        "repayments": "Loan Payment",
+        "net": "Net"
+      },
+      "category_table": {
+        "title": "{kind} by Category",
+        "no_data": "No {kind} transactions in range.",
+        "columns": {
+          "category": "Category",
+          "total": "Total",
+          "txns": "Txns",
+          "pct": "%"
+        }
+      },
+      "chart": {
+        "title": "Monthly Income vs Expenses",
+        "income": "Income",
+        "expenses": "Expenses",
+        "net": "Net"
+      },
+      "no_data": "No data in selected range.",
+      "empty_state": "Select a date range and click Run Report.",
+      "detail_modal_title": "Breakdown: {category}",
+      "fetching_details": "Fetching transaction details...",
+      "showing_txns": "Showing {count} transactions for the selected period.",
+      "detail_columns": {
+        "date": "Date",
+        "account": "Account",
+        "description": "Description",
+        "amount": "Amount",
+        "actions": "Actions"
+      }
+    },
+    "cash_flow": {
+      "title": "Cash Flow",
+      "refresh": "Refresh",
+      "periods": {
+        "30d": "30 Days",
+        "90d": "90 Days",
+        "365d": "365 Days",
+        "ytd": "YTD",
+        "custom": "Custom"
+      },
+      "summary": {
+        "total_inflow": "Total Inflow",
+        "total_outflow": "Total Outflow",
+        "surplus_deficit": "Surplus / Deficit"
+      },
+      "breakdown": {
+        "inflow": "Inflow Sources",
+        "outflow": "Outflow Breakdown",
+        "surplus": "Surplus (Saved)"
+      },
+      "sankey": {
+        "empty_hint": "Add some transactions with categories to see your cash flow diagram.",
+        "cash_flow": "Cash Flow",
+        "surplus": "Surplus",
+        "uncategorized": "Uncategorized"
+      },
+      "no_data": "No transaction data found for the selected period."
+    },
+    "heatmap": {
+      "title": "Daily Spend Heatmap",
+      "run": "Run",
+      "visual": {
+        "high": "High",
+        "low": "Low"
+      },
+      "days": [
+        "Sun",
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat"
+      ],
+      "summary": {
+        "total_spent": "Total Spent",
+        "avg_active": "Avg on Active Days",
+        "active_days": "Active Spend Days",
+        "highest_day": "Highest Single Day"
+      },
+      "intensity": "Spending Intensity — {year}",
+      "no_data": "No expense transactions found for {year}.",
+      "top_days": "Top 10 Spend Days",
+      "table": {
+        "rank": "#",
+        "date": "Date",
+        "amount": "Amount"
+      }
+    },
+    "merchants": {
+      "title": "Top Merchants",
+      "run": "Run",
+      "top_n": "Top {n}",
+      "panel_title": "Top Spending Destinations",
+      "panel_subtitle": "Compared to the previous equivalent period",
+      "no_data": "No expense transactions found for the selected period.",
+      "prev_label": "prev: {amt}",
+      "no_history": "No history",
+      "table": {
+        "rank": "#",
+        "name": "Merchant",
+        "spend": "Total Spend",
+        "trend": "Trend vs Prev",
+        "activity": "Activity (Period)"
+      }
+    },
+    "forecast": {
+      "title": "Cash Flow Forecast",
+      "refresh": "Refresh",
+      "accounts": "Accounts:",
+      "all_cash": "All cash",
+      "confidence": {
+        "high": "High",
+        "medium": "Medium",
+        "low": "Low"
+      },
+      "frequency": {
+        "weekly": "Weekly",
+        "fortnightly": "Fortnightly",
+        "monthly": "Monthly",
+        "quarterly": "Quarterly",
+        "yearly": "Yearly"
+      },
+      "summary": {
+        "today_balance": "Today's Balance",
+        "projected_horizon": "Projected in {n} Days",
+        "lowest_balance": "Lowest Projected Balance",
+        "recurring_detected": "Recurring Items Detected",
+        "all_cash_accounts": "All cash accounts",
+        "days_below_zero": "{count} day below zero | {count} days below zero",
+        "no_negative_days": "No negative days",
+        "items_summary": "{income} income · {expense} expenses"
+      },
+      "chart_title": "Projected Balance & Daily Events — Next {n} Days",
+      "chart": {
+        "projected_balance": "Projected Balance",
+        "incoming": "Incoming",
+        "outgoing": "Outgoing",
+        "today": "Today",
+        "zero_line": "$0"
+      },
+      "recurring_title": "Detected Recurring Transactions",
+      "no_patterns": "No recurring patterns detected. Import more transactions to improve accuracy.",
+      "table": {
+        "desc": "Description",
+        "type": "Type",
+        "freq": "Frequency",
+        "avg_amt": "Avg Amount",
+        "next_occurrence": "Next Occurrence",
+        "confidence": "Confidence",
+        "income_tag": "↑ Income",
+        "expense_tag": "↓ Expense",
+        "more_count": "+{count} more"
+      },
+      "upcoming_title": "Upcoming Events (Next 14 Days)",
+      "no_upcoming": "No recurring events projected in the next 14 days."
+    },
+    "pro_gate": {
+      "heatmap_title": "Daily Spend Heatmap",
+      "heatmap_desc": "See your spending intensity across every day of the year — spot habits, outliers, and seasonal patterns at a glance.",
+      "forecast_title": "Cash Flow Forecast",
+      "forecast_desc": "Automatically detect recurring income & expenses, then project your account balance 30, 60, or 90 days into the future.",
+      "merchants_title": "Top Merchants Analysis",
+      "merchants_desc": "Identify where your money goes with detailed merchant breakdowns, sparkline activity trends, and period-over-period comparisons.",
+      "upgrade_btn": "Upgrade to Covely PRO",
+      "learn_more": "Learn more about Pro features",
+      "feature_visual": "Advanced visual flow analysis",
+      "feature_unlimited": "Unlimited automation & reports",
+      "premium_note": "Includes all premium features & zero limits."
+    },
+    "validation": {
+      "txn_not_found": "Transaction not found",
+      "load_txn_failed": "Failed to load transaction: {error}",
+      "update_success": "Transaction updated",
+      "update_failed": "Failed to update: {error}"
+    }
+  },
+  "wealth": {
+    "title": "Wealth",
+    "tabs": {
+      "portfolio": "📈 Portfolio",
+      "securities": "🏛️ Securities"
+    },
+    "overview": "Wealth Overview",
+    "refresh": "Refresh",
+    "record_trade": "Record Trade",
+    "kpi": {
+      "portfolio_value": "Portfolio Value",
+      "cost_basis": "Total Cost Basis",
+      "unrealized_gl": "Unrealized G/L",
+      "realized_gl": "Realized G/L"
+    },
+    "holdings": {
+      "title": "Current Holdings",
+      "columns": {
+        "asset": "Asset",
+        "units": "Units",
+        "avg_cost": "Avg Cost",
+        "price": "Price",
+        "value": "Value",
+        "gl_unrealized": "G/L (Unrealized)"
+      },
+      "view_action": "View",
+      "unknown": "Unknown"
+    },
+    "allocation": {
+      "by_asset": "By Asset",
+      "by_type": "By Type",
+      "title": "Type Allocation",
+      "pro_message": "Upgrade to Pro to see your allocation across all asset classes and categories.",
+      "chart_asset": "Alloc by Asset",
+      "chart_type": "Alloc by Type",
+      "other": "Other"
+    },
+    "securities": {
+      "title": "Securities & Assets",
+      "subtitle": "Manage your investable universe. Prices are tracked manually here.",
+      "sync_prices": "Sync Prices (Yahoo)",
+      "add_new": "Add New Asset",
+      "edit_asset": "Edit Asset",
+      "update_price": "Update Market Price",
+      "columns": {
+        "symbol": "Symbol",
+        "name": "Name",
+        "type": "Type",
+        "latest_price": "Latest Price",
+        "actions": "Actions"
+      },
+      "types": {
+        "stock": "Stock",
+        "mf_etf": "MF/ETF",
+        "bonds": "Bonds",
+        "commodities": "Commodities",
+        "stock_etf": "Stock/ETF",
+        "crypto": "Crypto",
+        "managed_fund": "Managed Fund",
+        "cash": "Cash",
+        "other": "Other"
+      },
+      "actions": {
+        "update_price": "Update Price",
+        "edit": "Edit",
+        "delete": "Delete"
+      },
+      "delete_confirm": "Remove {symbol}? Transactions will stay but be unlinked.",
+      "messages": {
+        "updated": "Security updated",
+        "added": "Security added",
+        "removed": "Security removed",
+        "price_updated": "Price updated",
+        "sync_finished": "Sync finished: {success} updated, {fail} failed.",
+        "sync_success_multi": "Updated prices for {count} securities."
+      },
+      "price_form": {
+        "updating_for": "Updating price for",
+        "price": "Price",
+        "as_of_date": "As of Date",
+        "cancel": "Cancel",
+        "update_btn": "Update Price"
+      },
+      "form": {
+        "labels": {
+          "symbol": "Symbol / ID",
+          "name": "Full Name",
+          "type": "Asset Type",
+          "currency": "Currency",
+          "exchange": "Exchange (Optional)"
+        },
+        "placeholders": {
+          "symbol": "e.g. VGS.AX, BTC, AAPL",
+          "name": "e.g. Vanguard MSCI World ETF",
+          "currency": "AUD",
+          "exchange": "e.g. ASX, Coinbase"
+        },
+        "feedback": {
+          "exchange_suffix": "Include exchange suffixes for Yahoo Finance (e.g., .AX for ASX, .L for London, .TO for Canada)."
+        },
+        "validation": {
+          "symbol_req": "Symbol is required",
+          "name_req": "Name is required",
+          "type_req": "Type is required"
+        },
+        "actions": {
+          "cancel": "Cancel",
+          "save_changes": "Save Changes",
+          "add_asset": "Add Asset"
+        },
+        "types": {
+          "stock": "Stock",
+          "mf_etf": "MF / ETF",
+          "bonds": "Bonds",
+          "commodities": "Commodities",
+          "stock_etf": "Stock / ETF",
+          "crypto": "Crypto",
+          "managed_fund": "Managed Fund",
+          "other": "Other Manual Asset",
+          "cash": "Cash"
+        }
+      },
+      "txn_list": {
+        "empty": "No transactions found for this security.",
+        "unknown_acc": "Unknown",
+        "columns": {
+          "date": "Date",
+          "type": "Type",
+          "account": "Account",
+          "units": "Units",
+          "price": "Price",
+          "total": "Total",
+          "actions": "Actions"
+        },
+        "actions": {
+          "edit": "Edit"
+        }
+      }
+    },
+    "form": {
+      "labels": {
+        "account": "Account",
+        "txn_type": "Transaction Type",
+        "date": "Date",
+        "security": "Security / Asset",
+        "units": "Units",
+        "price": "Price",
+        "commission": "Commission",
+        "notes": "Notes",
+        "deposit_amt": "Deposit Amount",
+        "withdraw_amt": "Withdraw Amount"
+      },
+      "types": {
+        "buy": "Buy",
+        "sell": "Sell",
+        "deposit": "Deposit Cash",
+        "withdraw": "Withdraw Cash"
+      },
+      "placeholders": {
+        "notes": "Optional notes...",
+        "amount": "0.00"
+      },
+      "actions": {
+        "delete": "Delete",
+        "cancel": "Cancel",
+        "save_changes": "Save Changes",
+        "record_txn": "Record Transaction"
+      },
+      "confirm_delete": "Are you sure you want to delete this transaction?",
+      "messages": {
+        "deleted": "Transaction deleted",
+        "saved": "Changes saved",
+        "recorded": "Transaction recorded",
+        "delete_failed": "Delete failed: {error}",
+        "save_failed": "Failed to save: {error}"
+      }
+    },
+    "modals": {
+      "record_txn": "Record Investment Transaction",
+      "history": "Transaction History",
+      "edit_txn": "Edit Transaction"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "tabs": {
+      "preferences": "Preferences",
+      "subscription": "Subscription",
+      "currency": "Currency & Rates",
+      "categories": "Categories",
+      "automation": "Automation",
+      "data": "Data & Backup"
+    },
+    "user_profile": "User Profile",
+    "profile_desc": "Manage your personal information and how you appear in the app.",
+    "identity": "Identity",
+    "display_name": "Display Name",
+    "enter_name": "Enter your name",
+    "general_settings": "General Settings",
+    "general_desc": "Manage your regional formatting and default currency.",
+    "regional": "Regional",
+    "app_language": "App Language",
+    "default_currency": "Default Currency",
+    "locale": "Locale",
+    "date_format": "Date Format",
+    "preview": "Preview",
+    "appearance": "Appearance",
+    "appearance_desc": "Customize how the application looks to you.",
+    "visual_theme": "Visual Theme",
+    "menu_layout": "Menu Layout",
+    "menu_layouts": {
+      "modern": "Modern Sidebar",
+      "classic": "Classic MS Money Menu"
+    },
+    "security": "Security",
+    "security_desc": "Manage your account security and authentication methods.",
+    "biometric_auth": "Biometric Authentication",
+    "enable_biometric": "Enable Biometric Unlock",
+    "biometric_desc": "Use your device's biometric sensors to unlock the application.",
+    "sample_preview": "Sample Preview",
+    "about": "About",
+    "version": "Version",
+    "about_tagline": "Your private, local-first personal finance tracker.",
+    "updates": "Updates",
+    "check_for_updates": "Check for Updates",
+    "check_for_updates_desc": "Automatically check for new releases when the application starts.",
+    "pref_updated": "Preference updated",
+    "pref_failed": "Failed to save preference",
+    "notifications": "Notifications",
+    "notifications_desc": "Manage how the application alerts you about your budget and activities.",
+    "budget_alerts": "Budget Threshold Alerts",
+    "budget_alerts_desc": "Receive native OS notifications when you reach 80%, 100%, or 120% of your category budgets.",
+    "data_management": "Data Management",
+    "data_desc": "Backup, restore, and export your personal financial data.",
+    "privacy_note_title": "Privacy Note",
+    "privacy_note_desc": "All your data is stored locally on this machine. We recommend creating regular backups to an external drive or secure cloud storage.",
+    "db_backup": "Database Backup",
+    "last_backup": "Last Backup",
+    "never": "Never",
+    "backup_folder": "Backup Folder",
+    "no_folder": "No folder selected",
+    "select": "Select...",
+    "db_backup_desc": "Creates a direct copy of your database file. This is the best way to move your data between machines.",
+    "create_backup_btn": "Create Backup Now",
+    "restore_btn": "Restore...",
+    "history_maint": "History Maintenance",
+    "rebuild_history_desc": "Regenerate your net worth history by recalculating balances for every Monday over the last 6 months.",
+    "rebuild_history_btn": "Rebuild Weekly History",
+    "maintenance": "Maintenance",
+    "destructive_ops": "Destructive operations. Use with caution.",
+    "reset_all_btn": "Reset All Data",
+    "load_demo_btn": "Load Demo Data",
+    "reset_confirm": "This will permanently delete ALL accounts and transactions. Are you sure?",
+    "demo_confirm": "This will clear your current data and replace it with sample records. Proceed?",
+    "demo_empty_only": "Demo data can only be loaded into an empty workspace. Please Reset All Data first.",
+    "backup_success": "Database backup created successfully",
+    "backup_failed": "Backup failed",
+    "restore_failed": "Restoration failed",
+    "reset_success": "All data has been cleared",
+    "demo_success": "Demo data loaded successfully",
+    "history_success": "History reconstructed!",
+    "export_data": "Export All Data",
+    "export_data_desc": "Download all your data as a ZIP archive of CSV files — one file per table. Useful for analysis in Excel or migrating to another tool.",
+    "export_data_btn": "Export to ZIP",
+    "export_data_success": "Data exported successfully",
+    "export_data_failed": "Export failed",
+    "themes": {
+      "system": "System Default",
+      "light": "Light",
+      "dark": "Dark"
+    }
+  },
+  "help": {
+    "title": "Help & Support",
+    "subtitle": "Find answers, learn the basics, and get in touch.",
+    "getting_started": "Getting Started",
+    "faq_title": "Frequently Asked Questions",
+    "security_title": "Security & Privacy",
+    "still_need_help": "Still need help?",
+    "contact_support": "Contact Support",
+    "guides": {
+      "accounts_title": "Create your first accounts",
+      "accounts_desc": "Add your bank accounts, credit cards, or investment portfolios to start tracking balances.",
+      "import_title": "Import your transactions",
+      "import_desc": "Download CSV, QIF, or OFX files from your bank and import them to see your spending history.",
+      "categories_title": "Organize with categories",
+      "categories_desc": "A default set of categories is ready to use. Customize them to match your lifestyle and unlock powerful spending insights.",
+      "rollover_title": "Master Budget Rollover",
+      "rollover_desc": "Carry forward unused funds from one month to the next. Enable it per category to build savings for future expenses automatically."
+    },
+    "faqs": {
+      "import": {
+        "q": "How do I import my bank transactions?",
+        "a": "You can import transactions using CSV, QIF, or OFX files. The import process can be triggered from either the 'Accounts' page (for a specific account) or the 'Transactions' page for global imports."
+      },
+      "import_transfers": {
+        "q": "How does Covely identify and link transfers during import?",
+        "a": "When you import transactions, Covely automatically scans for potential transfers between different accounts. It looks for transactions in other accounts that have the exact same amount but with the opposite sign (e.g., an outflow of $50 from Checking matched with an inflow of $50 into Savings) occurring within a +/- 2 day window. During the post-import review, you will be prompted with 'Suggested Transfers' that you can pair and link with a single click."
+      },
+      "security": {
+        "q": "Is my financial data secure?",
+        "a": "Absolutely. Covely is a local-first application. Your data is stored directly on your machine in an encrypted database. We never upload your personal financial records to any cloud servers."
+      },
+      "backup": {
+        "q": "How can I back up my data?",
+        "a": "You can set up an automatic backup path in 'Settings > Security'. We recommend choosing a folder that syncs with a secure cloud provider (like iCloud or Dropbox) for extra peace of mind."
+      },
+      "currency": {
+        "q": "Can I manage multiple currencies?",
+        "a": "Yes! You can set the currency for each account individually. The dashboard will automatically convert everything to your 'Base Currency' (configurable in Settings) using real-time exchange rates."
+      },
+      "recurring": {
+        "q": "How does the Recurring Payments feature work?",
+        "a": "The system automatically analyzes your last 12 months of transactions when you import data to detect subscriptions and bills based on payment frequency and amount stability. You can confirm these in the 'Recurring' module under the 'Discovery AI' tab. Once confirmed, the system projects upcoming due dates on your dashboard and automatically advances them when matching payments are imported."
+      },
+      "rollover": {
+        "q": "How do I use Budget Rollover?",
+        "a": "Budget Rollover allows you to carry over any unspent money from one month into the next. To enable it, go to 'Settings > Categories', edit any expense category, and toggle 'Enable Budget Rollover'. You can also set a 'Rollover Cap' to limit how much can accumulate. The rollover amount will automatically appear as a bonus in your 'Budgets' table for the following month."
+      },
+      "windows_install": {
+        "q": "What should I do if Windows blocks the installation of Covely?",
+        "a": "On Windows 11 (24H2/25H2), Smart App Control may block the installation of unrecognized applications. You can temporarily turn it off, install Covely, then turn it back on:\n\nSteps for users:\n1. Open Settings → Privacy & security → Windows Security\n2. Click App & browser control\n3. Click Smart App Control Settings\n4. Click Turn off\n5. Install Covely\n6. Restart computer (required)\n7. Turn Smart App Control back on"
+      },
+      "classic_layout": {
+        "q": "What is the Classic Layout and how do I switch to it?",
+        "a": "The Classic Layout provides a nostalgic, Microsoft Money-inspired desktop experience featuring context-sensitive task sidebars, deep-linked quick actions, and classic typography. To switch to the Classic Layout, open 'Settings > Preferences', find the 'Menu Style' preference, select 'Classic Layout', and apply your choice. You can toggle back to the modern layout at any time."
+      }
+    },
+    "security_desc": "Covely is built on a **privacy-first** architecture. Unlike many financial apps, your sensitive data is never stored on our servers.",
+    "security_list": {
+      "local_db": "Local-only database",
+      "encryption": "AES-256-GCM Backup Encryption",
+      "no_tracking": "No tracking or telemetry"
+    },
+    "support_desc": "Can't find what you're looking for? Reach out to our support team and we'll get back to you as soon as possible.",
+    "app_info": "Covely Finance Desktop — Version {version}",
+    "modal": {
+      "title": "Contact Support",
+      "topic": "Topic",
+      "message": "Message",
+      "placeholder": "How can we help you?",
+      "cancel": "Cancel",
+      "send": "Send via Email",
+      "opening_client": "Opening your email client...",
+      "failed": "Failed to open your email client. Please email covelysupport@ourcrmonline.com directly.",
+      "topics": {
+        "general": "General Question",
+        "bug": "Bug Report",
+        "feature": "Feature Request"
+      }
+    }
+  },
+  "auth": {
+    "lock_vault": "Lock Vault"
+  },
+  "categories": {
+    "Income": "Income",
+    "Salary & Wages": "Salary & Wages",
+    "Dividend": "Dividend",
+    "Rental": "Rental",
+    "Refund": "Refund",
+    "Housing": "Housing",
+    "Rent": "Rent",
+    "Utilities": "Utilities",
+    "Electricity": "Electricity",
+    "Internet": "Internet",
+    "Groceries": "Groceries",
+    "Dining & Eating Out": "Dining & Eating Out",
+    "Takeaway": "Takeaway",
+    "Transport": "Transport",
+    "Entertainment": "Entertainment",
+    "Streaming Services": "Streaming Services",
+    "Shopping": "Shopping",
+    "Financial": "Financial",
+    "Loan Payment": "Loan Payment",
+    "Interest Paid": "Interest Paid"
+  },
+  "classic_sidebar": {
+    "add_transaction": "Add Transaction",
+    "add_account": "Add New Account",
+    "global_search": "Global Search",
+    "my_accounts": "My Accounts",
+    "transactions_ledger": "Transactions Ledger",
+    "cash_flow_analysis": "Cash Flow Analysis",
+    "more": "More",
+    "recurring_bills": "Recurring Bills",
+    "bills_and_payments": "Bills & Payments",
+    "active_budgets": "Active Budgets",
+    "budget_planner": "Budget Planner",
+    "financial_reports": "Financial Reports",
+    "income_vs_expense": "Income vs Expense",
+    "cash_flow_forecast": "Cash Flow Forecast",
+    "spend_heatmap": "Spend Heatmap",
+    "wealth_portfolios": "Wealth & Portfolios",
+    "portfolio_tracker": "Portfolio Tracker",
+    "securities": "Securities",
+    "settings": "Settings",
+    "preferences": "Preferences",
+    "categories": "Categories",
+    "automation_rules": "Automation Rules",
+    "subscription": "Subscription",
+    "goal_planning": "Goal Planning",
+    "debt_reducer": "Debt Reducer",
+    "future_estimator": "Future Estimator",
+    "tax_summaries": "Tax Summaries",
+    "tax_calculator": "Tax Calculator",
+    "business_tax_sheet": "Business Tax Sheet",
+    "tax_write_offs": "Tax Write-offs",
+    "banking_badge": "BANKING",
+    "frequent_actions": "Frequent Actions",
+    "create_new_account": "Create New Account",
+    "import_data": "Import Data",
+    "transfer_fund": "Transfer Fund",
+    "configure_categories": "Configure Categories",
+    "useful_resources": "Useful Resources",
+    "currency_rates": "Currency & Rates",
+    "export_data": "Export Data",
+    "budgeting_badge": "BUDGETING",
+    "analyze_expenses": "Analyze Expenses",
+    "assign_categories": "Assign Categories",
+    "investing_badge": "INVESTING",
+    "wealth_tracking_tools": "Wealth Tracking Tools",
+    "add_new_asset": "Add New Asset",
+    "sync_price": "Sync Price",
+    "record_trade": "Record Trade",
+    "reports_badge": "REPORTS",
+    "report_sheets": "Report Sheets",
+    "merchant_analysis": "Merchant Analysis",
+    "recurring_badge": "RECURRING",
+    "settings_support": "Settings & Support",
+    "user_preferences": "User Preferences",
+    "currencies_rates": "Currencies & Rates",
+    "covely_license": "Covely License",
+    "help_center": "Help Center",
+    "help_and_support": "Help & Support",
+    "back_to_main_menu": "Back to Main Menu",
+    "lock_vault": "Lock vault",
+    "lock_action": "Lock",
+    "go_to_dashboard": "Go to Dashboard",
+    "home_action": "Home"
+  }
+}

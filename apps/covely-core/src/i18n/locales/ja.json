@@ -1,0 +1,1146 @@
+{
+  "nav": {
+    "dashboard": "ダッシュボード",
+    "accounts": "口座",
+    "transactions": "取引明細",
+    "budgets": "予算",
+    "wealth": "資産",
+    "reports": "レポート",
+    "recurring": "繰り返し支払い",
+    "settings": "設定",
+    "help": "ヘルプ"
+  },
+  "recurring": {
+    "title": "繰り返し支払い",
+    "subtitle": "サブスクリプション、請求書、自動積立を管理します。",
+    "patterns_tab": "有効なサブスクリプション",
+    "calendar_tab": "カレンダー",
+    "discovery_tab": "AI検出",
+    "discovery_hint": "履歴をスキャンした結果、{count}件の繰り返し支払いの可能性が検出されました。",
+    "empty_patterns": "アクティブな繰り返し支払いはまだ設定されていません。",
+    "empty_discovery": "新しいパターンはまだ検出されていません。履歴をさらにインポートしてください。",
+    "upcoming_bills": "今後の請求書",
+    "due_soon": "間もなく期限",
+    "overdue": "期限超過",
+    "due_in_days": "{count}日後に期限",
+    "due_today": "本日期限",
+    "confidence_score": "一致信頼度 {pct}%",
+    "approve_btn": "サブスクリプションを確定",
+    "ignore_btn": "無視",
+    "frequencies": {
+      "weekly": "毎週",
+      "biweekly": "隔週",
+      "monthly": "毎月",
+      "quarterly": "四半期ごと",
+      "annual": "毎年"
+    },
+    "form": {
+      "payee": "支払先名",
+      "amount": "標準金額",
+      "frequency": "頻度",
+      "next_date": "次回支払日",
+      "is_active": "アクティブ",
+      "save": "パターンを保存",
+      "delete": "追跡を停止"
+    }
+  },
+  "header": {
+    "good_morning": "おはようございます",
+    "good_afternoon": "こんにちは",
+    "good_evening": "こんばんは",
+    "greeting_subtitle": "今日の財務状況の概要です。",
+    "new_btn": "新規",
+    "new_transaction": "新規取引",
+    "new_account": "新規口座",
+    "import_data": "データ取り込み"
+  },
+  "dashboard": {
+    "title": "ダッシュボード",
+    "net_worth": "純資産",
+    "total_assets": "総資産",
+    "total_liabilities": "総負債",
+    "cash_flow": "キャッシュフロー",
+    "recent_transactions": "最近の取引",
+    "net_worth_history": "純資産の履歴",
+    "net_worth_history_hint": "データをインポートしてトレンドを確認してください",
+    "loading_metrics": "読み込み中...",
+    "view_all": "すべて表示",
+    "ai_insights": "AIインサイト",
+    "demo_mode_alert": "デモモード：サンプルデータを表示しています。実際の財務管理を開始しますか？",
+    "clear_demo_btn": "デモデータをクリアして開始",
+    "clear_demo_failed": "デモデータのクリアに失敗しました: {error}",
+    "history_rebuilt": "履歴を再構築しました。{count}件のスナップショットを更新。",
+    "history_rebuild_failed": "履歴の更新に失敗しました: {error}",
+    "refresh_history_tooltip": "取引から履歴を再計算",
+    "spending_breakdown": "支出内訳",
+    "edit_transaction": "取引を編集",
+    "allocation_detail": "配分詳細",
+    "kpi": {
+      "no_change": "— 変化なし",
+      "liabilities_growing": "↑ 負債が増加しています",
+      "liabilities_reducing": "↓ 負債が減少しています",
+      "up_from_last": "↑ 前回比増",
+      "down_from_last": "↓ 前回比減",
+      "vs_last_period": "（前回比）"
+    },
+    "allocation": {
+      "title": "資産配分",
+      "subtitle": "タイプ別の資産残高",
+      "empty": "表示する資産がありません",
+      "of_total": "全体の {pct}%"
+    },
+    "spending": {
+      "title": "カテゴリ別支出",
+      "subtitle": "過去30日間の支出",
+      "empty": "過去30日間の支出はありません",
+      "last_30_days": "最近30日間",
+      "of_spending": "支出の {pct}%",
+      "uncategorised": "未分類"
+    },
+    "ranges": {
+      "1m": "1ヶ月",
+      "3m": "3ヶ月",
+      "6m": "6ヶ月",
+      "1y": "1年",
+      "all": "すべて"
+    },
+    "insights": {
+      "negative_balance": "⚠️ {name} の残高がマイナスです。未照合の取引がないか確認してください。",
+      "nw_up": "✅ 純資産が先月から増加しました。",
+      "nw_down": "📉 純資産が先月から減少しました。支出を見直してください。",
+      "nw_flat": "📊 純資産は安定しています。取引をインポートしてトレンドを確認しましょう。",
+      "high_debt": "💳 {amount} を超える負債口座が {count} 件あります。返済計画を確認してください。",
+      "healthy_debt": "ℹ️ 高額な負債口座は見つかりませんでした。"
+    },
+    "snapshots": {
+      "title": "純資産スナップショット",
+      "take_btn": "📸 今日のスナップショット",
+      "empty": "スナップショットがありません。「今日のスナップショット」をクリックして記録を開始してください。",
+      "success_saved": "{date} のスナップショットを保存しました",
+      "delete_confirm": "このスナップショットを完全に削除しますか？",
+      "delete_btn": "削除",
+      "columns": {
+        "date": "日付",
+        "assets": "資産",
+        "liabilities": "負債",
+        "net_worth": "純資産"
+      }
+    },
+    "health": {
+      "title": "財務の健全性",
+      "liquidity": "流動性",
+      "liquidity_desc": "緊急資金：現在の流動資産で平均支出を何ヶ月カバーできるかを示します。（良好: 6+、普通: 3+、注意: < 1.5）",
+      "liquidity_value": "{count} ヶ月",
+      "savings": "貯蓄率",
+      "savings_desc": "支出と債務返済後の月収の割合。（良好: 20%+、普通: 10%+、注意: < 0%）",
+      "savings_value": "{pct}%",
+      "dti": "債務収益比",
+      "dti_desc": "月収のうち債務返済に充てられる割合。（良好: < 30%、普通: < 36%、注意: > 43%）",
+      "dti_value": "{pct}%",
+      "risk": "リスク資産",
+      "risk_desc": "総資産のうち高変動アカウント（投資 + 暗号資産）が占める割合。（良好: 20-70%、普通: < 20%）",
+      "risk_value": "{pct}%",
+      "ratings": {
+        "good": "良好",
+        "okay": "普通",
+        "to_improve": "要改善",
+        "bad": "注意"
+      }
+    }
+  },
+  "accounts": {
+    "title": "口座",
+    "add_account": "口座を追加",
+    "view_import_history": "インポート履歴を表示",
+    "edit_account": "口座を編集",
+    "new_account": "新規口座",
+    "audit_results": "監査結果",
+    "audit_desc": "すべての取引を時系列で再計算し、履歴を再構築します。",
+    "txn_count": "取引数",
+    "date_range": "期間",
+    "start_balance": "開始残高",
+    "end_balance": "計算された期末残高",
+    "audit_failed": "監査に失敗しました",
+    "show_archived": "アーカイブを表示",
+    "columns": {
+      "name": "名前",
+      "type": "タイプ",
+      "classification": "区分",
+      "txns": "取引数",
+      "balance": "現在の残高",
+      "actions": "操作"
+    },
+    "actions": {
+      "view": "表示",
+      "edit": "編集",
+      "txns": "明細",
+      "import": "インポート",
+      "audit": "監査",
+      "archive": "アーカイブ",
+      "unarchive": "元に戻す"
+    },
+    "types": {
+      "checking": "普通預金/当座",
+      "savings": "定期預金/貯蓄",
+      "credit_card": "クレジットカード",
+      "loan": "ローン",
+      "investment": "投資",
+      "property": "不動産",
+      "cash": "現金",
+      "crypto": "暗号資産",
+      "vehicle": "車両",
+      "other": "その他"
+    },
+    "classifications": {
+      "asset": "資産",
+      "liability": "負債"
+    },
+    "form": {
+      "acc_name": "口座名",
+      "acc_name_placeholder": "例：メインバンク",
+      "opening_balance": "開始残高",
+      "opening_date": "開始日",
+      "institution": "金融機関",
+      "institution_placeholder": "例：○○銀行",
+      "notes": "メモ",
+      "notes_placeholder": "備考など...",
+      "loan_details": "ローンの詳細",
+      "interest_rate": "金利 (%)",
+      "rate_type": "金利タイプ",
+      "fixed": "固定",
+      "variable": "変動",
+      "term": "期間 (月)",
+      "term_placeholder": "例：360",
+      "original_balance": "借入金額",
+      "original_balance_placeholder": "空欄の場合は自動検出",
+      "save_changes": "変更を保存"
+    },
+    "detail": {
+      "back": "口座一覧に戻る",
+      "archived": "アーカイブ済み",
+      "market_value": "時価総額",
+      "current_balance": "現在の残高",
+      "opening_balance": "開始残高",
+      "as_of": "時点",
+      "interest_rate": "金利",
+      "fixed_short": "固定",
+      "var_short": "変動",
+      "term_remaining": "残期間",
+      "est_payment": "推定支払額",
+      "recent_txns": "最近の取引",
+      "no_txns": "取引が見つかりませんでした。"
+    },
+    "validation": {
+      "name_req": "口座名は必須です",
+      "name_len": "名前は1〜100文字以内で入力してください",
+      "type_req": "口座タイプを選択してください",
+      "class_req": "区分を選択してください",
+      "currency_req": "通貨コードは必須です",
+      "currency_format": "3文字の通貨コードを入力してください（例：JPY）",
+      "balance_req": "開始残高は必須です"
+    }
+  },
+  "transactions": {
+    "title": "取引明細",
+    "add_transaction": "取引を追加",
+    "transfer_funds": "振替",
+    "edit_transaction": "取引を編集",
+    "new_transaction": "新規取引",
+    "edit_investment": "投資取引を編集",
+    "create_rule": "自動化ルールを作成",
+    "stats": {
+      "total_count": "合計件数",
+      "uncategorised": "未分類",
+      "income": "収入",
+      "expense": "支出",
+      "loan_payment": "ローン返済",
+      "transfer": "振替",
+      "adjustment": "調整",
+      "transfer_in": "入金振替",
+      "transfer_out": "出金振替"
+    },
+    "filters": {
+      "all_categories": "すべてのカテゴリ",
+      "uncategorised_only": "未分類のみ",
+      "all_accounts": "すべての口座",
+      "search_placeholder": "説明や店舗で検索...",
+      "loading": "読み込み中..."
+    },
+    "actions": {
+      "mark_transfer": "振替としてマーク",
+      "create_rule": "ルールを作成",
+      "delete_confirm_title": "削除の確認",
+      "delete_confirm_desc": "この取引を削除してもよろしいですか？",
+      "convert_transfer_title": "振替に変換",
+      "convert_transfer_desc": "金額 {amount} の取引に関連するもう一方の口座を選択してください：",
+      "select_account": "口座を選択",
+      "convert": "変換",
+      "convert_success": "取引を振替に変換しました",
+      "bulk_apply": "すべてに適用",
+      "clear_category": "カテゴリをクリア（未分類へ）",
+      "select_category": "カテゴリを選択",
+      "items_selected": "{count}件選択中",
+      "item_selected": "{count}件選択中",
+      "save_changes": "変更を保存",
+      "confirm_transfer": "振替を確定"
+    },
+    "columns": {
+      "date": "日付",
+      "account": "口座",
+      "description": "内容",
+      "category": "カテゴリ",
+      "type": "タイプ",
+      "status": "ステータス",
+      "amount": "金額",
+      "actions": "操作"
+    },
+    "types": {
+      "transfer_in": "振替（入）",
+      "transfer_out": "振替（出）",
+      "wealth": "資産取引",
+      "unknown": "不明"
+    },
+    "status": {
+      "posted": "記帳済み",
+      "pending": "保留中",
+      "reconciled": "照合済み",
+      "void": "無効"
+    },
+    "form": {
+      "acc_placeholder": "口座を選択",
+      "desc_placeholder": "例：食費、日用品など",
+      "merchant_placeholder": "例：スーパー、コンビニ",
+      "tags": "タグ",
+      "tags_placeholder": "Enterでタグを追加...",
+      "notes_placeholder": "メモ（任意）...",
+      "from_acc": "出金元口座",
+      "to_acc": "入金先口座",
+      "source_placeholder": "出金元を選択...",
+      "dest_placeholder": "入金先を選択...",
+      "transfer_desc_placeholder": "例：毎月の貯金振替",
+      "transfer_optional_hint": "ここを空白にすると、この振替は未マッチのままになります。口座を選択すると、その口座に対応する相手勘定の取引が自動的に作成されます。",
+      "jump_hint": "リンクされたアカウントのこの取引にジャンプ"
+    },
+    "import": {
+      "csv_title": "CSVからインポート",
+      "qif_title": "QIFからインポート",
+      "ofx_title": "OFXからインポート",
+      "setup": "設定",
+      "mapping": "マッピング",
+      "preview": "プレビューと確認",
+      "load_template": "保存済みテンプレートを読み込む",
+      "select_template": "テンプレートを選択",
+      "apply_template": "テンプレートを適用",
+      "target_acc": "対象口座",
+      "csv_file": "CSVファイル",
+      "qif_file": "QIFファイル",
+      "ofx_file": "OFXファイル",
+      "header_row": "ヘッダー行あり",
+      "delimiter": "区切り文字",
+      "date_format": "日付形式",
+      "amt_format": "金額形式",
+      "select_file": "ファイルを選択",
+      "select_qif": "QIFファイルを選択",
+      "select_ofx": "OFXファイルを選択",
+      "mapping_desc": "CSVの列と必須項目を対応させてください。",
+      "ofx_desc": "OFXは高度に構造化された形式です。日付、金額、識別子は自動的に処理されます。",
+      "debit_label": "借方 (支出)",
+      "credit_label": "貸方 (収入)",
+      "ext_id": "外部ID (任意)",
+      "save_as_template": "マッピングをテンプレートとして保存",
+      "preview_data": "データのプレビュー",
+      "save_template_title": "インポートテンプレートを保存",
+      "template_name_placeholder": "例：○○銀行 CSV形式",
+      "template_desc": "現在の区切り文字、日付/金額形式、列マッピングを保存します。",
+      "save_template_btn": "テンプレートを保存",
+      "total": "合計",
+      "valid": "有効",
+      "invalid": "無効",
+      "fuzzy_dupes": "類似重複",
+      "exact_dupes": "完全重複",
+      "dupe": "重複",
+      "dupes": "重複件数",
+      "import_rows": "{count}件をインポート",
+      "preview_limit_note": "* 最初の50件のみ表示しています。無効または重複した行はスキップされます。",
+      "exact_dupe_tag": "完全重複",
+      "fuzzy_dupe_tag": "類似重複",
+      "include_checkbox": "取り込む",
+      "error_tag": "エラー",
+      "valid_tag": "有効",
+      "assigned_tag": "割り当て済み",
+      "status_col": "状態",
+      "errors_col": "エラー内容",
+      "payee_memo": "支払先 / メモ",
+      "ext_id_col": "外部ID",
+      "validation": {
+        "file_type_err": "有効なCSVファイルを選択してください (.csv)",
+        "qif_type_err": "有効なQIFファイルを選択してください (.qif)",
+        "ofx_type_err": "有効なOFXファイルを選択してください (.ofx)",
+        "acc_req": "口座を選択してください。",
+        "file_req": "CSVファイルを選択してください。",
+        "qif_req": "QIFファイルをアップロードしてください。",
+        "ofx_req": "OFXファイルをアップロードしてください。",
+        "parse_err": "CSVの解析に失敗しました: {error}",
+        "empty_err": "ファイルが空です。",
+        "date_map_req": "日付列のマッピングは必須です。",
+        "desc_map_req": "内容列のマッピングは必須です。",
+        "amt_map_req": "金額列のマッピングは必須です。",
+        "debit_credit_req": "借方または貸方の少なくとも一方は必須です。",
+        "template_save_err": "テンプレートの保存に失敗しました: {error}"
+      }
+    },
+    "import_review": {
+      "title": "インポート後のレビュー",
+      "suggested_transfers": "振替候補 ({count})",
+      "suggested_transfers_desc": "インポートされたこれらの取引は、他の口座にある既存の取引と一致しています。リンクすると、1つの振替ペアに変換されます。",
+      "link_as_transfer": "振替としてリンク",
+      "link_all": "すべての振替をリンク",
+      "no_suggested_transfers": "振替候補が見つかりませんでした"
+    },
+    "resolve_btn": "解決",
+    "validation": {
+      "acc_req": "口座を選択してください",
+      "type_req": "取引タイプを選択してください",
+      "status_req": "ステータスを選択してください",
+      "amt_req": "金額は必須です",
+      "amt_zero": "金額を0にすることはできません",
+      "amt_positive": "金額は0より大きく入力してください",
+      "currency_req": "通貨は必須です",
+      "currency_format": "3文字の通貨コードを入力してください（例：JPY）",
+      "date_req": "日付は必須です",
+      "income_cat_err": "収入取引には収入カテゴリを使用してください",
+      "expense_cat_err": "支出には支出カテゴリを使用してください",
+      "loan_cat_err": "ローン返済には支出カテゴリを使用してください",
+      "source_acc_req": "出金元口座を選択してください",
+      "dest_acc_req": "入金先口座を選択してください",
+      "diff_acc_err": "入金先は出金元と異なる口座にする必要があります"
+    },
+    "rules": {
+      "limit_reached_title": "自動化ルールの制限に達しました",
+      "limit_reached_desc": "無料ユーザーは自動化ルールが20件までに制限されています。Proにアップグレードすると無制限に作成でき、ワークフローを完全に自動化できます。",
+      "i_understand": "了解しました",
+      "upgrade_pro": "Proにアップグレード",
+      "apply_existing_title": "既存の取引に適用しますか？",
+      "apply_existing_desc": "現在ある取引に対してもこのルールを実行しますか？",
+      "yes_apply": "はい、今すぐ適用",
+      "later": "後で",
+      "success_msg": "自動化ルールを作成しました",
+      "apply_success": "ルールを適用しました。既存の取引{count}件を更新しました。"
+    },
+    "investment": {
+      "buy": "買付",
+      "sell": "売却",
+      "deposit": "入金",
+      "withdrawal": "出金",
+      "trade": "取引"
+    }
+  },
+  "budgets": {
+    "title": "予算",
+    "copy_from_btn": "予算をコピー...",
+    "category_budget_title": "カテゴリ別予算 — {ym}",
+    "hint": "セルをクリックして予算額を入力・更新してください。Tabキーまたは枠外クリックで保存されます。",
+    "empty_state": "{ym} の予算データがありません。セルをクリックして入力するか、「予算をコピー...」で他月分からコピーしてください。",
+    "copy_modal_title": "他月分から予算をコピー",
+    "copy_no_months": "予算データのある他月が見つかりませんでした。",
+    "copy_desc": "{ym} にコピーする元の月を選択してください：",
+    "select_source_month": "月を選択...",
+    "copy_note": "{ym} でまだ予算設定されていないカテゴリのみが追加されます。",
+    "copy_success": "{month} から{count}件の予算をコピーしました",
+    "copy_success_plural": "{month} から{count}件の予算をコピーしました",
+    "total_budgeted": "予算合計",
+    "total_spent": "支出合計",
+    "remaining": "残り",
+    "over_budget": "予算超過",
+    "uncategorised_spend": "未分類支出",
+    "uncategorised_hint": "上記の予算には含まれていません",
+    "category": "{count} カテゴリ",
+    "categories": "{count} カテゴリ",
+    "columns": {
+      "category": "カテゴリ",
+      "budget": "予算額",
+      "spent": "支出額",
+      "remaining": "残り",
+      "progress": "進捗"
+    },
+    "set_budget_placeholder": "予算を設定...",
+    "no_budget_set": "未設定",
+    "validation": {
+      "load_failed": "予算の読み込みに失敗しました: {error}"
+    }
+  },
+  "reports": {
+    "title": "レポート",
+    "tabs": {
+      "spending": "収支比較",
+      "cashflow": "キャッシュフロー",
+      "heatmap": "支出ヒートマップ",
+      "forecast": "将来予測",
+      "merchants": "主要店舗"
+    },
+    "spending": {
+      "title": "収支比較",
+      "run_report": "レポート生成",
+      "export_csv": "CSV書き出し",
+      "summary": {
+        "income": "総収入",
+        "expenses": "総支出",
+        "net_cash_flow": "ネット収支",
+        "savings_rate": "貯蓄率"
+      },
+      "monthly_breakdown": "月別内訳",
+      "monthly_table": {
+        "month": "月",
+        "income": "収入",
+        "expenses": "支出",
+        "net": "収支"
+      },
+      "category_table": {
+        "title": "カテゴリ別 {kind}",
+        "no_data": "指定期間内に {kind} 取引はありません。",
+        "columns": {
+          "category": "カテゴリ",
+          "total": "合計",
+          "txns": "件数",
+          "pct": "%"
+        }
+      },
+      "chart": {
+        "title": "月別収支推移",
+        "income": "収入",
+        "expenses": "支出",
+        "net": "収支"
+      },
+      "no_data": "選択した期間内にデータがありません。",
+      "empty_state": "期間を選択して「レポート生成」をクリックしてください。",
+      "detail_modal_title": "内訳: {category}",
+      "fetching_details": "取引詳細を取得中...",
+      "showing_txns": "選択期間中の取引 {count} 件を表示しています。",
+      "detail_columns": {
+        "date": "日付",
+        "account": "口座",
+        "description": "内容",
+        "amount": "金額",
+        "actions": "操作"
+      }
+    },
+    "cash_flow": {
+      "title": "キャッシュフロー",
+      "refresh": "更新",
+      "periods": {
+        "30d": "30日間",
+        "90d": "90日間",
+        "365d": "365日間",
+        "ytd": "年初来",
+        "custom": "カスタム"
+      },
+      "summary": {
+        "total_inflow": "総流入",
+        "total_outflow": "総流出",
+        "surplus_deficit": "剰余 / 不足"
+      },
+      "breakdown": {
+        "inflow": "流入元",
+        "outflow": "支出構成",
+        "surplus": "剰余（貯蓄）"
+      },
+      "sankey": {
+        "empty_hint": "カテゴリ付きの取引を追加すると、資金の流れが表示されます。",
+        "cash_flow": "キャッシュフロー",
+        "surplus": "剰余",
+        "uncategorized": "未分類"
+      },
+      "no_data": "選択した期間内に取引データが見つかりませんでした。"
+    },
+    "heatmap": {
+      "title": "支出ヒートマップ",
+      "run": "表示",
+      "visual": {
+        "high": "多",
+        "low": "少"
+      },
+      "days": [
+        "日",
+        "月",
+        "火",
+        "水",
+        "木",
+        "金",
+        "土"
+      ],
+      "summary": {
+        "total_spent": "総支出",
+        "avg_active": "支出日の平均",
+        "active_days": "支出のあった日数",
+        "highest_day": "最大支出日"
+      },
+      "intensity": "支出強度 — {year}",
+      "no_data": "{year} 年の支出取引が見つかりませんでした。",
+      "top_days": "支出の多かった日（上位10日）",
+      "table": {
+        "rank": "順位",
+        "date": "日付",
+        "amount": "金額"
+      }
+    },
+    "merchants": {
+      "title": "主要店舗",
+      "run": "表示",
+      "top_n": "上位 {n}件",
+      "panel_title": "支出の多い支払先",
+      "panel_subtitle": "前同期間との比較",
+      "no_data": "選択した期間内に支出取引が見つかりませんでした。",
+      "prev_label": "前回: {amt}",
+      "no_history": "履歴なし",
+      "table": {
+        "rank": "順位",
+        "name": "店舗/支払先",
+        "spend": "総支出",
+        "trend": "前回比トレンド",
+        "activity": "活動状況"
+      }
+    },
+    "forecast": {
+      "title": "キャッシュフロー予測",
+      "refresh": "更新",
+      "accounts": "口座：",
+      "all_cash": "すべての現金",
+      "confidence": {
+        "high": "高",
+        "medium": "中",
+        "low": "低"
+      },
+      "frequency": {
+        "weekly": "毎週",
+        "fortnightly": "隔週",
+        "monthly": "毎月",
+        "quarterly": "四半期",
+        "yearly": "毎年"
+      },
+      "summary": {
+        "today_balance": "今日の残高",
+        "projected_horizon": "{n} 日後の予想残高",
+        "lowest_balance": "期間中の最低予想残高",
+        "recurring_detected": "検出された定期項目",
+        "all_cash_accounts": "すべての現金口座",
+        "days_below_zero": "残高不足（0円未満）が {count} 日あります",
+        "no_negative_days": "残高不足の日はありません",
+        "items_summary": "収入 {income}件 ・ 支出 {expense}件"
+      },
+      "chart_title": "予想残高と日次イベント — 今後 {n} 日間",
+      "chart": {
+        "projected_balance": "予想残高",
+        "incoming": "入金予定",
+        "outgoing": "出金予定",
+        "today": "今日",
+        "zero_line": "0円"
+      },
+      "recurring_title": "検出された定期取引",
+      "no_patterns": "定期的なパターンが検出されませんでした。取引をインポートして精度を向上させてください。",
+      "table": {
+        "desc": "内容",
+        "type": "タイプ",
+        "freq": "頻度",
+        "avg_amt": "平均金額",
+        "next_occurrence": "次回予定",
+        "confidence": "信頼度",
+        "income_tag": "↑ 収入",
+        "expense_tag": "↓ 支出",
+        "more_count": "ほか {count}件"
+      },
+      "upcoming_title": "今後の予定 (今後 14 日間)",
+      "no_upcoming": "今後 14 日間に予定されている定期イベントはありません。"
+    },
+    "pro_gate": {
+      "heatmap_title": "支出ヒートマップ",
+      "heatmap_desc": "年間の支出強度を一目で把握し、習慣や例外的な支出、季節的なパターンを見つけることができます。",
+      "forecast_title": "キャッシュフロー予測",
+      "forecast_desc": "定期的な収支を自動検出し、30日、60日、90日後の口座残高を予測します。",
+      "merchants_title": "主要店舗分析",
+      "merchants_desc": "店舗別の支出内訳、活動トレンド、前期間比較により、お金がどこに使われているかを特定します。",
+      "upgrade_btn": "Covely PRO にアップグレード",
+      "learn_more": "Pro機能の詳細はこちら",
+      "feature_visual": "高度な視覚的フロー分析",
+      "feature_unlimited": "無制限の自動化とレポート",
+      "premium_note": "すべてのプレミアム機能を無制限に利用できます。"
+    },
+    "validation": {
+      "txn_not_found": "取引が見つかりません",
+      "load_txn_failed": "取引の読み込みに失敗しました: {error}",
+      "update_success": "取引を更新しました",
+      "update_failed": "更新に失敗しました: {error}"
+    }
+  },
+  "wealth": {
+    "title": "資産",
+    "tabs": {
+      "portfolio": "📈 ポートフォリオ",
+      "securities": "🏛️ 銘柄一覧"
+    },
+    "overview": "資産概要",
+    "refresh": "更新",
+    "record_trade": "取引を記録",
+    "kpi": {
+      "portfolio_value": "ポートフォリオ評価額",
+      "cost_basis": "総取得コスト",
+      "unrealized_gl": "含み損益",
+      "realized_gl": "実現損益"
+    },
+    "holdings": {
+      "title": "現在の保有資産",
+      "columns": {
+        "asset": "資産",
+        "units": "数量/単位",
+        "avg_cost": "取得単価",
+        "price": "現在値",
+        "value": "評価額",
+        "gl_unrealized": "含み損益"
+      },
+      "view_action": "表示",
+      "unknown": "不明"
+    },
+    "allocation": {
+      "by_asset": "資産別",
+      "by_type": "タイプ別",
+      "title": "アセットアロケーション",
+      "pro_message": "Proにアップグレードすると、すべての資産クラスとカテゴリの配分を確認できます。",
+      "chart_asset": "銘柄別配分",
+      "chart_type": "タイプ別配分",
+      "other": "その他"
+    },
+    "securities": {
+      "title": "銘柄と資産",
+      "subtitle": "投資対象を管理します。価格はここで手動または同期で更新します。",
+      "sync_prices": "価格同期 (Yahoo)",
+      "add_new": "新規資産を追加",
+      "edit_asset": "資産を編集",
+      "update_price": "市場価格を更新",
+      "columns": {
+        "symbol": "シンボル",
+        "name": "名前",
+        "type": "タイプ",
+        "latest_price": "最新価格",
+        "actions": "操作"
+      },
+      "types": {
+        "stock_etf": "株式/ETF",
+        "crypto": "暗号資産",
+        "managed_fund": "投資信託",
+        "cash": "現金",
+        "other": "その他",
+        "stock": "株式",
+        "mf_etf": "MF/ETF",
+        "bonds": "Bonds",
+        "commodities": "Commodities"
+      },
+      "actions": {
+        "update_price": "価格更新",
+        "edit": "編集",
+        "delete": "削除"
+      },
+      "delete_confirm": "{symbol} を削除しますか？取引履歴は残りますが、銘柄とのリンクは解除されます。",
+      "messages": {
+        "updated": "銘柄情報を更新しました",
+        "added": "銘柄を追加しました",
+        "removed": "銘柄を削除しました",
+        "price_updated": "価格を更新しました",
+        "sync_finished": "同期完了: {success}件成功、{fail}件失敗。",
+        "sync_success_multi": "{count}件の銘柄価格を更新しました。"
+      },
+      "price_form": {
+        "updating_for": "価格更新対象:",
+        "price": "価格",
+        "as_of_date": "基準日",
+        "cancel": "キャンセル",
+        "update_btn": "価格を更新"
+      },
+      "form": {
+        "labels": {
+          "symbol": "シンボル / ID",
+          "name": "正式名称",
+          "type": "資産タイプ",
+          "currency": "通貨",
+          "exchange": "取引所 (任意)"
+        },
+        "placeholders": {
+          "symbol": "例：7203, BTC, AAPL",
+          "name": "例：トヨタ自動車",
+          "currency": "JPY",
+          "exchange": "例：東証, Binance"
+        },
+        "feedback": {
+          "exchange_suffix": "Yahoo Finance用の接尾辞を含めてください（例：東証なら .T、香港なら .HK）。"
+        },
+        "validation": {
+          "symbol_req": "シンボルは必須です",
+          "name_req": "名前は必須です",
+          "type_req": "タイプは必須です"
+        },
+        "actions": {
+          "cancel": "キャンセル",
+          "save_changes": "変更を保存",
+          "add_asset": "資産を追加"
+        },
+        "types": {
+          "stock_etf": "株式 / ETF",
+          "crypto": "暗号資産",
+          "managed_fund": "投資信託",
+          "other": "その他手動資産",
+          "cash": "現金",
+          "stock": "株式",
+          "mf_etf": "MF / ETF",
+          "bonds": "Bonds",
+          "commodities": "Commodities"
+        }
+      },
+      "txn_list": {
+        "empty": "この銘柄の取引は見つかりませんでした。",
+        "unknown_acc": "不明",
+        "columns": {
+          "date": "日付",
+          "type": "タイプ",
+          "account": "口座",
+          "units": "数量",
+          "price": "価格",
+          "total": "合計",
+          "actions": "操作"
+        },
+        "actions": {
+          "edit": "編集"
+        }
+      }
+    },
+    "form": {
+      "labels": {
+        "account": "口座",
+        "txn_type": "取引タイプ",
+        "date": "日付",
+        "security": "銘柄 / 資産",
+        "units": "数量",
+        "price": "価格",
+        "commission": "手数料",
+        "notes": "メモ",
+        "deposit_amt": "入金額",
+        "withdraw_amt": "出金額"
+      },
+      "types": {
+        "buy": "買付",
+        "sell": "売却",
+        "deposit": "現金入金",
+        "withdraw": "現金出金"
+      },
+      "placeholders": {
+        "notes": "メモ（任意）...",
+        "amount": "0.00"
+      },
+      "actions": {
+        "delete": "削除",
+        "cancel": "キャンセル",
+        "save_changes": "変更を保存",
+        "record_txn": "取引を記録"
+      },
+      "confirm_delete": "この取引を削除してもよろしいですか？",
+      "messages": {
+        "deleted": "取引を削除しました",
+        "saved": "変更を保存しました",
+        "recorded": "取引を記録しました",
+        "delete_failed": "削除に失敗しました: {error}",
+        "save_failed": "保存に失敗しました: {error}"
+      }
+    },
+    "modals": {
+      "record_txn": "投資取引を記録",
+      "history": "取引履歴",
+      "edit_txn": "取引を編集"
+    }
+  },
+  "settings": {
+    "title": "設定",
+    "tabs": {
+      "preferences": "基本設定",
+      "subscription": "サブスクリプション",
+      "currency": "通貨とレート",
+      "categories": "カテゴリ管理",
+      "automation": "自動化",
+      "data": "データとバックアップ"
+    },
+    "user_profile": "ユーザープロフィール",
+    "profile_desc": "個人情報とアプリ内での表示設定を管理します。",
+    "identity": "アイデンティティ",
+    "display_name": "表示名",
+    "enter_name": "名前を入力",
+    "general_settings": "一般設定",
+    "general_desc": "地域設定と言語、デフォルト通貨を管理します。",
+    "regional": "地域設定",
+    "app_language": "表示言語",
+    "default_currency": "デフォルト通貨",
+    "locale": "ロケール",
+    "date_format": "日付形式",
+    "preview": "プレビュー",
+    "appearance": "外観設定",
+    "appearance_desc": "アプリの見た目をカスタマイズします。",
+    "visual_theme": "テーマ",
+    "menu_layout": "メニューレイアウト",
+    "menu_layouts": {
+      "modern": "モダンサイドバー",
+      "classic": "クラシック MS Money メニュー"
+    },
+    "security": "セキュリティ",
+    "security_desc": "認証方法とアカウントの安全性を管理します。",
+    "biometric_auth": "生体認証",
+    "enable_biometric": "生体認証を有効にする",
+    "biometric_desc": "デバイスの生体認証センサーを使用してロックを解除します。",
+    "sample_preview": "サンプルプレビュー",
+    "about": "このアプリについて",
+    "version": "バージョン",
+    "about_tagline": "プライバシー重視、ローカルファーストの個人財務管理ツール。",
+    "updates": "更新情報",
+    "check_for_updates": "アップデートを確認",
+    "check_for_updates_desc": "アプリケーションの起動時に新しいバージョンを自動的に確認します。",
+    "pref_updated": "設定が更新されました",
+    "pref_failed": "設定の保存に失敗しました",
+    "notifications": "通知設定",
+    "notifications_desc": "予算や活動に関するアラートの設定を管理します。",
+    "budget_alerts": "予算しきい値アラート",
+    "budget_alerts_desc": "カテゴリ予算の80%、100%、または120%に達したときに、OSのネイティブ通知を受け取ります。",
+    "data_management": "データ管理",
+    "data_desc": "データのバックアップ、復元、エクスポートを行います。",
+    "privacy_note_title": "プライバシーについて",
+    "privacy_note_desc": "すべてのデータはこのPC内に保存されます。外部ドライブや安全なクラウドストレージへの定期的なバックアップをお勧めします。",
+    "db_backup": "データベースのバックアップ",
+    "last_backup": "前回のバックアップ",
+    "never": "未実施",
+    "backup_folder": "バックアップ先フォルダ",
+    "no_folder": "フォルダが選択されていません",
+    "select": "選択...",
+    "db_backup_desc": "データベースファイルを直接コピーします。別のPCにデータを移行する際に最適です。",
+    "create_backup_btn": "今すぐバックアップを作成",
+    "restore_btn": "復元...",
+    "history_maint": "履歴データのメンテナンス",
+    "rebuild_history_desc": "過去6ヶ月間の残高を再計算し、純資産履歴を再生成します。",
+    "rebuild_history_btn": "履歴データを再構築",
+    "maintenance": "メンテナンス",
+    "destructive_ops": "これらは破壊的な操作です。注意して実行してください。",
+    "reset_all_btn": "すべてのデータをリセット",
+    "load_demo_btn": "デモデータを読み込む",
+    "reset_confirm": "すべての口座と取引が永久に削除されます。よろしいですか？",
+    "demo_confirm": "現在のデータをクリアし、サンプルデータに置き換えます。よろしいですか？",
+    "demo_empty_only": "デモデータは空の状態でのみ読み込めます。先に「すべてのデータをリセット」を実行してください。",
+    "backup_success": "バックアップを作成しました",
+    "backup_failed": "バックアップに失敗しました",
+    "restore_failed": "復元に失敗しました",
+    "reset_success": "データをクリアしました",
+    "demo_success": "デモデータを読み込みました",
+    "history_success": "履歴の再構築が完了しました",
+    "export_data": "全データをエクスポート",
+    "export_data_desc": "全テーブルの CSV ファイルを含む ZIP 形式でデータをエクスポートします。Excel での分析や他のツールへの移行に便利です。",
+    "export_data_btn": "ZIP でエクスポート",
+    "export_data_success": "データのエクスポートが完了しました",
+    "export_data_failed": "エクスポートに失敗しました",
+    "themes": {
+      "system": "システム設定に従う",
+      "light": "ライト",
+      "dark": "ダーク"
+    }
+  },
+  "help": {
+    "title": "ヘルプとサポート",
+    "subtitle": "使い方の確認やサポートへの問い合わせができます。",
+    "getting_started": "スタートガイド",
+    "faq_title": "よくある質問",
+    "security_title": "セキュリティとプライバシー",
+    "still_need_help": "解決しない場合",
+    "contact_support": "サポートに問い合わせる",
+    "guides": {
+      "accounts_title": "最初の口座を作成する",
+      "accounts_desc": "銀行口座、クレジットカード、投資口座を追加して管理を開始しましょう。",
+      "import_title": "取引データのインポート",
+      "import_desc": "銀行からCSV、QIF、OFXファイルをダウンロードして取り込み、支出履歴を確認します。",
+      "categories_title": "カテゴリで整理する",
+      "categories_desc": "標準のカテゴリセットが用意されています。ライフスタイルに合わせてカスタマイズし、分析に役立てましょう。",
+      "rollover_title": "予算の繰り越しをマスターする",
+      "rollover_desc": "未使用の資金を翌月に繰り越します。カテゴリごとに有効にすることで、将来の支出に備えた貯蓄を自動的に構築できます。"
+    },
+    "faqs": {
+      "import": {
+        "q": "銀行の取引を取り込むには？",
+        "a": "CSV、QIF、またはOFXファイルを使用して取り込むことができます。「口座」ページまたは「取引」ページから開始してください。"
+      },
+      "import_transfers": {
+        "q": "インポート時の振替取引はどのように識別およびリンクされますか？",
+        "a": "取引をインポートすると、Covelyは異なる口座間の潜在的な振替取引を自動的にスキャンします。他の口座において、金額がまったく同じで符号が反対（例：当座預金からの50ドルの出金と普通預金への50ドルの入金が一致）かつ日付が前後2日以内の取引を探します。インポート後のレビューで「振替候補」として表示され、クリック1つでペアリングしてリンクできます。"
+      },
+      "security": {
+        "q": "データは安全ですか？",
+        "a": "はい。Covelyはローカルファーストのアプリです。データはご使用のPC内の暗号化されたデータベースにのみ保存され、クラウドに送信されることはありません。"
+      },
+      "backup": {
+        "q": "バックアップの方法は？",
+        "a": "「設定 > データ管理」からバックアップ先を設定できます。iCloudやDropboxなどのクラウド同期フォルダを選択することをお勧めします。"
+      },
+      "currency": {
+        "q": "複数通貨に対応していますか？",
+        "a": "はい。口座ごとに通貨を設定できます。ダッシュボードでは最新のレートを使用して、設定された基本通貨に自動換算して表示されます。"
+      },
+      "recurring": {
+        "q": "定期的支払いの検出機能はどのように動作しますか？",
+        "a": "データをインポートすると、システムが過去12ヶ月の取引を自動分析し、支払い頻度や金額の安定性に基づいてサブスクリプションや請求書を検出します。これらは「定期的支払い」モジュールの「AI検出」タブで確認できます。確認されると、ダッシュボードに次回の予定日が表示され、支払いが記録されると自動的に日付が進みます。"
+      },
+      "rollover": {
+        "q": "予算の繰り越し（ロールオーバー）を使用するにはどうすればよいですか？",
+        "a": "予算の繰り越しを使用すると、ある月に使い残したお金を翌月に繰り越すことができます。この機能を有効にするには、「設定 > カテゴリ設定」に移動し、支出カテゴリを編集して「予算の繰り越しを有効にする」をオンにします。また、「繰り越し上限」を設定して、蓄積される金額を制限することもできます。繰り越し額は、翌月の「予算」テーブルにボーナスとして自動的に表示されます。"
+      },
+      "windows_install": {
+        "q": "WindowsがCovelyのインストールをブロックする場合はどうすればよいですか？",
+        "a": "Windows 11 (24H2/25H2) では、スマート アプリ コントロール (Smart App Control) によって認識されていないアプリケーションのインストールがブロックされる場合があります。一時的にオフにしてCovelyをインストールし、その後再度オンにすることができます：\n\nユーザーの手順：\n1. 設定 → プライバシーとセキュリティ → Windows セキュリティ を開きます\n2. 「アプリとブラウザー コントロール」をクリックします\n3. 「スマート アプリ コントロールの設定」をクリックします\n4. 「オフ」をクリックします\n5. Covelyをインストールします\n6. コンピューターを再起動します（必須）\n7. スマート アプリ コントロールを再度オンにします"
+      },
+      "classic_layout": {
+        "q": "クラシックレイアウトとは何ですか？また、どのように切り替えますか？",
+        "a": "クラシックレイアウトは、Microsoft Moneyにインスパイアされた、ノスタルジックなデスクトップ体験を提供します。文脈に応じたタスクサイドバー、ディープリンクされたクイックアクション、クラシックなタイポグラフィが特徴です。クラシックレイアウトに切り替えるには、「設定 > 環境設定」を開き、「メニューのスタイル」設定を見つけ、「クラシックレイアウト」を選択して適用します。モダンレイアウトにはいつでも戻すことができます。"
+      }
+    },
+    "security_desc": "Covelyは**プライバシー優先**の設計です。多くの家計簿アプリとは異なり、お客様のデータが弊社のサーバーに保存されることはありません。",
+    "security_list": {
+      "local_db": "完全ローカルデータベース",
+      "encryption": "AES-256-GCMによるバックアップ暗号化",
+      "no_tracking": "トラッキングやテレメトリなし"
+    },
+    "support_desc": "不明な点がある場合は、サポートチームまでお気軽にお問い合わせください。",
+    "app_info": "Covely Finance Desktop — Version {version}",
+    "modal": {
+      "title": "サポートに問い合わせる",
+      "topic": "件名",
+      "message": "メッセージ",
+      "placeholder": "どのようなお手伝いが必要ですか？",
+      "cancel": "キャンセル",
+      "send": "メールで送信",
+      "opening_client": "メールクライアントを起動中...",
+      "failed": "メールクライアントを起動できませんでした。covelysupport@ourcrmonline.com まで直接ご連絡ください。",
+      "topics": {
+        "general": "一般的なお問い合わせ",
+        "bug": "バグ報告",
+        "feature": "機能リクエスト"
+      }
+    }
+  },
+  "auth": {
+    "lock_vault": "保管庫をロック"
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "キャンセル",
+    "delete": "削除",
+    "edit": "編集",
+    "date": "日付",
+    "account": "口座",
+    "description": "内容",
+    "amount": "金額",
+    "actions": "操作",
+    "payee": "支払先",
+    "name": "名前",
+    "balance": "残高",
+    "currency": "通貨",
+    "number": "数値",
+    "import_csv": "CSVインポート",
+    "import_qif": "QIFインポート",
+    "import_ofx": "OFXインポート",
+    "per_page": "{count}件 / ページ",
+    "merchant": "店舗",
+    "category": "カテゴリ",
+    "status": "状態",
+    "type": "タイプ",
+    "tags": "タグ",
+    "notes": "メモ",
+    "back": "戻る",
+    "next": "次へ",
+    "from_date": "開始日",
+    "to_date": "終了日",
+    "jump": "ジャンプ"
+  },
+  "categories": {
+    "Income": "収入",
+    "Salary & Wages": "給与・賃金",
+    "Dividend": "配当",
+    "Rental": "家賃収入",
+    "Refund": "還付・返金",
+    "Housing": "住居",
+    "Rent": "家賃",
+    "Utilities": "光熱費",
+    "Electricity": "電気代",
+    "Internet": "通信費（ネット）",
+    "Groceries": "食料品",
+    "Dining & Eating Out": "外食",
+    "Takeaway": "テイクアウト",
+    "Transport": "交通費",
+    "Entertainment": "娯楽",
+    "Streaming Services": "サブスク・動画",
+    "Shopping": "買い物",
+    "Financial": "金融",
+    "Loan Repayment": "ローン返済",
+    "Interest Paid": "利息支払"
+  },
+  "classic_sidebar": {
+    "add_transaction": "取引を追加",
+    "add_account": "新しい口座を追加",
+    "global_search": "グローバル検索",
+    "my_accounts": "マイアカウント",
+    "transactions_ledger": "取引台帳",
+    "cash_flow_analysis": "キャッシュフロー分析",
+    "more": "さらに表示",
+    "recurring_bills": "定期的な請求",
+    "bills_and_payments": "請求と支払い",
+    "active_budgets": "アクティブな予算",
+    "budget_planner": "予算プランナー",
+    "financial_reports": "財務レポート",
+    "income_vs_expense": "収入 対 支出",
+    "cash_flow_forecast": "キャッシュフロー予測",
+    "spend_heatmap": "支出ヒートマップ",
+    "wealth_portfolios": "資産とポートフォリオ",
+    "portfolio_tracker": "ポートフォリオトラッカー",
+    "securities": "証券",
+    "settings": "設定",
+    "preferences": "環境設定",
+    "categories": "カテゴリー",
+    "automation_rules": "自動化ルール",
+    "subscription": "サブスクリプション",
+    "goal_planning": "目標計画",
+    "debt_reducer": "負債削減",
+    "future_estimator": "将来見積もり",
+    "tax_summaries": "税金の概要",
+    "tax_calculator": "税金計算",
+    "business_tax_sheet": "ビジネス税務シート",
+    "tax_write_offs": "税金控除",
+    "banking_badge": "バンキング",
+    "frequent_actions": "よく使うアクション",
+    "create_new_account": "新しい口座を作成",
+    "import_data": "データをインポート",
+    "transfer_fund": "資金を振替",
+    "configure_categories": "カテゴリーを設定",
+    "useful_resources": "役立つリソース",
+    "currency_rates": "通貨とレート",
+    "export_data": "データをエクスポート",
+    "budgeting_badge": "予算管理",
+    "analyze_expenses": "支出を分析",
+    "assign_categories": "カテゴリーを割り当て",
+    "investing_badge": "投資",
+    "wealth_tracking_tools": "資産追跡ツール",
+    "add_new_asset": "新しい資産を追加",
+    "sync_price": "価格を同期",
+    "record_trade": "取引を記録",
+    "reports_badge": "レポート",
+    "report_sheets": "レポートシート",
+    "merchant_analysis": "加盟店分析",
+    "recurring_badge": "定期支払い",
+    "settings_support": "設定とサポート",
+    "user_preferences": "ユーザー設定",
+    "currencies_rates": "通貨とレート",
+    "covely_license": "Covelyライセンス",
+    "help_center": "ヘルプセンター",
+    "help_and_support": "ヘルプ＆サポート",
+    "back_to_main_menu": "メインメニューに戻る",
+    "lock_vault": "ボルトをロック",
+    "lock_action": "ロック",
+    "go_to_dashboard": "ダッシュボードへ",
+    "home_action": "ホーム"
+  }
+}

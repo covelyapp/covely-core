@@ -1,0 +1,1132 @@
+{
+  "nav": {
+    "dashboard": "儀表板",
+    "accounts": "帳戶",
+    "transactions": "交易明細",
+    "budgets": "預算管理",
+    "wealth": "資產管理",
+    "reports": "報表分析",
+    "recurring": "週期性付款",
+    "settings": "系統設定",
+    "help": "幫助與支援"
+  },
+  "recurring": {
+    "title": "週期性付款",
+    "subtitle": "管理您的訂閱、帳單和自動儲蓄。",
+    "patterns_tab": "有效訂閱",
+    "calendar_tab": "日曆",
+    "discovery_tab": "發現智能",
+    "discovery_hint": "我們掃描了您的歷史記錄，發現了 {count} 筆潛在的週期性付款。",
+    "empty_patterns": "尚未設置有效的週期性模式。",
+    "empty_discovery": "尚未檢測到新模式。請嘗試匯入更多歷史記錄。",
+    "upcoming_bills": "即將到來的帳單",
+    "due_soon": "即將到期",
+    "overdue": "已逾期",
+    "due_in_days": "{count} 天後到期",
+    "due_today": "今天到期",
+    "confidence_score": "{pct}% 匹配置信度",
+    "approve_btn": "確認訂閱",
+    "ignore_btn": "忽略",
+    "frequencies": {
+      "weekly": "每周",
+      "biweekly": "每兩周",
+      "monthly": "每月",
+      "quarterly": "每季度",
+      "annual": "每年"
+    },
+    "form": {
+      "payee": "收款人名稱",
+      "amount": "典型金額",
+      "frequency": "頻率",
+      "next_date": "下次截止日期",
+      "is_active": "活躍",
+      "save": "保存模式",
+      "delete": "停止追蹤"
+    }
+  },
+  "header": {
+    "good_morning": "早上好",
+    "good_afternoon": "下午好",
+    "good_evening": "晚上好",
+    "greeting_subtitle": "這是您今天的財務狀況概覽。",
+    "new_btn": "新建",
+    "new_transaction": "新交易",
+    "new_account": "新帳戶",
+    "import_data": "匯入數據"
+  },
+  "dashboard": {
+    "title": "儀表板",
+    "net_worth": "淨資產",
+    "total_assets": "總資產",
+    "total_liabilities": "總負債",
+    "cash_flow": "現金流",
+    "recent_transactions": "最近交易",
+    "net_worth_history": "淨資產歷史",
+    "net_worth_history_hint": "匯入更多數據以查看隨時間變化的趨勢",
+    "loading_metrics": "正在載入指標...",
+    "view_all": "查看全部",
+    "ai_insights": "AI 洞察",
+    "demo_mode_alert": "演示模式：您正在使用示例數據探索 Covely。準備好追蹤您的真實財務狀況了嗎？",
+    "clear_demo_btn": "清除演示數據並重新開始",
+    "clear_demo_failed": "清除演示數據失敗：{error}",
+    "history_rebuilt": "歷史記錄已重建！更新了 {count} 個週快照。",
+    "history_rebuild_failed": "刷新歷史記錄失敗：{error}",
+    "refresh_history_tooltip": "從交易記錄重新計算歷史",
+    "spending_breakdown": "支出細目",
+    "edit_transaction": "編輯交易",
+    "allocation_detail": "分配詳情",
+    "kpi": {
+      "no_change": "— 無變化",
+      "liabilities_growing": "↑ 負債增加",
+      "liabilities_reducing": "↓ 負債減少",
+      "up_from_last": "↑ 較上期增長",
+      "down_from_last": "↓ 較上期下降",
+      "vs_last_period": "較上期"
+    },
+    "allocation": {
+      "title": "資產分配",
+      "subtitle": "目前資產按類型分布",
+      "empty": "暫無資產餘額可顯示",
+      "of_total": "佔總資產的 {pct}%"
+    },
+    "spending": {
+      "title": "支出分類",
+      "subtitle": "過去 30 天的支出分布",
+      "empty": "過去 30 天內暫無支出",
+      "last_30_days": "最近 30 天",
+      "of_spending": "佔支出的 {pct}%",
+      "uncategorised": "未分類"
+    },
+    "ranges": {
+      "1m": "1個月",
+      "3m": "3個月",
+      "6m": "6個月",
+      "1y": "1年",
+      "all": "全部"
+    },
+    "insights": {
+      "negative_balance": "⚠️ {name} 餘額為負 — 請檢查是否存在未對帳的交易。",
+      "nw_up": "✅ 淨資產自上個月以來有所增長。",
+      "nw_down": "📉 淨資產自上個月以來有所下降 — 請審視支出情況。",
+      "nw_flat": "📊 淨資產保持穩定。匯入更多交易以查看趨勢。",
+      "high_debt": "💳 您有 {count} 個負債帳戶超過 {amount} — 請追蹤還款進度。",
+      "healthy_debt": "ℹ️ 未檢測到高餘額負債帳戶。"
+    },
+    "snapshots": {
+      "title": "淨資產快照",
+      "take_btn": "📸 記錄今日快照",
+      "empty": "暫無快照。點擊「記錄今日快照」開始追蹤。",
+      "success_saved": "已保存 {date} 的快照",
+      "delete_confirm": "永久刪除此快照？",
+      "delete_btn": "刪除",
+      "columns": {
+        "date": "日期",
+        "assets": "資產",
+        "liabilities": "負債",
+        "net_worth": "淨資產"
+      }
+    },
+    "health": {
+      "title": "財務健康",
+      "liquidity": "流動性",
+      "liquidity_desc": "緊急備用金：您當前的流動資產可以覆蓋多少個月的平均支出。（良好：6+，正常：3+，需注意：< 1.5）",
+      "liquidity_value": "{count} 個月",
+      "savings": "儲蓄率",
+      "savings_desc": "支付所有支出和債務後的月收入百分比。（良好：20%+，正常：10%+，需注意：< 0%）",
+      "savings_value": "{pct}%",
+      "dti": "債務收入比",
+      "dti_desc": "月收入用於償還債務的百分比。（良好：< 30%，正常：< 36%，需注意：> 43%）",
+      "dti_value": "{pct}%",
+      "risk": "風險資產",
+      "risk_desc": "高波動性賬戶（投資 + 加密貨幣）佔總資產的百分比。（良好：20-70%，正常：< 20%）",
+      "risk_value": "{pct}%",
+      "ratings": {
+        "good": "良好",
+        "okay": "正常",
+        "to_improve": "需改進",
+        "bad": "需注意"
+      }
+    }
+  },
+  "accounts": {
+    "title": "帳戶管理",
+    "add_account": "添加帳戶",
+    "view_import_history": "查看匯入歷史",
+    "edit_account": "編輯帳戶",
+    "new_account": "新帳戶",
+    "audit_results": "帳戶審計結果",
+    "audit_desc": "此計算按時間順序回放所有交易，以重建原始歷史帳簿。",
+    "txn_count": "交易數量",
+    "date_range": "日期範圍",
+    "start_balance": "起始餘額",
+    "end_balance": "計算出的期末餘額",
+    "audit_failed": "審計失敗",
+    "show_archived": "顯示已封存",
+    "columns": {
+      "name": "名稱",
+      "type": "類型",
+      "classification": "分類",
+      "txns": "交易數",
+      "balance": "目前餘額",
+      "actions": "操作"
+    },
+    "actions": {
+      "view": "查看",
+      "edit": "編輯",
+      "txns": "明細",
+      "import": "匯入",
+      "audit": "審計",
+      "archive": "封存",
+      "unarchive": "取消封存"
+    },
+    "types": {
+      "checking": "活期/支票",
+      "savings": "儲蓄",
+      "credit_card": "信用卡",
+      "loan": "貸款",
+      "investment": "投資",
+      "property": "房產",
+      "cash": "現金",
+      "crypto": "加密貨幣",
+      "vehicle": "車輛",
+      "other": "其他"
+    },
+    "classifications": {
+      "asset": "資產",
+      "liability": "負債"
+    },
+    "form": {
+      "acc_name": "帳戶名稱",
+      "acc_name_placeholder": "例如：日常儲蓄",
+      "opening_balance": "開戶餘額",
+      "opening_date": "餘額日期",
+      "institution": "金融機構",
+      "institution_placeholder": "例如：國泰世華",
+      "notes": "備註",
+      "notes_placeholder": "選填備註...",
+      "loan_details": "貸款詳情",
+      "interest_rate": "利率 (%)",
+      "rate_type": "利率類型",
+      "fixed": "固定",
+      "variable": "浮動",
+      "term": "期限 (月)",
+      "term_placeholder": "例如：360",
+      "original_balance": "原始貸款總額",
+      "original_balance_placeholder": "留空則自動偵測",
+      "save_changes": "保存更改"
+    },
+    "detail": {
+      "back": "返回帳戶列表",
+      "archived": "已封存",
+      "market_value": "總市值",
+      "current_balance": "目前餘額",
+      "opening_balance": "開戶餘額",
+      "as_of": "截至",
+      "interest_rate": "利率",
+      "fixed_short": "固",
+      "var_short": "浮",
+      "term_remaining": "剩餘期限",
+      "est_payment": "預計月供",
+      "recent_txns": "最近交易",
+      "no_txns": "未發現交易記錄。"
+    },
+    "validation": {
+      "name_req": "帳戶名稱是必填項",
+      "name_len": "名稱必須在 1 到 100 個字元之間",
+      "type_req": "請選擇帳戶類型",
+      "class_req": "請選擇分類",
+      "currency_req": "幣別代碼是必填項",
+      "currency_format": "必須是 3 位幣別代碼 (如 TWD)",
+      "balance_req": "開戶餘額是必填項"
+    }
+  },
+  "transactions": {
+    "title": "交易明細",
+    "add_transaction": "添加交易",
+    "transfer_funds": "轉帳",
+    "edit_transaction": "編輯交易",
+    "new_transaction": "新交易",
+    "edit_investment": "編輯投資交易",
+    "create_rule": "創建自動化規則",
+    "stats": {
+      "total_count": "交易總數",
+      "uncategorised": "未分類",
+      "income": "收入",
+      "expense": "支出",
+      "loan_payment": "貸款還款",
+      "transfer": "轉帳",
+      "adjustment": "餘額調整",
+      "transfer_in": "轉入",
+      "transfer_out": "轉出"
+    },
+    "filters": {
+      "all_categories": "所有分類",
+      "uncategorised_only": "僅未分類",
+      "all_accounts": "所有帳戶",
+      "search_placeholder": "搜尋描述或商戶...",
+      "loading": "載入中..."
+    },
+    "actions": {
+      "mark_transfer": "標記為轉帳",
+      "create_rule": "創建規則",
+      "delete_confirm_title": "確認刪除",
+      "delete_confirm_desc": "您確定要刪除此交易嗎？",
+      "convert_transfer_title": "轉換為轉帳",
+      "convert_transfer_desc": "為金額為 {amount} 的交易選擇另一個涉及的帳戶：",
+      "select_account": "選擇帳戶",
+      "convert": "轉換",
+      "convert_success": "交易已轉換為轉帳",
+      "bulk_apply": "應用到全部",
+      "clear_category": "清除分類 (設為未分類)",
+      "select_category": "選擇分類",
+      "items_selected": "已選擇 {count} 項",
+      "item_selected": "已選擇 {count} 項",
+      "save_changes": "保存更改",
+      "confirm_transfer": "確認轉帳"
+    },
+    "columns": {
+      "date": "日期",
+      "account": "帳戶",
+      "description": "描述",
+      "category": "分類",
+      "type": "類型",
+      "status": "狀態",
+      "amount": "金額",
+      "actions": "操作"
+    },
+    "types": {
+      "transfer_in": "內部轉入",
+      "transfer_out": "內部轉出",
+      "wealth": "資產交易",
+      "unknown": "未知"
+    },
+    "status": {
+      "posted": "已入帳",
+      "pending": "處理中",
+      "reconciled": "已對帳",
+      "void": "作廢"
+    },
+    "form": {
+      "acc_placeholder": "選擇帳戶",
+      "desc_placeholder": "例如：超市買菜",
+      "merchant_placeholder": "例如：好市多",
+      "tags": "標籤",
+      "tags_placeholder": "按回車添加標籤...",
+      "notes_placeholder": "選填備註...",
+      "from_acc": "支付帳戶",
+      "to_acc": "接收帳戶",
+      "source_placeholder": "選擇付款帳戶...",
+      "dest_placeholder": "選擇收款帳戶...",
+      "transfer_desc_placeholder": "例如：每月的定期儲蓄",
+      "transfer_optional_hint": "留空將使此轉賬保持未匹配狀態。選擇帳戶將自動在目標帳戶中創建對應的轉賬交易。",
+      "jump_hint": "跳轉到關聯帳戶中的此交易"
+    },
+    "import": {
+      "csv_title": "從 CSV 匯入交易",
+      "qif_title": "從 QIF 匯入交易",
+      "ofx_title": "從 OFX 匯入交易",
+      "setup": "設置",
+      "mapping": "欄位對應",
+      "preview": "預覽並確認",
+      "load_template": "載入已保存的範本",
+      "select_template": "選擇範本",
+      "apply_template": "應用範本設置",
+      "target_acc": "目標帳戶",
+      "csv_file": "CSV 檔案",
+      "qif_file": "QIF 檔案",
+      "ofx_file": "OFX 檔案",
+      "header_row": "包含表頭",
+      "delimiter": "分隔符",
+      "date_format": "日期格式",
+      "amt_format": "金額格式",
+      "select_file": "選擇檔案",
+      "select_qif": "選擇 QIF 檔案",
+      "select_ofx": "選擇 OFX 檔案",
+      "mapping_desc": "將必填欄位與 CSV 中的列進行匹配。",
+      "ofx_desc": "OFX 是一種高度結構化的格式。應用將自動處理日期、金額和唯一的交易識別碼。",
+      "debit_label": "支出 (借方)",
+      "credit_label": "收入 (貸方)",
+      "ext_id": "外部 ID (可選)",
+      "save_as_template": "將映射保存為範本",
+      "preview_data": "預覽數據",
+      "save_template_title": "保存匯入範本",
+      "template_name_placeholder": "例如：某銀行 CSV 格式",
+      "template_desc": "保存目前的、日期/金額格式和列對應，以便將來使用。",
+      "save_template_btn": "保存範本",
+      "total": "總計",
+      "valid": "有效",
+      "invalid": "無效",
+      "fuzzy_dupes": "模糊重複",
+      "exact_dupes": "完全重複",
+      "dupe": "重複",
+      "dupes": "重複",
+      "import_rows": "匯入 {count} 行",
+      "preview_limit_note": "* 最多顯示 50 行預覽。無效和重複行將被跳過。",
+      "exact_dupe_tag": "完全重複",
+      "fuzzy_dupe_tag": "模糊重複",
+      "include_checkbox": "包含？",
+      "error_tag": "錯誤",
+      "valid_tag": "有效",
+      "assigned_tag": "已分配",
+      "status_col": "狀態",
+      "errors_col": "錯誤資訊",
+      "payee_memo": "收款人 / 備註",
+      "ext_id_col": "外部 ID (FITID)",
+      "validation": {
+        "file_type_err": "請選擇有效的 CSV 檔案 (.csv)",
+        "qif_type_err": "請選擇有效的 QIF 檔案 (.qif)",
+        "ofx_type_err": "請選擇有效的 OFX 檔案 (.ofx)",
+        "acc_req": "請選擇帳戶。",
+        "file_req": "請選擇 CSV 檔案。",
+        "qif_req": "請上傳 QIF 檔案。",
+        "ofx_req": "請上傳 OFX 檔案。",
+        "parse_err": "解析 CSV 失敗：{error}",
+        "empty_err": "檔案內容為空。",
+        "date_map_req": "日期列對應是必填項。",
+        "desc_map_req": "描述列對應是必填項。",
+        "amt_map_req": "金額列對應是必填項。",
+        "debit_credit_req": "支出或收入列中至少需要對應一個。",
+        "template_save_err": "保存範本失敗：{error}"
+      }
+    },
+    "import_review": {
+      "title": "匯入後審核",
+      "suggested_transfers": "建議轉帳 ({count})",
+      "suggested_transfers_desc": "這些匯入的交易與在其他帳戶中已存在的交易相匹配。連接它們將使它們合併為一個轉帳配對。",
+      "link_as_transfer": "標記為配對轉帳",
+      "link_all": "確認並合併所有轉帳",
+      "no_suggested_transfers": "未發現建議的轉帳交易"
+    },
+    "resolve_btn": "解決",
+    "validation": {
+      "acc_req": "請選擇一個帳戶",
+      "type_req": "請選擇交易類型",
+      "status_req": "請選擇交易狀態",
+      "amt_req": "金額是必填項",
+      "amt_zero": "金額不能為零",
+      "amt_positive": "金額必須大於零",
+      "currency_req": "幣別是必填項",
+      "currency_format": "必須是 3 位幣別代碼 (如 TWD)",
+      "date_req": "日期是必填項",
+      "income_cat_err": "收入交易必須使用收入分類",
+      "expense_cat_err": "支出交易必須使用支出分類",
+      "loan_cat_err": "貸款還款必須使用支出分類",
+      "source_acc_req": "請選擇支付帳戶",
+      "dest_acc_req": "請選擇接收帳戶",
+      "diff_acc_err": "接收帳戶必須與支付帳戶不同"
+    },
+    "rules": {
+      "limit_reached_title": "已達到自動化規則限制",
+      "limit_reached_desc": "免費用戶限制使用 20 條自動化規則。升級到 Pro 版可創建無限規則，實現全流程自動化。",
+      "i_understand": "我明白了",
+      "upgrade_pro": "升級到 Pro 版",
+      "apply_existing_title": "應用到現有交易？",
+      "apply_existing_desc": "您想現在對現有的交易運行此規則嗎？",
+      "yes_apply": "是，立即應用",
+      "later": "稍後",
+      "success_msg": "自動化規則已創建並保存",
+      "apply_success": "規則應用成功。已更新 {count} 條現有交易。"
+    },
+    "investment": {
+      "buy": "買入",
+      "sell": "賣出",
+      "deposit": "投資入金",
+      "withdrawal": "投資出金",
+      "trade": "交易"
+    }
+  },
+  "budgets": {
+    "title": "預算管理",
+    "copy_from_btn": "複製預算自...",
+    "category_budget_title": "分類預算 — {ym}",
+    "hint": "點擊任何預算單元格以設置或更新金額。按 Tab 鍵或點擊外部即可保存。",
+    "empty_state": "{ym} 沒有預算數據。點擊單元格輸入預算金額，或使用「複製預算自...」從其他月份複製。",
+    "copy_modal_title": "從其他月份複製預算",
+    "copy_no_months": "未發現其他有預算數據的月份。",
+    "copy_desc": "將預算金額複製到 {ym}，來源：",
+    "select_source_month": "選擇來源月份...",
+    "copy_note": "僅會添加 {ym} 中尚未設置預算的分類。",
+    "copy_success": "已從 {month} 複製 {count} 項預算",
+    "copy_success_plural": "已從 {month} 複製 {count} 項預算",
+    "total_budgeted": "預算總額",
+    "total_spent": "已支出",
+    "remaining": "餘額",
+    "over_budget": "超支",
+    "uncategorised_spend": "未分類支出",
+    "uncategorised_hint": "不包含在上述預算中",
+    "category": "{count} 個分類",
+    "categories": "{count} 個分類",
+    "columns": {
+      "category": "分類",
+      "budget": "預算",
+      "spent": "已支出",
+      "remaining": "餘額",
+      "progress": "進度"
+    },
+    "set_budget_placeholder": "設置預算...",
+    "no_budget_set": "未設置預算",
+    "validation": {
+      "load_failed": "載入預算失敗：{error}"
+    }
+  },
+  "reports": {
+    "title": "報表分析",
+    "tabs": {
+      "spending": "收入 vs 支出",
+      "cashflow": "現金流",
+      "heatmap": "支出熱力圖",
+      "forecast": "現金流預測",
+      "merchants": "熱門商戶"
+    },
+    "spending": {
+      "title": "收入 vs 支出",
+      "run_report": "生成報表",
+      "export_csv": "匯出 CSV",
+      "summary": {
+        "income": "總收入",
+        "expenses": "總支出",
+        "net_cash_flow": "淨現金流",
+        "savings_rate": "儲蓄率"
+      },
+      "monthly_breakdown": "每月細目",
+      "monthly_table": {
+        "month": "月份",
+        "income": "收入",
+        "expenses": "支出",
+        "net": "結餘"
+      },
+      "category_table": {
+        "title": "按分類劃分的 {kind}",
+        "no_data": "所選範圍內沒有 {kind} 交易。",
+        "columns": {
+          "category": "分類",
+          "total": "總計",
+          "txns": "筆數",
+          "pct": "佔比"
+        }
+      },
+      "chart": {
+        "title": "每月收入 vs 支出",
+        "income": "收入",
+        "expenses": "支出",
+        "net": "結餘"
+      },
+      "no_data": "所選範圍內沒有數據。",
+      "empty_state": "選擇日期範圍並點擊生成報表。",
+      "detail_modal_title": "細目：{category}",
+      "fetching_details": "正在獲取交易詳情...",
+      "showing_txns": "顯示所選期間的 {count} 筆交易。",
+      "detail_columns": {
+        "date": "日期",
+        "account": "帳戶",
+        "description": "描述",
+        "amount": "金額",
+        "actions": "操作"
+      }
+    },
+    "cash_flow": {
+      "title": "現金流",
+      "refresh": "刷新",
+      "periods": {
+        "30d": "30 天",
+        "90d": "90 天",
+        "365d": "365 天",
+        "ytd": "今年以來",
+        "custom": "自定義"
+      },
+      "summary": {
+        "total_inflow": "總流入",
+        "total_outflow": "總流出",
+        "surplus_deficit": "盈餘 / 赤字"
+      },
+      "breakdown": {
+        "inflow": "流入來源",
+        "outflow": "支出構成",
+        "surplus": "盈餘 (儲蓄)"
+      },
+      "sankey": {
+        "empty_hint": "添加一些帶分類的交易，即可查看現金流向圖。",
+        "cash_flow": "現金流",
+        "surplus": "盈餘",
+        "uncategorized": "未分類"
+      },
+      "no_data": "所選期間內未發現交易數據。"
+    },
+    "heatmap": {
+      "title": "每日支出熱力圖",
+      "run": "運行",
+      "visual": {
+        "high": "高",
+        "low": "低"
+      },
+      "days": [
+        "週日",
+        "週一",
+        "週二",
+        "週三",
+        "週四",
+        "週五",
+        "週六"
+      ],
+      "summary": {
+        "total_spent": "總支出",
+        "avg_active": "活躍日均支出",
+        "active_days": "支出活躍天數",
+        "highest_day": "單日最高支出"
+      },
+      "intensity": "支出強度 — {year}",
+      "no_data": "{year} 年未發現支出交易。",
+      "top_days": "支出最高的 10 天",
+      "table": {
+        "rank": "排名",
+        "date": "日期",
+        "amount": "金額"
+      }
+    },
+    "merchants": {
+      "title": "熱門商戶",
+      "run": "運行",
+      "top_n": "前 {n} 名",
+      "panel_title": "主要消費目的地",
+      "panel_subtitle": "與上一個同等期間相比",
+      "no_data": "所選期間內未發現支出交易。",
+      "prev_label": "上期: {amt}",
+      "no_history": "無歷史記錄",
+      "table": {
+        "rank": "#",
+        "name": "商戶",
+        "spend": "總支出",
+        "trend": "環比趨勢",
+        "activity": "活躍度 (期間)"
+      }
+    },
+    "forecast": {
+      "title": "現金流預測",
+      "refresh": "刷新",
+      "accounts": "帳戶：",
+      "all_cash": "所有現金帳戶",
+      "confidence": {
+        "high": "高",
+        "medium": "中",
+        "low": "低"
+      },
+      "frequency": {
+        "weekly": "每週",
+        "fortnightly": "每兩週",
+        "monthly": "每月",
+        "quarterly": "每季度",
+        "yearly": "每年"
+      },
+      "summary": {
+        "today_balance": "今日餘額",
+        "projected_horizon": "{n} 天後預計餘額",
+        "lowest_balance": "預計最低餘額",
+        "recurring_detected": "檢測到的週期性項目",
+        "all_cash_accounts": "所有現金類帳戶",
+        "days_below_zero": "{count} 天低於零",
+        "no_negative_days": "沒有低於零的天數",
+        "items_summary": "{income} 項收入 · {expense} 項支出"
+      },
+      "chart_title": "預計餘額與每日事件 — 未來 {n} 天",
+      "chart": {
+        "projected_balance": "預計餘額",
+        "incoming": "預計收入",
+        "outgoing": "預計支出",
+        "today": "今天",
+        "zero_line": "$0"
+      },
+      "recurring_title": "檢測到的週期性交易",
+      "no_patterns": "未檢測到週期性模式。匯入更多交易以提高準確性。",
+      "table": {
+        "desc": "描述",
+        "type": "類型",
+        "freq": "頻率",
+        "avg_amt": "平均金額",
+        "next_occurrence": "下次發生",
+        "confidence": "可信度",
+        "income_tag": "↑ 收入",
+        "expense_tag": "↓ 支出",
+        "more_count": "+還有 {count} 個"
+      },
+      "upcoming_title": "近期事件 (未來 14 天)",
+      "no_upcoming": "未來 14 天內沒有預計的週期性事件。"
+    },
+    "pro_gate": {
+      "heatmap_title": "每日支出熱力圖",
+      "heatmap_desc": "查看全年每一天的支出強度 — 一目了然地發現習慣、異常值和季節性模式。",
+      "forecast_title": "現金流預測",
+      "forecast_desc": "自動檢測週期性收入和支出，然後預測您未來 30、60 或 90 天的帳戶餘額。",
+      "merchants_title": "熱門商戶分析",
+      "merchants_desc": "通過詳細的商戶細目、活躍趨勢圖以及週期環比對比，了解您的資金去向。",
+      "upgrade_btn": "升級到 Covely PRO",
+      "learn_more": "了解有關 Pro 功能的更多資訊",
+      "feature_visual": "高級視覺流向分析",
+      "feature_unlimited": "無限的自動化與報表",
+      "premium_note": "包含所有高級功能且無限制。"
+    },
+    "validation": {
+      "txn_not_found": "未找到交易",
+      "load_txn_failed": "載入交易失敗：{error}",
+      "update_success": "交易已更新",
+      "update_failed": "更新失敗：{error}"
+    }
+  },
+  "wealth": {
+    "title": "資產管理",
+    "tabs": {
+      "portfolio": "📈 投資組合",
+      "securities": "🏛️ 證券列表"
+    },
+    "overview": "財富概覽",
+    "refresh": "刷新",
+    "record_trade": "記錄交易",
+    "kpi": {
+      "portfolio_value": "投資組合市值",
+      "cost_basis": "總成本基礎",
+      "unrealized_gl": "浮盈/浮虧",
+      "realized_gl": "已實現盈亏"
+    },
+    "holdings": {
+      "title": "目前持倉",
+      "columns": {
+        "asset": "資產",
+        "units": "份額/數量",
+        "avg_cost": "持倉均價",
+        "price": "現價",
+        "value": "市值",
+        "gl_unrealized": "浮盈/浮虧"
+      },
+      "view_action": "查看",
+      "unknown": "未知"
+    },
+    "allocation": {
+      "by_asset": "按資產",
+      "by_type": "按類型",
+      "title": "資產類型分配",
+      "pro_message": "升級到 Pro 版以查看所有資產類別和分類的分配情況。",
+      "chart_asset": "資產分配",
+      "chart_type": "類型分配",
+      "other": "其他"
+    },
+    "securities": {
+      "title": "證券與資產",
+      "subtitle": "管理您的投資領域。價格需在此處手動追蹤。",
+      "sync_prices": "同步價格 (Yahoo)",
+      "add_new": "添加新資產",
+      "edit_asset": "編輯資產",
+      "update_price": "更新市場價格",
+      "columns": {
+        "symbol": "代碼",
+        "name": "名稱",
+        "type": "類型",
+        "latest_price": "最新價格",
+        "actions": "操作"
+      },
+      "types": {
+        "stock_etf": "股票/ETF",
+        "crypto": "加密貨幣",
+        "managed_fund": "管理基金",
+        "cash": "現金",
+        "other": "其他",
+        "stock": "股票",
+        "mf_etf": "MF/ETF",
+        "bonds": "Bonds",
+        "commodities": "Commodities"
+      },
+      "actions": {
+        "update_price": "更新價格",
+        "edit": "編輯",
+        "delete": "刪除"
+      },
+      "delete_confirm": "移除 {symbol}？交易記錄將保留但不再關聯。",
+      "messages": {
+        "updated": "證券資訊已更新",
+        "added": "證券已添加",
+        "removed": "證券已移除",
+        "price_updated": "價格已更新",
+        "sync_finished": "同步完成：{success} 個成功，{fail} 個失敗。",
+        "sync_success_multi": "已更新 {count} 個證券的价格。"
+      },
+      "price_form": {
+        "updating_for": "正在更新價格：",
+        "price": "價格",
+        "as_of_date": "截至日期",
+        "cancel": "取消",
+        "update_btn": "更新價格"
+      },
+      "form": {
+        "labels": {
+          "symbol": "代碼 / 識別碼",
+          "name": "全稱",
+          "type": "資產類型",
+          "currency": "幣別",
+          "exchange": "交易所 (可選)"
+        },
+        "placeholders": {
+          "symbol": "例如：2330.TW, BTC, AAPL",
+          "name": "例如：台積電",
+          "currency": "TWD",
+          "exchange": "例如：證交所, 幣安"
+        },
+        "feedback": {
+          "exchange_suffix": "Yahoo Finance 需要包含交易所後綴 (例如：.TW 為證交所, .TWO 為櫃買中心, .HK 為港股)。"
+        },
+        "validation": {
+          "symbol_req": "代碼是必填項",
+          "name_req": "名稱是必填項",
+          "type_req": "類型是必填項"
+        },
+        "actions": {
+          "cancel": "取消",
+          "save_changes": "保存更改",
+          "add_asset": "添加資產"
+        },
+        "types": {
+          "stock_etf": "股票 / ETF",
+          "crypto": "加密貨幣",
+          "managed_fund": "管理基金",
+          "other": "其他手動資產",
+          "cash": "現金",
+          "stock": "股票",
+          "mf_etf": "MF / ETF",
+          "bonds": "Bonds",
+          "commodities": "Commodities"
+        }
+      },
+      "txn_list": {
+        "empty": "未發現此證券的交易記錄。",
+        "unknown_acc": "未知帳戶",
+        "columns": {
+          "date": "日期",
+          "type": "類型",
+          "account": "帳戶",
+          "units": "份額",
+          "price": "價格",
+          "total": "總計",
+          "actions": "操作"
+        },
+        "actions": {
+          "edit": "編輯"
+        }
+      }
+    },
+    "form": {
+      "labels": {
+        "account": "帳戶",
+        "txn_type": "交易類型",
+        "date": "日期",
+        "security": "證券 / 資產",
+        "units": "份額/數量",
+        "price": "價格",
+        "commission": "佣金/手續費",
+        "notes": "備註",
+        "deposit_amt": "入金金額",
+        "withdraw_amt": "出金金額"
+      },
+      "types": {
+        "buy": "買入",
+        "sell": "賣出",
+        "deposit": "現金轉入",
+        "withdraw": "現金轉出"
+      },
+      "placeholders": {
+        "notes": "選填備註...",
+        "amount": "0.00"
+      },
+      "actions": {
+        "delete": "刪除",
+        "cancel": "取消",
+        "save_changes": "保存更改",
+        "record_txn": "記錄交易"
+      },
+      "confirm_delete": "您確定要刪除此交易嗎？",
+      "messages": {
+        "deleted": "交易已刪除",
+        "saved": "更改已保存",
+        "recorded": "交易已記錄",
+        "delete_failed": "刪除失敗：{error}",
+        "save_failed": "保存失敗：{error}"
+      }
+    },
+    "modals": {
+      "record_txn": "記錄投資交易",
+      "history": "交易歷史",
+      "edit_txn": "編輯交易"
+    }
+  },
+  "settings": {
+    "title": "系統設定",
+    "tabs": {
+      "preferences": "個人偏好",
+      "subscription": "訂閱管理",
+      "currency": "貨幣與匯率",
+      "categories": "分類管理",
+      "automation": "自動化規則",
+      "data": "數據與備份"
+    },
+    "user_profile": "個人資料",
+    "profile_desc": "管理您的個人資訊以及在應用中的顯示方式。",
+    "identity": "身份標識",
+    "display_name": "顯示名稱",
+    "enter_name": "輸入您的名稱",
+    "general_settings": "常規設定",
+    "general_desc": "管理您的區域格式和預設貨幣。",
+    "regional": "區域設定",
+    "app_language": "介面語言",
+    "default_currency": "預設貨幣",
+    "locale": "區域標識",
+    "date_format": "日期格式",
+    "preview": "預覽",
+    "appearance": "外觀設定",
+    "appearance_desc": "自定義應用程式的外觀。",
+    "visual_theme": "視覺主題",
+    "menu_layout": "選單版面",
+    "menu_layouts": {
+      "modern": "現代側邊欄",
+      "classic": "經典 MS Money 選單"
+    },
+    "security": "安全設定",
+    "security_desc": "管理您的帳戶安全和身份驗證方法。",
+    "biometric_auth": "生物識別身份驗證",
+    "enable_biometric": "啟用生物識別解鎖",
+    "biometric_desc": "使用設備的生物識別感測器解鎖應用程式。",
+    "sample_preview": "樣式預覽",
+    "about": "關於應用",
+    "version": "版本",
+    "about_tagline": "您的私密、本地優先的個人財務追蹤專家。",
+    "updates": "軟體更新",
+    "check_for_updates": "檢查更新",
+    "check_for_updates_desc": "在應用程式啟動時自動檢查新版本。",
+    "pref_updated": "偏好設定已更新",
+    "pref_failed": "保存偏好設定失敗",
+    "data_management": "數據管理",
+    "data_desc": "備份、還原和匯出您的個人財務數據。",
+    "privacy_note_title": "隱私說明",
+    "privacy_note_desc": "您的所有數據都存儲在此機器本地。我們建議定期備份到外部驅動器或安全的雲存儲。",
+    "db_backup": "數據庫備份",
+    "last_backup": "上次備份",
+    "never": "從未備份",
+    "backup_folder": "備份資料夾",
+    "no_folder": "未選擇資料夾",
+    "select": "選擇...",
+    "db_backup_desc": "創建數據庫檔案的直接副本。這是在不同機器間移動數據的最佳方式。",
+    "create_backup_btn": "立即創建備份",
+    "restore_btn": "還原...",
+    "history_maint": "歷史數據維護",
+    "rebuild_history_desc": "通過重新計算過去 6 個月內每個週一的餘額，重新生成您的淨資產歷史。",
+    "rebuild_history_btn": "重建每週歷史數據",
+    "maintenance": "維護操作",
+    "destructive_ops": "破壞性操作，請謹慎使用。",
+    "reset_all_btn": "重置所有數據",
+    "load_demo_btn": "載入演示數據",
+    "reset_confirm": "這將永久刪除所有帳戶和交易。您確定嗎？",
+    "demo_confirm": "這將清除您目前的數據並替換為示例記錄。是否繼續？",
+    "demo_empty_only": "演示數據只能載入到空工作區中。請先執行「重置所有數據」。",
+    "backup_success": "數據庫備份創建成功",
+    "backup_failed": "備份失敗",
+    "restore_failed": "還原失敗",
+    "reset_success": "所有數據已清除",
+    "demo_success": "演示數據載入成功",
+    "history_success": "歷史數據重建完成！",
+    "export_data": "匯出全部資料",
+    "export_data_desc": "將所有資料匯出為 ZIP 壓縮包，內含每張表的 CSV 檔案。適合在 Excel 中分析或遷移至其他工具。",
+    "export_data_btn": "匯出為 ZIP",
+    "export_data_success": "資料匯出成功",
+    "export_data_failed": "匯出失敗",
+    "themes": {
+      "system": "跟隨系統",
+      "light": "淺色模式",
+      "dark": "深色模式"
+    }
+  },
+  "help": {
+    "title": "幫助與支援",
+    "subtitle": "查找答案、了解基礎知識並與我們聯繫。",
+    "getting_started": "快速入門",
+    "faq_title": "常見問題解答",
+    "security_title": "安全與隱私",
+    "still_need_help": "仍需幫助？",
+    "contact_support": "聯繫支持",
+    "guides": {
+      "accounts_title": "創建您的第一個帳戶",
+      "accounts_desc": "添加您的銀行帳戶、信用卡或投資組合以開始追蹤餘額。",
+      "import_title": "匯入您的交易記錄",
+      "import_desc": "從銀行下載 CSV、QIF 或 OFX 檔案並將其匯入以查看您的支出歷史。",
+      "categories_title": "使用分類進行組織",
+      "categories_desc": "預設的分類集已準備就緒。根據您的生活方式自定義它們，解鎖強大的支出洞察。"
+    },
+    "faqs": {
+      "import": {
+        "q": "如何匯入我的銀行交易？",
+        "a": "您可以使用 CSV、QIF 或 OFX 檔案匯入交易。可以從「帳戶」頁面（針對特定帳戶）或「交易」頁面（全局匯入）觸發匯入過程。"
+      },
+      "import_transfers": {
+        "q": "Covely 如何在匯入期間識別和連結轉帳？",
+        "a": "當您匯入交易時，Covely 會自動掃描不同帳戶之間的潛在轉帳。它會尋找其他帳戶中金額完全相同但符號相反的交易（例如，從支票帳戶流出 50 美元與存入儲蓄帳戶的 50 美元相匹配），這些交易發生時間在 +/- 2 天的窗口內。在匯入後審核期間，系統會向您提示「建議轉帳」，您可以一鍵將它們配對並連結。"
+      },
+      "security": {
+        "q": "我的財務數據安全嗎？",
+        "a": "絕對安全。Covely 是一個本地優先的應用程式。您的數據直接存儲在您機器上的加密數據庫中。我們絕不會將您的個人財務記錄上傳到任何雲服務器。"
+      },
+      "backup": {
+        "q": "如何備份我的數據？",
+        "a": "您可以在「設定 > 安全」中設定自動備份路徑。我們建議選擇一個與安全雲提供商（如 iCloud 或 Dropbox）同步的資料夾，以獲得額外的安心。"
+      },
+      "currency": {
+        "q": "我可以管理多種貨幣嗎？",
+        "a": "可以！您可以為每個帳戶單獨設定貨幣。儀表板將自動使用實時匯率將所有內容轉換為您的「基礎貨幣」（可在設定中配置）。"
+      },
+      "windows_install": {
+        "q": "Windows 阻止安裝 Covely 時該怎麼辦？",
+        "a": "在 Windows 11 (24H2/25H2) 上，智慧應用程式控制 (Smart App Control) 可能會阻止安裝未識別的應用程式。您可以臨時將其關閉，安裝 Covely，然後再重新打開：\n\n用戶步驟：\n1. 打開「設定」 → 「隱私權與安全性」 → 「Windows 安全性」\n2. 點擊「應用程式與瀏覽器控制」\n3. 點擊「智慧應用程式控制設定」\n4. 點擊「關閉」\n5. 安装 Covely\n6. 重啟電腦（必須）\n7. 重新打開智慧應用程式控制"
+      },
+      "classic_layout": {
+        "q": "什麼是經典版面，如何切換到經典版面？",
+        "a": "經典版面（Classic Layout）提供了一種懷舊的、受 Microsoft Money 啟發的桌面體驗，其特色包括內容相關的任務側邊欄、深層連結的快速操作以及經典排版。要切換到經典版面，請打開「系統設定 > 環境偏好」，找到「選單樣式」偏好，選擇「經典版面」並應用您的選擇。您可以隨時切回現代版面。"
+      }
+    },
+    "security_desc": "Covely 構建在 **隱私優先** 的架構之上。與許多財務應用不同，您的敏感數據絕不會存儲在我們的服務器上。",
+    "security_list": {
+      "local_db": "純本地數據庫",
+      "encryption": "AES-256-GCM 備份加密",
+      "no_tracking": "無追蹤或遙測行為"
+    },
+    "support_desc": "找不到您要找的內容？請聯繫我們的支持團隊，我們會盡快回復您。",
+    "app_info": "Covely Finance 桌面版 — 版本 {version}",
+    "modal": {
+      "title": "聯繫支持",
+      "topic": "主題",
+      "message": "消息內容",
+      "placeholder": "我們能為您提供什麼幫助？",
+      "cancel": "取消",
+      "send": "通過郵件發送",
+      "opening_client": "正在打開您的郵件客戶端...",
+      "failed": "無法打開郵件客戶端。請直接發郵件至 covelysupport@ourcrmonline.com。",
+      "topics": {
+        "general": "常規諮詢",
+        "bug": "問題反饋",
+        "feature": "功能建議"
+      }
+    }
+  },
+  "auth": {
+    "lock_vault": "鎖定保險庫"
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "刪除",
+    "edit": "編輯",
+    "date": "日期",
+    "account": "帳戶",
+    "description": "描述",
+    "amount": "金額",
+    "actions": "操作",
+    "payee": "收款人",
+    "name": "名稱",
+    "balance": "餘額",
+    "currency": "貨幣",
+    "number": "數值",
+    "import_csv": "匯入 CSV",
+    "import_qif": "匯入 QIF",
+    "import_ofx": "匯入 OFX",
+    "per_page": "每頁 {count} 條",
+    "merchant": "商戶",
+    "category": "分類",
+    "status": "狀態",
+    "type": "類型",
+    "tags": "標籤",
+    "notes": "備註",
+    "back": "返回",
+    "next": "下一步",
+    "from_date": "起始日期",
+    "to_date": "截止日期",
+    "jump": "跳轉"
+  },
+  "categories": {
+    "Income": "收入",
+    "Salary & Wages": "工資薪金",
+    "Dividend": "股息",
+    "Rental": "租金收入",
+    "Refund": "退款",
+    "Housing": "住房",
+    "Rent": "房租",
+    "Utilities": "公共事業",
+    "Electricity": "電費",
+    "Internet": "網費",
+    "Groceries": "雜貨",
+    "Dining & Eating Out": "餐飲美食",
+    "Takeaway": "外賣",
+    "Transport": "交通",
+    "Entertainment": "娛樂",
+    "Streaming Services": "流媒體服務",
+    "Shopping": "購物",
+    "Financial": "金融",
+    "Loan Repayment": "貸款還款",
+    "Interest Paid": "利息支出"
+  },
+  "classic_sidebar": {
+    "add_transaction": "新增交易",
+    "add_account": "新增帳戶",
+    "global_search": "全域搜尋",
+    "my_accounts": "我的帳戶",
+    "transactions_ledger": "交易分類帳",
+    "cash_flow_analysis": "現金流分析",
+    "more": "更多",
+    "recurring_bills": "定期帳單",
+    "bills_and_payments": "帳單與付款",
+    "active_budgets": "有效預算",
+    "budget_planner": "預算規劃",
+    "financial_reports": "財務報告",
+    "income_vs_expense": "收入與支出",
+    "cash_flow_forecast": "現金流預測",
+    "spend_heatmap": "支出熱力圖",
+    "wealth_portfolios": "財富與投資組合",
+    "portfolio_tracker": "投資組合追蹤",
+    "securities": "證券",
+    "settings": "設定",
+    "preferences": "偏好設定",
+    "categories": "分類",
+    "automation_rules": "自動化規則",
+    "subscription": "訂閱",
+    "goal_planning": "目標規劃",
+    "debt_reducer": "債務減輕",
+    "future_estimator": "未來估算",
+    "tax_summaries": "稅務摘要",
+    "tax_calculator": "稅務計算機",
+    "business_tax_sheet": "商業稅務表",
+    "tax_write_offs": "稅務減免",
+    "banking_badge": "銀行",
+    "frequent_actions": "常用操作",
+    "create_new_account": "建立新帳戶",
+    "import_data": "匯入資料",
+    "transfer_fund": "轉帳",
+    "configure_categories": "設定分類",
+    "useful_resources": "實用資源",
+    "currency_rates": "貨幣與匯率",
+    "export_data": "匯出資料",
+    "budgeting_badge": "預算",
+    "analyze_expenses": "分析支出",
+    "assign_categories": "分配分類",
+    "investing_badge": "投資",
+    "wealth_tracking_tools": "財富追蹤工具",
+    "add_new_asset": "新增資產",
+    "sync_price": "同步價格",
+    "record_trade": "記錄交易",
+    "reports_badge": "報告",
+    "report_sheets": "報告表",
+    "merchant_analysis": "商家分析",
+    "recurring_badge": "定期付款",
+    "settings_support": "設定與支援",
+    "user_preferences": "用戶偏好",
+    "currencies_rates": "貨幣與匯率",
+    "covely_license": "Covely 授權",
+    "help_center": "幫助中心",
+    "help_and_support": "幫助與支援",
+    "back_to_main_menu": "返回主選單",
+    "lock_vault": "鎖定保險庫",
+    "lock_action": "鎖定",
+    "go_to_dashboard": "前往儀表板",
+    "home_action": "首頁"
+  }
+}

@@ -1,0 +1,1142 @@
+{
+  "nav": {
+    "dashboard": "Tablero",
+    "accounts": "Cuentas",
+    "transactions": "Transacciones",
+    "budgets": "Presupuestos",
+    "wealth": "Patrimonio",
+    "reports": "Informes",
+    "recurring": "Recurrentes",
+    "settings": "Ajustes",
+    "help": "Ayuda y Soporte"
+  },
+  "recurring": {
+    "title": "Pagos Recurrentes",
+    "subtitle": "Administra tus suscripciones, facturas y ahorros automáticos.",
+    "patterns_tab": "Suscripciones Activas",
+    "calendar_tab": "Calendario",
+    "discovery_tab": "Descubrimiento IA",
+    "discovery_hint": "Hemos escaneado tu historial y encontrado {count} posibles pagos recurrentes.",
+    "empty_patterns": "Aún no se han configurado patrones recurrentes activos.",
+    "empty_discovery": "Aún no se detectan nuevos patrones. Intenta importar más historial.",
+    "upcoming_bills": "Próximas Facturas",
+    "due_soon": "Vence Pronto",
+    "overdue": "Vencido",
+    "due_in_days": "Vence en {count} días",
+    "due_today": "Vence Hoy",
+    "confidence_score": "{pct}% de Confianza de Coincidencia",
+    "approve_btn": "Confirmar Suscripción",
+    "ignore_btn": "Ignorar",
+    "frequencies": {
+      "weekly": "Semanal",
+      "biweekly": "Bisemanal",
+      "monthly": "Mensual",
+      "quarterly": "Trimestral",
+      "annual": "Anual"
+    },
+    "form": {
+      "payee": "Nombre del Beneficiario",
+      "amount": "Monto Típico",
+      "frequency": "Frecuencia",
+      "next_date": "Próxima Fecha de Vencimiento",
+      "is_active": "Activo",
+      "save": "Guardar Patrón",
+      "delete": "Dejar de Rastrear"
+    }
+  },
+  "header": {
+    "good_morning": "Buenos días",
+    "good_afternoon": "Buenas tardes",
+    "good_evening": "Buenas noches",
+    "greeting_subtitle": "Esto es lo que está pasando con tus finanzas hoy.",
+    "new_btn": "Nuevo",
+    "new_transaction": "Nueva Transacción",
+    "new_account": "Nueva Cuenta",
+    "import_data": "Importar Datos"
+  },
+  "dashboard": {
+    "title": "Tablero",
+    "net_worth": "Patrimonio Neto",
+    "total_assets": "Activos Totales",
+    "total_liabilities": "Pasivos Totales",
+    "cash_flow": "Flujo de Caja",
+    "recent_transactions": "Transacciones Recientes",
+    "net_worth_history": "Historial de Patrimonio",
+    "net_worth_history_hint": "Importa más datos para ver las tendencias a lo largo del tiempo",
+    "loading_metrics": "Cargando métricas...",
+    "view_all": "Ver Todo",
+    "ai_insights": "Análisis IA",
+    "demo_mode_alert": "Modo Demostración Activo: Estás explorando Covely con datos de muestra. ¿Listo para rastrear tus finanzas reales?",
+    "clear_demo_btn": "Limpiar Datos Demo y Empezar de Cero",
+    "clear_demo_failed": "Error al limpiar datos demo: {error}",
+    "history_rebuilt": "¡Historial reconstruido! Actualizados {count} resúmenes semanales.",
+    "history_rebuild_failed": "Error al actualizar el historial: {error}",
+    "refresh_history_tooltip": "Recalcular historial desde las transacciones",
+    "spending_breakdown": "Desglose de Gastos",
+    "edit_transaction": "Editar Transacción",
+    "allocation_detail": "Detalle de Asignación",
+    "kpi": {
+      "no_change": "— Sin cambios",
+      "liabilities_growing": "↑ Pasivos creciendo",
+      "liabilities_reducing": "↓ Pasivos reduciendo",
+      "up_from_last": "↑ Mayor que el periodo anterior",
+      "down_from_last": "↓ Menor que el periodo anterior",
+      "vs_last_period": "vs periodo anterior"
+    },
+    "allocation": {
+      "title": "Asignación de Inversiones",
+      "subtitle": "Saldos de activos actuales por tipo",
+      "empty": "No hay saldos de activos para mostrar",
+      "of_total": "{pct}% del total"
+    },
+    "spending": {
+      "title": "Gastos por Categoría",
+      "subtitle": "Gastos en los últimos 30 días",
+      "empty": "No hay gastos en los últimos 30 días",
+      "last_30_days": "últimos 30 días",
+      "of_spending": "{pct}% del gasto",
+      "uncategorised": "Sin categoría"
+    },
+    "ranges": {
+      "1m": "1M",
+      "3m": "3M",
+      "6m": "6M",
+      "1y": "1A",
+      "all": "Todo"
+    },
+    "insights": {
+      "negative_balance": "⚠️ {name} tiene un saldo negativo — verifica las transacciones no conciliadas.",
+      "nw_up": "✅ El patrimonio neto ha aumentado desde el mes pasado.",
+      "nw_down": "📉 El patrimonio neto disminuyó desde el mes pasado — revisa los gastos.",
+      "nw_flat": "📊 El patrimonio neto se mantiene estable. Importa más transacciones para ver tendencias.",
+      "high_debt": "💳 Tienes {count} cuenta(s) de pasivo por encima de {amount} — rastrea el progreso del pago.",
+      "healthy_debt": "ℹ️ No se detectaron cuentas de pasivo con saldo alto."
+    },
+    "snapshots": {
+      "title": "Instantáneas de Patrimonio",
+      "take_btn": "📸 Instantánea de Hoy",
+      "empty": "No hay instantáneas aún. Haz clic en \"Instantánea de Hoy\" para comenzar.",
+      "success_saved": "Instantánea guardada para el {date}",
+      "delete_confirm": "¿Eliminar esta instantánea permanentemente?",
+      "delete_btn": "Eliminar",
+      "columns": {
+        "date": "Fecha",
+        "assets": "Activos",
+        "liabilities": "Pasivos",
+        "net_worth": "Patrimonio"
+      }
+    },
+    "health": {
+      "title": "Salud Financiera",
+      "liquidity": "Liquidez",
+      "liquidity_desc": "Fondo de Emergencia: Meses que puede cubrir de gastos promedio con activos líquidos actuales. (Bueno: 6+, Aceptable: 3+, Vigilar: < 1.5)",
+      "liquidity_value": "{count} Meses",
+      "savings": "Tasa de Ahorro",
+      "savings_desc": "Porcentaje de ingresos mensuales que queda después de gastos y deuda. (Bueno: 20%+, Aceptable: 10%+, Vigilar: < 0%)",
+      "savings_value": "{pct}%",
+      "dti": "Relación Deuda-Ingreso",
+      "dti_desc": "Porcentaje de ingresos mensuales utilizado para pagar deudas. (Bueno: < 30%, Aceptable: < 36%, Vigilar: > 43%)",
+      "dti_value": "{pct}%",
+      "risk": "Activos de Riesgo",
+      "risk_desc": "Porcentaje de activos totales en cuentas de alta volatilidad (Inversiones + Cripto). (Bueno: 20-70%, Aceptable: < 20%)",
+      "risk_value": "{pct}%",
+      "ratings": {
+        "good": "Bueno",
+        "okay": "Aceptable",
+        "to_improve": "A Mejorar",
+        "bad": "Vigilar"
+      }
+    }
+  },
+  "accounts": {
+    "title": "Cuentas",
+    "add_account": "Añadir Cuenta",
+    "view_import_history": "Ver Historial de Importación",
+    "edit_account": "Editar Cuenta",
+    "new_account": "Nueva Cuenta",
+    "audit_results": "Resultados de Auditoría",
+    "audit_desc": "Este recálculo reproduce todas las transacciones en orden cronológico para reconstruir el libro mayor histórico.",
+    "txn_count": "Número de Transacciones",
+    "date_range": "Rango de Fechas",
+    "start_balance": "Saldo Inicial",
+    "end_balance": "Saldo Final Calculado",
+    "audit_failed": "Auditoría fallida",
+    "show_archived": "Mostrar archivadas",
+    "columns": {
+      "name": "Nombre",
+      "type": "Tipo",
+      "classification": "Clasificación",
+      "txns": "# Trans.",
+      "balance": "Saldo Actual",
+      "actions": "Acciones"
+    },
+    "actions": {
+      "view": "Ver",
+      "edit": "Editar",
+      "txns": "Trans.",
+      "import": "Importar",
+      "audit": "Auditar",
+      "archive": "Archivar",
+      "unarchive": "Desarchivar"
+    },
+    "types": {
+      "checking": "Corriente",
+      "savings": "Ahorros",
+      "credit_card": "Tarjeta de Crédito",
+      "loan": "Préstamo",
+      "investment": "Inversión",
+      "property": "Propiedad",
+      "cash": "Efectivo",
+      "crypto": "Cripto",
+      "vehicle": "Vehículo",
+      "other": "Otro"
+    },
+    "classifications": {
+      "asset": "Activo",
+      "liability": "Pasivo"
+    },
+    "form": {
+      "acc_name": "Nombre de la Cuenta",
+      "acc_name_placeholder": "ej. Ahorros Diarios",
+      "opening_balance": "Saldo de Apertura",
+      "opening_date": "Fecha de Saldo Inicial",
+      "institution": "Institución",
+      "institution_placeholder": "ej. Banco Santander",
+      "notes": "Notas",
+      "notes_placeholder": "Notas opcionales...",
+      "loan_details": "Detalles del Préstamo",
+      "interest_rate": "Tasa de Interés (%)",
+      "rate_type": "Tipo de Tasa",
+      "fixed": "Fija",
+      "variable": "Variable",
+      "term": "Plazo (Meses)",
+      "term_placeholder": "ej. 360",
+      "original_balance": "Saldo Original",
+      "original_balance_placeholder": "Deja en blanco para auto-detectar",
+      "save_changes": "Guardar Cambios"
+    },
+    "detail": {
+      "back": "Volver a Cuentas",
+      "archived": "Archivada",
+      "market_value": "Valor de Mercado Total",
+      "current_balance": "Saldo Actual",
+      "opening_balance": "Saldo de Apertura",
+      "as_of": "a fecha de",
+      "interest_rate": "Tasa de Interés",
+      "fixed_short": "Fija",
+      "var_short": "Var",
+      "term_remaining": "Plazo Restante",
+      "est_payment": "Pago Estimado",
+      "recent_txns": "Transacciones Recientes",
+      "no_txns": "No se encontraron transacciones."
+    },
+    "validation": {
+      "name_req": "El nombre de la cuenta es obligatorio",
+      "name_len": "El nombre debe tener entre 1 y 100 caracteres",
+      "type_req": "Por favor selecciona un tipo de cuenta",
+      "class_req": "Por favor selecciona una clasificación",
+      "currency_req": "El código de moneda es obligatorio",
+      "currency_format": "Debe ser un código de moneda de 3 letras (ej. EUR)",
+      "balance_req": "El saldo de apertura es obligatorio"
+    }
+  },
+  "transactions": {
+    "title": "Transacciones",
+    "add_transaction": "Añadir Transacción",
+    "transfer_funds": "Transferir Fondos",
+    "edit_transaction": "Editar Transacción",
+    "new_transaction": "Nueva Transacción",
+    "edit_investment": "Editar Operación de Inversión",
+    "create_rule": "Crear Regla Automática",
+    "stats": {
+      "total_count": "Total de Registros",
+      "uncategorised": "Sin Categoría",
+      "income": "Ingreso",
+      "expense": "Gasto",
+      "loan_payment": "Pago de Préstamo",
+      "transfer": "Transferencia",
+      "adjustment": "Ajuste",
+      "transfer_in": "Transferencia Entrante",
+      "transfer_out": "Transferencia Saliente"
+    },
+    "filters": {
+      "all_categories": "Todas las Categorías",
+      "uncategorised_only": "Solo sin Categoría",
+      "all_accounts": "Todas las Cuentas",
+      "search_placeholder": "Buscar descripción/comercio...",
+      "loading": "Cargando..."
+    },
+    "actions": {
+      "mark_transfer": "Marcar como Transferencia",
+      "create_rule": "Crear Regla",
+      "delete_confirm_title": "Confirmar Eliminación",
+      "delete_confirm_desc": "¿Estás seguro de que deseas eliminar esta transacción?",
+      "convert_transfer_title": "Convertir a Transferencia",
+      "convert_transfer_desc": "Selecciona la otra cuenta involucrada en esta transferencia para la transacción de {amount}:",
+      "select_account": "Seleccionar Cuenta",
+      "convert": "Convertir",
+      "convert_success": "Transacción convertida en transferencia",
+      "bulk_apply": "Aplicar a Todo",
+      "clear_category": "Limpiar Categoría (Sin Categoría)",
+      "select_category": "Seleccionar Categoría",
+      "items_selected": "{count} elementos seleccionados",
+      "item_selected": "{count} elemento seleccionado",
+      "save_changes": "Guardar Cambios",
+      "confirm_transfer": "Confirmar Transferencia"
+    },
+    "columns": {
+      "date": "Fecha",
+      "account": "Cuenta",
+      "description": "Descripción",
+      "category": "Categoría",
+      "type": "Tipo",
+      "status": "Estado",
+      "amount": "Cantidad",
+      "actions": "Acciones"
+    },
+    "types": {
+      "transfer_in": "Transferencia Entrante",
+      "transfer_out": "Transferencia Saliente",
+      "wealth": "Patrimonio",
+      "unknown": "Desconocido"
+    },
+    "status": {
+      "posted": "Registrado",
+      "pending": "Pendiente",
+      "reconciled": "Conciliado",
+      "void": "Anulado"
+    },
+    "form": {
+      "acc_placeholder": "Seleccionar cuenta",
+      "desc_placeholder": "ej. Compra de supermercado",
+      "merchant_placeholder": "ej. Mercadona",
+      "tags": "Etiquetas",
+      "tags_placeholder": "Presiona Enter para añadir etiquetas...",
+      "notes_placeholder": "Notas opcionales...",
+      "from_acc": "Desde Cuenta",
+      "to_acc": "Hacia Cuenta",
+      "source_placeholder": "Seleccionar cuenta de origen...",
+      "dest_placeholder": "Seleccionar cuenta de destino...",
+      "transfer_desc_placeholder": "ej. Transferencia mensual de ahorros",
+      "transfer_optional_hint": "Dejar esto en blanco mantiene la transferencia sin conciliar. Seleccionar una cuenta creará automáticamente la transacción de contrapartida en esa cuenta.",
+      "jump_hint": "Saltar a esta transacción en la cuenta vinculada"
+    },
+    "import": {
+      "csv_title": "Importar Transacciones desde CSV",
+      "qif_title": "Importar Transacciones desde QIF",
+      "ofx_title": "Importar Transacciones desde OFX",
+      "setup": "Configuración",
+      "mapping": "Mapeo",
+      "preview": "Previsualizar y Confirmar",
+      "load_template": "Cargar una Plantilla Guardada",
+      "select_template": "Seleccionar una plantilla",
+      "apply_template": "Aplicar Ajustes de Plantilla",
+      "target_acc": "Cuenta de Destino",
+      "csv_file": "Archivo CSV",
+      "qif_file": "Archivo QIF",
+      "ofx_file": "Archivo OFX",
+      "header_row": "Fila de Encabezado",
+      "delimiter": "Delimitador",
+      "date_format": "Formato de Fecha",
+      "amt_format": "Formato de Cantidad",
+      "select_file": "Seleccionar Archivo",
+      "select_qif": "Seleccionar Archivo QIF",
+      "select_ofx": "Seleccionar Archivo OFX",
+      "mapping_desc": "Haz coincidir los campos requeridos con las columnas encontradas en tu CSV.",
+      "ofx_desc": "OFX es un formato altamente estructurado. La aplicación manejará automáticamente las fechas, cantidades e identificadores de transacción únicos.",
+      "debit_label": "Débito (Gasto)",
+      "credit_label": "Crédito (Ingreso)",
+      "ext_id": "ID Externo (Opcional)",
+      "save_as_template": "Guardar Mapeo como Plantilla",
+      "preview_data": "Previsualizar Datos",
+      "save_template_title": "Guardar Plantilla de Importación",
+      "template_name_placeholder": "ej. Formato CSV Santander",
+      "template_desc": "Guarda el delimitador actual, formatos de fecha/cantidad y mapeos de columnas para uso futuro.",
+      "save_template_btn": "Guardar Plantilla",
+      "total": "Total",
+      "valid": "Válido",
+      "invalid": "Inválido",
+      "fuzzy_dupes": "Duplicados Probables",
+      "exact_dupes": "Duplicados Exactos",
+      "dupe": "Duplicado",
+      "dupes": "Duplicados",
+      "import_rows": "Importar {count} Filas",
+      "preview_limit_note": "* Mostrando hasta 50 filas de previsualización. Las filas inválidas y duplicadas se omitirán.",
+      "exact_dupe_tag": "Duplicado Exacto",
+      "fuzzy_dupe_tag": "Duplicado Probable",
+      "include_checkbox": "¿Incluir?",
+      "error_tag": "Error",
+      "valid_tag": "Válido",
+      "assigned_tag": "Asignado",
+      "status_col": "Estado",
+      "errors_col": "Errores",
+      "payee_memo": "Beneficiario / Concepto",
+      "ext_id_col": "ID Ext (FITID)",
+      "validation": {
+        "file_type_err": "Por favor selecciona un archivo CSV válido (.csv)",
+        "qif_type_err": "Por favor selecciona un archivo QIF válido (.qif)",
+        "ofx_type_err": "Por favor selecciona un archivo OFX válido (.ofx)",
+        "acc_req": "Por favor selecciona una cuenta.",
+        "file_req": "Por favor selecciona un archivo CSV.",
+        "qif_req": "Por favor sube un archivo QIF.",
+        "ofx_req": "Por favor sube un archivo OFX.",
+        "parse_err": "Error al analizar el CSV: {error}",
+        "empty_err": "El archivo está vacío.",
+        "date_map_req": "El mapeo de la columna de Fecha es obligatorio.",
+        "desc_map_req": "El mapeo de la columna de Descripción es obligatorio.",
+        "amt_map_req": "El mapeo de la columna de Cantidad es obligatorio.",
+        "debit_credit_req": "Se requiere al menos una de las columnas de Débito o Crédito.",
+        "template_save_err": "Error al guardar la plantilla: {error}"
+      }
+    },
+    "import_review": {
+      "title": "Revisión post-importación",
+      "suggested_transfers": "Transferencias sugeridas ({count})",
+      "suggested_transfers_desc": "Estas transacciones importadas coinciden con transacciones existentes en otras cuentas. Vincularlas las convertirá en un único par de transferencia.",
+      "link_as_transfer": "Vincular como transferencia",
+      "link_all": "Vincular todas las transferencias",
+      "no_suggested_transfers": "No se encontraron transferencias sugeridas"
+    },
+    "resolve_btn": "Resolver",
+    "validation": {
+      "acc_req": "Por favor selecciona una cuenta",
+      "type_req": "Por favor selecciona un tipo de transacción",
+      "status_req": "Por favor selecciona un estado",
+      "amt_req": "La cantidad es obligatoria",
+      "amt_zero": "La cantidad no puede ser cero",
+      "amt_positive": "La cantidad debe ser mayor que cero",
+      "currency_req": "La moneda es obligatoria",
+      "currency_format": "Debe ser un código de moneda de 3 letras (ej. EUR)",
+      "date_req": "La fecha es obligatoria",
+      "income_cat_err": "Las transacciones de ingreso deben usar una categoría de Ingreso",
+      "expense_cat_err": "Los gastos deben usar una categoría de Gasto",
+      "loan_cat_err": "Los pagos de préstamo deben usar una categoría de Gasto",
+      "source_acc_req": "Por favor selecciona una cuenta de origen",
+      "dest_acc_req": "Por favor selecciona una cuenta de destino",
+      "diff_acc_err": "La cuenta de destino debe ser diferente de la de origen"
+    },
+    "rules": {
+      "limit_reached_title": "Límite de Reglas Automáticas Alcanzado",
+      "limit_reached_desc": "Los usuarios gratuitos están limitados a 20 reglas automáticas. Actualiza a Pro para crear reglas ilimitadas y automatizar todo tu flujo de trabajo.",
+      "i_understand": "Entiendo",
+      "upgrade_pro": "Actualizar a Pro",
+      "apply_existing_title": "¿Aplicar Regla a Transacciones Existentes?",
+      "apply_existing_desc": "¿Te gustaría ejecutar esta regla contra tus transacciones actuales ahora?",
+      "yes_apply": "Sí, Aplicar Ahora",
+      "later": "Más tarde",
+      "success_msg": "Regla automática creada y guardada",
+      "apply_success": "Regla aplicada con éxito. Actualizadas {count} transacciones existentes."
+    },
+    "investment": {
+      "buy": "Compra",
+      "sell": "Venta",
+      "deposit": "Depósito de Inversión",
+      "withdrawal": "Retiro de Inversión",
+      "trade": "Operación"
+    }
+  },
+  "budgets": {
+    "title": "Presupuesto",
+    "copy_from_btn": "Copiar Presupuestos de...",
+    "category_budget_title": "Presupuesto por Categoría — {ym}",
+    "hint": "Haz clic en cualquier celda para establecer o actualizar la cantidad. Presiona Tab o haz clic fuera para guardar.",
+    "empty_state": "No hay datos de presupuesto para {ym}. Haz clic en una celda para ingresar cantidades, o usa \"Copiar Presupuestos de...\" para copiar de otro mes.",
+    "copy_modal_title": "Copiar Presupuestos de Otro Mes",
+    "copy_no_months": "No se encontraron otros meses con presupuestos.",
+    "copy_desc": "Copiar cantidades de presupuesto a {ym} desde:",
+    "select_source_month": "Seleccionar mes de origen...",
+    "copy_note": "Solo se añadirán las categorías que aún no tengan presupuesto en {ym}.",
+    "copy_success": "Copiado {count} presupuesto de {month}",
+    "copy_success_plural": "Copiados {count} presupuestos de {month}",
+    "total_budgeted": "Total Presupuestado",
+    "total_spent": "Total Gastado",
+    "remaining": "Restante",
+    "over_budget": "Sobre Presupuesto",
+    "uncategorised_spend": "Gasto sin Categoría",
+    "uncategorised_hint": "No incluido en los presupuestos superiores",
+    "category": "{count} categoría",
+    "categories": "{count} categorías",
+    "columns": {
+      "category": "Categoría",
+      "budget": "Presupuesto",
+      "spent": "Gastado",
+      "remaining": "Restante",
+      "progress": "Progreso"
+    },
+    "set_budget_placeholder": "Establecer presupuesto...",
+    "no_budget_set": "Sin presupuesto",
+    "validation": {
+      "load_failed": "Error al cargar el presupuesto: {error}"
+    }
+  },
+  "reports": {
+    "title": "Informes",
+    "tabs": {
+      "spending": "Ingresos vs Gastos",
+      "cashflow": "Flujo de Caja",
+      "heatmap": "Mapa de Calor de Gastos",
+      "forecast": "Pronóstico de Flujo de Caja",
+      "merchants": "Comercios Principales"
+    },
+    "spending": {
+      "title": "Ingresos vs Gastos",
+      "run_report": "Ejecutar Informe",
+      "export_csv": "Exportar CSV",
+      "summary": {
+        "income": "Ingresos",
+        "expenses": "Gastos",
+        "net_cash_flow": "Flujo de Caja Neto",
+        "savings_rate": "Tasa de Ahorro"
+      },
+      "monthly_breakdown": "Desglose Mensual",
+      "monthly_table": {
+        "month": "Mes",
+        "income": "Ingresos",
+        "expenses": "Gastos",
+        "net": "Neto"
+      },
+      "category_table": {
+        "title": "{kind} por Categoría",
+        "no_data": "No hay transacciones de {kind} en el rango.",
+        "columns": {
+          "category": "Categoría",
+          "total": "Total",
+          "txns": "Trans.",
+          "pct": "%"
+        }
+      },
+      "chart": {
+        "title": "Ingresos vs Gastos Mensuales",
+        "income": "Ingresos",
+        "expenses": "Gastos",
+        "net": "Neto"
+      },
+      "no_data": "No hay datos en el rango seleccionado.",
+      "empty_state": "Selecciona un rango de fechas y haz clic en Ejecutar Informe.",
+      "detail_modal_title": "Desglose: {category}",
+      "fetching_details": "Obteniendo detalles de las transacciones...",
+      "showing_txns": "Mostrando {count} transacciones para el periodo seleccionado.",
+      "detail_columns": {
+        "date": "Fecha",
+        "account": "Cuenta",
+        "description": "Descripción",
+        "amount": "Cantidad",
+        "actions": "Acciones"
+      }
+    },
+    "cash_flow": {
+      "title": "Flujo de Caja",
+      "refresh": "Actualizar",
+      "periods": {
+        "30d": "30 Días",
+        "90d": "90 Días",
+        "365d": "365 Días",
+        "ytd": "Año actual",
+        "custom": "Personalizado"
+      },
+      "summary": {
+        "total_inflow": "Entradas Totales",
+        "total_outflow": "Salidas Totales",
+        "surplus_deficit": "Superávit / Déficit"
+      },
+      "breakdown": {
+        "inflow": "Fuentes de Entrada",
+        "outflow": "Desglose de Salidas",
+        "surplus": "Superávit (Ahorrado)"
+      },
+      "sankey": {
+        "empty_hint": "Añade algunas transacciones con categorías para ver tu diagrama de flujo de caja.",
+        "cash_flow": "Flujo de Caja",
+        "surplus": "Superávit",
+        "uncategorized": "Sin Categoría"
+      },
+      "no_data": "No se encontraron datos de transacciones para el periodo seleccionado."
+    },
+    "heatmap": {
+      "title": "Mapa de Calor de Gastos Diarios",
+      "run": "Ejecutar",
+      "visual": {
+        "high": "Alto",
+        "low": "Bajo"
+      },
+      "days": [
+        "Dom",
+        "Lun",
+        "Mar",
+        "Mié",
+        "Jue",
+        "Vie",
+        "Sáb"
+      ],
+      "summary": {
+        "total_spent": "Total Gastado",
+        "avg_active": "Promedio en Días Activos",
+        "active_days": "Días de Gasto Activos",
+        "highest_day": "Día de Gasto Más Alto"
+      },
+      "intensity": "Intensidad de Gasto — {year}",
+      "no_data": "No se encontraron transacciones de gasto para {year}.",
+      "top_days": "10 Días de Mayor Gasto",
+      "table": {
+        "rank": "#",
+        "date": "Fecha",
+        "amount": "Cantidad"
+      }
+    },
+    "merchants": {
+      "title": "Comercios Principales",
+      "run": "Ejecutar",
+      "top_n": "{n} Principales",
+      "panel_title": "Destinos de Gasto Principales",
+      "panel_subtitle": "Comparado con el periodo anterior equivalente",
+      "no_data": "No se encontraron transacciones de gasto para el periodo seleccionado.",
+      "prev_label": "ant: {amt}",
+      "no_history": "Sin historial",
+      "table": {
+        "rank": "#",
+        "name": "Comercio",
+        "spend": "Gasto Total",
+        "trend": "Tendencia vs Anterior",
+        "activity": "Actividad (Periodo)"
+      }
+    },
+    "forecast": {
+      "title": "Pronóstico de Flujo de Caja",
+      "refresh": "Actualizar",
+      "accounts": "Cuentas:",
+      "all_cash": "Todo el efectivo",
+      "confidence": {
+        "high": "Alta",
+        "medium": "Media",
+        "low": "Baja"
+      },
+      "frequency": {
+        "weekly": "Semanal",
+        "fortnightly": "Quincenal",
+        "monthly": "Mensual",
+        "quarterly": "Trimestral",
+        "yearly": "Anual"
+      },
+      "summary": {
+        "today_balance": "Saldo de Hoy",
+        "projected_horizon": "Proyectado en {n} Días",
+        "lowest_balance": "Saldo Proyectado Más Bajo",
+        "recurring_detected": "Elementos Recurrentes Detectados",
+        "all_cash_accounts": "Todas las cuentas de efectivo",
+        "days_below_zero": "{count} día bajo cero | {count} días bajo cero",
+        "no_negative_days": "Sin días negativos",
+        "items_summary": "{income} ingresos · {expense} gastos"
+      },
+      "chart_title": "Saldo Proyectado y Eventos Diarios — Próximos {n} Días",
+      "chart": {
+        "projected_balance": "Saldo Proyectado",
+        "incoming": "Entrante",
+        "outgoing": "Saliente",
+        "today": "Hoy",
+        "zero_line": "0€"
+      },
+      "recurring_title": "Transacciones Recurrentes Detectadas",
+      "no_patterns": "No se detectaron patrones recurrentes. Importa más transacciones para mejorar la precisión.",
+      "table": {
+        "desc": "Descripción",
+        "type": "Tipo",
+        "freq": "Frecuencia",
+        "avg_amt": "Cantidad Promedio",
+        "next_occurrence": "Próxima Ocurrencia",
+        "confidence": "Confianza",
+        "income_tag": "↑ Ingreso",
+        "expense_tag": "↓ Gasto",
+        "more_count": "+{count} más"
+      },
+      "upcoming_title": "Próximos Eventos (Siguientes 14 Días)",
+      "no_upcoming": "No hay eventos recurrentes proyectados en los próximos 14 días."
+    },
+    "pro_gate": {
+      "heatmap_title": "Mapa de Calor de Gastos Diarios",
+      "heatmap_desc": "Mira la intensidad de tus gastos a lo largo de cada día del año — identifica hábitos, valores atípicos y patrones estacionales de un vistazo.",
+      "forecast_title": "Pronóstico de Flujo de Caja",
+      "forecast_desc": "Detecta automáticamente ingresos y gastos recurrentes, luego proyecta el saldo de tu cuenta 30, 60 o 90 días en el futuro.",
+      "merchants_title": "Análisis de Comercios Principales",
+      "merchants_desc": "Identifica a dónde va tu dinero con desgloses detallados de comercios, tendencias de actividad y comparaciones periodo a periodo.",
+      "upgrade_btn": "Actualizar a Covely PRO",
+      "learn_more": "Más información sobre las funciones Pro",
+      "feature_visual": "Análisis de flujo visual avanzado",
+      "feature_unlimited": "Automatización e informes ilimitados",
+      "premium_note": "Incluye todas las funciones premium y cero límites."
+    },
+    "validation": {
+      "txn_not_found": "Transacción no encontrada",
+      "load_txn_failed": "Error al cargar la transacción: {error}",
+      "update_success": "Transacción actualizada",
+      "update_failed": "Error al actualizar: {error}"
+    }
+  },
+  "wealth": {
+    "title": "Patrimonio",
+    "tabs": {
+      "portfolio": "📈 Cartera",
+      "securities": "🏛️ Valores"
+    },
+    "overview": "Resumen de Patrimonio",
+    "refresh": "Actualizar",
+    "record_trade": "Registrar Operación",
+    "kpi": {
+      "portfolio_value": "Valor de la Cartera",
+      "cost_basis": "Base de Coste Total",
+      "unrealized_gl": "G/P no Realizada",
+      "realized_gl": "G/P Realizada"
+    },
+    "holdings": {
+      "title": "Posiciones Actuales",
+      "columns": {
+        "asset": "Activo",
+        "units": "Unidades",
+        "avg_cost": "Coste Medio",
+        "price": "Precio",
+        "value": "Valor",
+        "gl_unrealized": "G/P (no realizada)"
+      },
+      "view_action": "Ver",
+      "unknown": "Desconocido"
+    },
+    "allocation": {
+      "by_asset": "Por Activo",
+      "by_type": "Por Tipo",
+      "title": "Asignación por Tipo",
+      "pro_message": "Actualiza a Pro para ver tu asignación en todas las clases de activos y categorías.",
+      "chart_asset": "Asig. por Activo",
+      "chart_type": "Asig. por Tipo",
+      "other": "Otro"
+    },
+    "securities": {
+      "title": "Valores y Activos",
+      "subtitle": "Gestiona tu universo de inversión. Los precios se rastrean manualmente aquí.",
+      "sync_prices": "Sincronizar Precios (Yahoo)",
+      "add_new": "Añadir Nuevo Activo",
+      "edit_asset": "Editar Activo",
+      "update_price": "Actualizar Precio de Mercado",
+      "columns": {
+        "symbol": "Símbolo",
+        "name": "Nombre",
+        "type": "Tipo",
+        "latest_price": "Último Precio",
+        "actions": "Acciones"
+      },
+      "types": {
+        "stock_etf": "Acción/ETF",
+        "crypto": "Cripto",
+        "managed_fund": "Fondo de Inversión",
+        "cash": "Efectivo",
+        "other": "Otro",
+        "stock": "Acción",
+        "mf_etf": "MF/ETF",
+        "bonds": "Bonds",
+        "commodities": "Commodities"
+      },
+      "actions": {
+        "update_price": "Actualizar Precio",
+        "edit": "Editar",
+        "delete": "Eliminar"
+      },
+      "delete_confirm": "¿Eliminar {symbol}? Las transacciones se mantendrán pero se desvincularán.",
+      "messages": {
+        "updated": "Valor actualizado",
+        "added": "Valor añadido",
+        "removed": "Valor eliminado",
+        "price_updated": "Precio actualizado",
+        "sync_finished": "Sincronización finalizada: {success} actualizados, {fail} fallidos.",
+        "sync_success_multi": "Precios actualizados para {count} valores."
+      },
+      "price_form": {
+        "updating_for": "Actualizando precio para",
+        "price": "Precio",
+        "as_of_date": "A fecha de",
+        "cancel": "Cancelar",
+        "update_btn": "Actualizar Precio"
+      },
+      "form": {
+        "labels": {
+          "symbol": "Símbolo / ID",
+          "name": "Nombre Completo",
+          "type": "Tipo de Activo",
+          "currency": "Moneda",
+          "exchange": "Bolsa (Opcional)"
+        },
+        "placeholders": {
+          "symbol": "ej. SAN.MC, BTC, AAPL",
+          "name": "ej. Banco Santander",
+          "currency": "EUR",
+          "exchange": "ej. Madrid, Coinbase"
+        },
+        "feedback": {
+          "exchange_suffix": "Incluye los sufijos de bolsa para Yahoo Finance (ej. .MC para Madrid, .L para Londres, .TO para Canadá)."
+        },
+        "validation": {
+          "symbol_req": "El símbolo es obligatorio",
+          "name_req": "El nombre es obligatorio",
+          "type_req": "El tipo es obligatorio"
+        },
+        "actions": {
+          "cancel": "Cancelar",
+          "save_changes": "Guardar Cambios",
+          "add_asset": "Añadir Activo"
+        },
+        "types": {
+          "stock_etf": "Acción / ETF",
+          "crypto": "Cripto",
+          "managed_fund": "Fondo de Inversión",
+          "other": "Otro Activo Manual",
+          "cash": "Efectivo",
+          "stock": "Acción",
+          "mf_etf": "MF / ETF",
+          "bonds": "Bonds",
+          "commodities": "Commodities"
+        }
+      },
+      "txn_list": {
+        "empty": "No se encontraron transacciones para este valor.",
+        "unknown_acc": "Desconocido",
+        "columns": {
+          "date": "Fecha",
+          "type": "Tipo",
+          "account": "Cuenta",
+          "units": "Unidades",
+          "price": "Precio",
+          "total": "Total",
+          "actions": "Acciones"
+        },
+        "actions": {
+          "edit": "Editar"
+        }
+      }
+    },
+    "form": {
+      "labels": {
+        "account": "Cuenta",
+        "txn_type": "Tipo de Transacción",
+        "date": "Fecha",
+        "security": "Valor / Activo",
+        "units": "Unidades",
+        "price": "Precio",
+        "commission": "Comisión",
+        "notes": "Notas",
+        "deposit_amt": "Cantidad de Depósito",
+        "withdraw_amt": "Cantidad de Retiro"
+      },
+      "types": {
+        "buy": "Compra",
+        "sell": "Venta",
+        "deposit": "Depositar Efectivo",
+        "withdraw": "Retirar Efectivo"
+      },
+      "placeholders": {
+        "notes": "Notas opcionales...",
+        "amount": "0.00"
+      },
+      "actions": {
+        "delete": "Eliminar",
+        "cancel": "Cancelar",
+        "save_changes": "Guardar Cambios",
+        "record_txn": "Registrar Transacción"
+      },
+      "confirm_delete": "¿Estás seguro de que deseas eliminar esta transacción?",
+      "messages": {
+        "deleted": "Transacción eliminada",
+        "saved": "Cambios guardados",
+        "recorded": "Transacción registrada",
+        "delete_failed": "Eliminación fallida: {error}",
+        "save_failed": "Error al guardar: {error}"
+      }
+    },
+    "modals": {
+      "record_txn": "Registrar Transacción de Inversión",
+      "history": "Historial de Transacciones",
+      "edit_txn": "Editar Transacción"
+    }
+  },
+  "settings": {
+    "title": "Ajustes",
+    "tabs": {
+      "preferences": "Preferencias",
+      "subscription": "Suscripción",
+      "currency": "Moneda y Tasas",
+      "categories": "Categorías",
+      "automation": "Automatización",
+      "data": "Datos y Copia de Seguridad"
+    },
+    "user_profile": "Perfil de Usuario",
+    "profile_desc": "Gestiona tu información personal y cómo apareces en la aplicación.",
+    "identity": "Identidad",
+    "display_name": "Nombre a Mostrar",
+    "enter_name": "Escribe tu nombre",
+    "general_settings": "Ajustes Generales",
+    "general_desc": "Gestiona tu formato regional y moneda predeterminada.",
+    "regional": "Regional",
+    "app_language": "Idioma de la Aplicación",
+    "default_currency": "Moneda Predeterminada",
+    "locale": "Localización",
+    "date_format": "Formato de Fecha",
+    "preview": "Previsualización",
+    "appearance": "Apariencia",
+    "appearance_desc": "Personaliza el aspecto de la aplicación.",
+    "visual_theme": "Tema Visual",
+    "menu_layout": "Diseño del Menú",
+    "menu_layouts": {
+      "modern": "Barra Lateral Moderna",
+      "classic": "Menú Clásico de MS Money"
+    },
+    "security": "Seguridad",
+    "security_desc": "Gestiona la seguridad de tu cuenta y métodos de autenticación.",
+    "biometric_auth": "Autenticación Biométrica",
+    "enable_biometric": "Activar desbloqueo biométrico",
+    "biometric_desc": "Usa el sensor biométrico de tu dispositivo para desbloquear la aplicación.",
+    "sample_preview": "Muestra de Previsualización",
+    "about": "Acerca de la Aplicación",
+    "version": "Versión",
+    "about_tagline": "Tu rastreador de finanzas personales privado y local.",
+    "updates": "Actualizaciones",
+    "check_for_updates": "Buscar Actualizaciones",
+    "check_for_updates_desc": "Buscar nuevas versiones automáticamente al iniciar la aplicación.",
+    "pref_updated": "Preferencias actualizadas",
+    "pref_failed": "Error al guardar preferencias",
+    "data_management": "Gestión de Datos",
+    "data_desc": "Copia de seguridad, restauración y exportación de tus datos financieros.",
+    "privacy_note_title": "Nota de Privacidad",
+    "privacy_note_desc": "Todos tus datos se guardan localmente en este equipo. Recomendamos copias de seguridad regulares en un disco externo o almacenamiento en la nube seguro.",
+    "db_backup": "Copia de Seguridad de la Base de Datos",
+    "last_backup": "Última copia",
+    "never": "Nunca",
+    "backup_folder": "Carpeta de copia de seguridad",
+    "no_folder": "No se ha seleccionado carpeta",
+    "select": "Seleccionar...",
+    "db_backup_desc": "Crea una copia directa del archivo de la base de datos. Es la mejor forma de mover datos entre equipos.",
+    "create_backup_btn": "Crear copia de seguridad ahora",
+    "restore_btn": "Restaurar...",
+    "history_maint": "Mantenimiento de Datos Históricos",
+    "rebuild_history_desc": "Regenera tu historial de patrimonio neto recalculando los saldos de cada lunes de los últimos 6 meses.",
+    "rebuild_history_btn": "Reconstruir Historial Semanal",
+    "maintenance": "Mantenimiento",
+    "destructive_ops": "Operaciones destructivas, úsalas con precaución.",
+    "reset_all_btn": "Restablecer Todos los Datos",
+    "load_demo_btn": "Cargar Datos de Demostración",
+    "reset_confirm": "Esto eliminará permanentemente todas las cuentas y transacciones. ¿Estás seguro?",
+    "demo_confirm": "Esto limpiará tus datos actuales y los reemplazará con registros de muestra. ¿Continuar?",
+    "demo_empty_only": "Los datos de demostración solo pueden cargarse en un espacio de trabajo vacío. Por favor, usa primero \"Restablecer Todos los Datos\".",
+    "backup_success": "Copia de seguridad de la base de datos creada con éxito",
+    "backup_failed": "Copia de seguridad fallida",
+    "restore_failed": "Restauración fallida",
+    "reset_success": "Todos los datos han sido limpiados",
+    "demo_success": "Datos de demostración cargados con éxito",
+    "history_success": "¡Reconstrucción de datos históricos completada!",
+    "export_data": "Exportar todos los datos",
+    "export_data_desc": "Descarga todos tus datos como un archivo ZIP con archivos CSV por tabla. útil para análisis en Excel o para migrar a otra herramienta.",
+    "export_data_btn": "Exportar a ZIP",
+    "export_data_success": "Datos exportados correctamente",
+    "export_data_failed": "Error al exportar",
+    "themes": {
+      "system": "Seguir el sistema",
+      "light": "Modo claro",
+      "dark": "Modo oscuro"
+    }
+  },
+  "help": {
+    "title": "Ayuda y Soporte",
+    "subtitle": "Encuentra respuestas, aprende lo básico y contáctanos.",
+    "getting_started": "Empezando",
+    "faq_title": "Preguntas Frecuentes",
+    "security_title": "Seguridad y Privacidad",
+    "still_need_help": "¿Aún necesitas ayuda?",
+    "contact_support": "Contactar Soporte",
+    "guides": {
+      "accounts_title": "Crea tu primera cuenta",
+      "accounts_desc": "Añade tus cuentas bancarias, tarjetas de crédito o carteras de inversión para empezar a rastrear saldos.",
+      "import_title": "Importa tu historial de transacciones",
+      "import_desc": "Descarga archivos CSV, QIF u OFX de tu banco e impórtalos para ver tu historial de gastos.",
+      "categories_title": "Organízate con categorías",
+      "categories_desc": "Un conjunto de categorías predeterminadas está listo. Personalízalas según tu estilo de vida para obtener análisis detallados.",
+      "rollover_title": "Dominar el remanente de presupuesto",
+      "rollover_desc": "Traspase los fondos no utilizados de un mes al siguiente. Actívelo por categoría para crear ahorros para gastos futuros de forma automática."
+    },
+    "faqs": {
+      "import": {
+        "q": "¿Cómo importo mis transacciones bancarias?",
+        "a": "Puedes importar transacciones usando archivos CSV, QIF u OFX. Puedes iniciar el proceso desde la página de \"Cuentas\" (para una cuenta específica) o la página de \"Transacciones\" (importación global)."
+      },
+      "import_transfers": {
+        "q": "¿Cómo identifica y vincula Covely las transferencias durante la importación?",
+        "a": "Al importar transacciones, Covely busca automáticamente posibles transferencias entre diferentes cuentas. Busca transacciones en otras cuentas que tengan exactamente el mismo monto pero con el signo opuesto (por ejemplo, una salida de $50 de la cuenta corriente que coincide con una entrada de $50 en la cuenta de ahorros) que ocurran dentro de un intervalo de +/- 2 días. Durante la revisión posterior a la importación, se le presentarán 'Transferencias sugeridas' que puede emparejar y vincular con un solo clic."
+      },
+      "security": {
+        "q": "¿Están seguros mis datos financieros?",
+        "a": "Absolutamente. Covely es una aplicación local. Tus datos se almacenan directamente en una base de datos cifrada en tu equipo. Nunca subimos tus registros financieros personales a ningún servidor en la nube."
+      },
+      "backup": {
+        "q": "¿Cómo hago una copia de seguridad de mis datos?",
+        "a": "Puedes establecer una ruta de copia de seguridad automática en \"Ajustes > Seguridad\". Recomendamos elegir una carpeta que se sincronice con un proveedor de nube seguro (como iCloud o Dropbox) para mayor tranquilidad."
+      },
+      "currency": {
+        "q": "¿Puedo gestionar múltiples monedas?",
+        "a": "¡Sí! Puedes establecer la moneda para cada cuenta individualmente. El tablero convertirá automáticamente todo a tu \"moneda base\" (configurable en ajustes) usando tasas de cambio en tiempo real."
+      },
+      "recurring": {
+        "q": "¿Cómo funciona la detección de pagos recurrentes?",
+        "a": "Al importar datos, el sistema analiza los últimos 12 meses para detectar suscripciones y facturas según la frecuencia y estabilidad del monto. Puedes confirmarlos en el módulo 'Recurrentes' bajo la pestaña 'Descubrimiento AI'. Una vez confirmados, el tablero mostrará las próximas fechas de vencimiento y las avanzará automáticamente al importar los pagos."
+      },
+      "rollover": {
+        "q": "¿Cómo utilizo el remanente de presupuesto (Rollover)?",
+        "a": "El remanente de presupuesto le permite traspasar cualquier dinero no gastado de un mes al siguiente. Para activarlo, vaya a 'Ajustes > Categorías', edite cualquier categoría de gastos y active 'Habilitar remanente de presupuesto'. También puede establecer un 'Límite de remanente' para restringir la cantidad que puede acumularse. El monto traspasado aparecerá automáticamente como un bono en su tabla de 'Presupuestos' para el mes siguiente."
+      },
+      "windows_install": {
+        "q": "¿Qué debo hacer si Windows bloquea la instalación de Covely?",
+        "a": "En Windows 11 (24H2/25H2), Smart App Control puede bloquear la instalación de aplicaciones no reconocidas. Puede desactivarlo temporalmente para instalar Covely y luego volver a activarlo:\n\nPasos para los usuarios:\n1. Abra Configuración → Privacidad y seguridad → Seguridad de Windows\n2. Haga clic en Control de aplicaciones y navegador\n3. Haga clic en Configuración de Smart App Control\n4. Haga clic en Desactivar\n5. Instale Covely\n6. Reinicie la computadora (obligatorio)\n7. Vuelva a activar Smart App Control"
+      },
+      "classic_layout": {
+        "q": "¿Qué es el Diseño Clásico y cómo puedo cambiar a él?",
+        "a": "El Diseño Clásico ofrece una experiencia de escritorio nostálgica inspirada en Microsoft Money, con barras laterales de tareas sensibles al contexto, acciones rápidas vinculadas en profundidad y tipografía clásica. Para cambiar al Diseño Clásico, vaya a 'Ajustes > Preferencias', busque la preferencia 'Estilo de menú', seleccione 'Diseño clásico' y aplique su elección. Puede volver al diseño moderno en cualquier momento."
+      }
+    },
+    "security_desc": "Covely está construido sobre una arquitectura de **privacidad primero**. A diferencia de muchas aplicaciones financieras, tus datos sensibles nunca se almacenan en nuestros servidores.",
+    "security_list": {
+      "local_db": "Base de datos puramente local",
+      "encryption": "Cifrado de copia de seguridad AES-256-GCM",
+      "no_tracking": "Sin rastreo ni telemetría"
+    },
+    "support_desc": "¿No encuentras lo que buscas? Contacta con nuestro equipo de soporte y te responderemos lo antes posible.",
+    "app_info": "Covely Finance Desktop — Versión {version}",
+    "modal": {
+      "title": "Contactar Soporte",
+      "topic": "Tema",
+      "message": "Mensaje",
+      "placeholder": "¿En qué podemos ayudarte?",
+      "cancel": "Cancelar",
+      "send": "Enviar por correo",
+      "opening_client": "Abriendo tu cliente de correo...",
+      "failed": "No se pudo abrir el cliente de correo. Por favor, escribe directamente a covelysupport@ourcrmonline.com.",
+      "topics": {
+        "general": "Consulta general",
+        "bug": "Reportar un problema",
+        "feature": "Sugerir función"
+      }
+    }
+  },
+  "auth": {
+    "lock_vault": "Bloquear Caja Fuerte"
+  },
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "date": "Fecha",
+    "account": "Cuenta",
+    "description": "Descripción",
+    "amount": "Cantidad",
+    "actions": "Acciones",
+    "payee": "Beneficiario",
+    "name": "Nombre",
+    "balance": "Saldo",
+    "currency": "Moneda",
+    "number": "Número",
+    "import_csv": "Importar CSV",
+    "import_qif": "Importar QIF",
+    "import_ofx": "Importar OFX",
+    "per_page": "{count} por página",
+    "merchant": "Comercio",
+    "category": "Categoría",
+    "status": "Estado",
+    "type": "Tipo",
+    "tags": "Etiquetas",
+    "notes": "Notas",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "from_date": "Desde fecha",
+    "to_date": "Hasta fecha",
+    "jump": "Saltar"
+  },
+  "categories": {
+    "Income": "Ingreso",
+    "Salary & Wages": "Salario y Jornales",
+    "Dividend": "Dividendo",
+    "Rental": "Alquiler",
+    "Refund": "Reembolso",
+    "Housing": "Vivienda",
+    "Rent": "Renta",
+    "Utilities": "Servicios Públicos",
+    "Electricity": "Electricidad",
+    "Internet": "Internet",
+    "Groceries": "Supermercado",
+    "Dining & Eating Out": "Restaurantes y Comidas fuera",
+    "Takeaway": "Comida para llevar",
+    "Transport": "Transporte",
+    "Entertainment": "Entretenimiento",
+    "Streaming Services": "Servicios de Streaming",
+    "Shopping": "Compras",
+    "Financial": "Finanzas",
+    "Loan Repayment": "Pago de Préstamo",
+    "Interest Paid": "Interés Pagado"
+  },
+  "classic_sidebar": {
+    "add_transaction": "Añadir Transacción",
+    "add_account": "Añadir Nueva Cuenta",
+    "global_search": "Búsqueda Global",
+    "my_accounts": "Mis Cuentas",
+    "transactions_ledger": "Libro de Transacciones",
+    "cash_flow_analysis": "Análisis de Flujo de Efectivo",
+    "more": "Más",
+    "recurring_bills": "Facturas Recurrentes",
+    "bills_and_payments": "Facturas y Pagos",
+    "active_budgets": "Presupuestos Activos",
+    "budget_planner": "Planificador de Presupuesto",
+    "financial_reports": "Informes Financieros",
+    "income_vs_expense": "Ingresos vs Gastos",
+    "cash_flow_forecast": "Pronóstico de Flujo de Efectivo",
+    "spend_heatmap": "Mapa de Calor de Gastos",
+    "wealth_portfolios": "Patrimonio y Carteras",
+    "portfolio_tracker": "Seguimiento de Cartera",
+    "securities": "Valores",
+    "settings": "Ajustes",
+    "preferences": "Preferencias",
+    "categories": "Categorías",
+    "automation_rules": "Reglas de Automatización",
+    "subscription": "Suscripción",
+    "goal_planning": "Planificación de Metas",
+    "debt_reducer": "Reductor de Deudas",
+    "future_estimator": "Estimador Futuro",
+    "tax_summaries": "Resúmenes de Impuestos",
+    "tax_calculator": "Calculadora de Impuestos",
+    "business_tax_sheet": "Hoja de Impuestos Comerciales",
+    "tax_write_offs": "Deducciones de Impuestos",
+    "banking_badge": "BANCA",
+    "frequent_actions": "Acciones Frecuentes",
+    "create_new_account": "Crear Nueva Cuenta",
+    "import_data": "Importar Datos",
+    "transfer_fund": "Transferir Fondos",
+    "configure_categories": "Configurar Categorías",
+    "useful_resources": "Recursos Útiles",
+    "currency_rates": "Moneda y Tasas",
+    "export_data": "Exportar Datos",
+    "budgeting_badge": "PRESUPUESTO",
+    "analyze_expenses": "Analizar Gastos",
+    "assign_categories": "Asignar Categorías",
+    "investing_badge": "INVERSIONES",
+    "wealth_tracking_tools": "Herramientas de Patrimonio",
+    "add_new_asset": "Añadir Nuevo Activo",
+    "sync_price": "Sincronizar Precio",
+    "record_trade": "Registrar Operación",
+    "reports_badge": "INFORMES",
+    "report_sheets": "Hojas de Informes",
+    "merchant_analysis": "Análisis de Comerciantes",
+    "recurring_badge": "RECURRENTE",
+    "settings_support": "Ajustes y Soporte",
+    "user_preferences": "Preferencias de Usuario",
+    "currencies_rates": "Monedas y Tasas",
+    "covely_license": "Licencia de Covely",
+    "help_center": "Centro de Ayuda",
+    "help_and_support": "Ayuda y Soporte",
+    "back_to_main_menu": "Volver al Menú Principal",
+    "lock_vault": "Bloquear bóveda",
+    "lock_action": "Bloquear",
+    "go_to_dashboard": "Ir al Tablero",
+    "home_action": "Inicio"
+  }
+}

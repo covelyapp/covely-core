@@ -1,0 +1,34 @@
+{
+  "name": "covely-core-monorepo",
+  "private": true,
+  "version": "1.3.7",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm tauri dev",
+    "build": "pnpm tauri build",
+    "tauri": "tauri",
+    "dev:free": "pnpm --filter covely-core dev",
+    "build:free": "pnpm --filter covely-core build",
+    "test": "pnpm -r test",
+    "test:ui": "pnpm --filter covely-core test:ui",
+    "lint": "eslint .",
+    "format": "prettier --write \"**/*.{js,ts,vue,json,md}\" --ignore-path .gitignore"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@tauri-apps/cli": "^2.11.2",
+    "@typescript-eslint/eslint-plugin": "^8.59.4",
+    "@typescript-eslint/parser": "^8.59.4",
+    "eslint": "^9.39.4",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-vue": "^10.9.1",
+    "globals": "^17.6.0",
+    "prettier": "^3.8.3",
+    "typescript-eslint": "^8.59.4",
+    "vue-eslint-parser": "^10.4.0"
+  }
+}
