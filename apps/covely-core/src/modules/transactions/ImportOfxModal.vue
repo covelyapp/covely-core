@@ -91,11 +91,17 @@ const previewColumns = computed<DataTableColumns>(() => [
       return h(NTag, { type: 'success' }, { default: () => t('transactions.import.valid_tag') })
     }
   },
-  { title: t('common.date'), key: 'mapped.occurred_on', width: 110, render: (row: any) => row.mapped?.occurred_on || '-' },
-  { title: t('transactions.import.payee_memo'), key: 'mapped.description', render: (row: any) => row.mapped?.description || '-' },
-  { title: t('common.amount'), key: 'mapped.amount', width: 100, align: 'right', render: (row: any) => row.mapped?.amount !== undefined ? Number(row.mapped.amount).toFixed(2) : '-' },
-  { title: t('common.category'), key: 'mapped.category_name', width: 150, render: (row: any) => row.mapped?.category_name || '-' },
-  { title: t('transactions.import.ext_id_col'), key: 'mapped.external_ref', width: 120, render: (row: any) => row.mapped?.external_ref || '-' },
+  { title: t('common.date'), key: 'date', width: 110, render: (row: any) => row.mapped?.occurred_on || row.mappedInvestment?.occurred_on || '-' },
+  { title: t('transactions.import.payee_memo'), key: 'desc', render: (row: any) => row.mapped?.description || row.mappedInvestment?.security_name || '-' },
+  { title: t('common.amount'), key: 'amount', width: 100, align: 'right', render: (row: any) => {
+      const amt = row.mapped?.amount !== undefined ? row.mapped.amount : row.mappedInvestment?.amount
+      return amt !== undefined ? Number(amt).toFixed(2) : '-'
+  }},
+  { title: t('common.category'), key: 'category', width: 150, render: (row: any) => {
+      if (row.isInvestment) return row.mappedInvestment?.type || 'Investment'
+      return row.mapped?.category_name || '-'
+  }},
+  { title: t('transactions.import.ext_id_col'), key: 'ext_id', width: 120, render: (row: any) => row.mapped?.external_ref || '-' },
 ])
 
 // ── Handlers ───────────────────────────────────────────────────────────────
@@ -113,14 +119,15 @@ function resetModal() {
   }
 }
 
-const handleBeforeUpload = async (data: { file: UploadFileInfo, fileList: UploadFileInfo[] }) => {
-  const file = data.file.file
-  if (file) {
-    if (!file.name.toLowerCase().endsWith('.ofx')) {
-      errorMsg.value = t('transactions.import.validation.ofx_type_err')
-      return false
-    }
-    errorMsg.value = null
+  const handleBeforeUpload = async (data: { file: UploadFileInfo, fileList: UploadFileInfo[] }) => {
+    const file = data.file.file
+    if (file) {
+      const lowerName = file.name.toLowerCase()
+      if (!lowerName.endsWith('.ofx') && !lowerName.endsWith('.qbo') && !lowerName.endsWith('.qfx')) {
+        errorMsg.value = t('transactions.import.validation.ofx_type_err')
+        return false
+      }
+      errorMsg.value = null
     fileName.value = file.name
     const reader = new FileReader()
     reader.onload = (e) => {
@@ -206,7 +213,7 @@ async function doCommit() {
         <NFormItem :label="$t('transactions.import.ofx_file')" required>
           <NUpload
             v-model:file-list="fileList"
-            accept=".ofx"
+            accept=".ofx,.qbo,.qfx"
             :default-upload="false"
             :max="1"
             @before-upload="handleBeforeUpload"

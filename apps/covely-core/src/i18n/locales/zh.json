@@ -228,7 +228,8 @@
       "term_remaining": "剩余期限",
       "est_payment": "预计月供",
       "recent_txns": "最近交易",
-      "no_txns": "未发现交易记录。"
+      "no_txns": "未发现交易记录。",
+      "upcoming_txns": "即将到来的交易"
     },
     "validation": {
       "name_req": "账户名称是必填项",
@@ -282,7 +283,8 @@
       "items_selected": "已选择 {count} 项",
       "item_selected": "已选择 {count} 项",
       "save_changes": "保存更改",
-      "confirm_transfer": "确认转账"
+      "confirm_transfer": "确认转账",
+      "split": "拆分"
     },
     "columns": {
       "date": "日期",

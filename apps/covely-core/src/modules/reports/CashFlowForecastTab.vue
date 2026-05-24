@@ -15,7 +15,16 @@ echarts.use([LineChart, BarChart, GridComponent, TooltipComponent, MarkLineCompo
 
 const { t, locale } = useI18n()
 const { formatCurrency } = useFormatting()
-const { isDark } = usePreferences()
+const { isDark, currency, locale: prefLocale } = usePreferences()
+
+function formatCompact(v: number) {
+  return new Intl.NumberFormat(prefLocale.value, {
+    style: 'currency',
+    currency: currency.value,
+    notation: 'compact',
+    maximumFractionDigits: 1
+  }).format(v)
+}
 
 // ── State ──────────────────────────────────────────────────────────────────────
 
@@ -154,7 +163,7 @@ function buildOption() {
         gridIndex: 0,
         axisLabel: {
           color: isDark.value ? '#6b7280' : '#9ca3af', fontSize: 10,
-          formatter: (v: number) => v >= 1000 ? `$${(v / 1000).toFixed(1)}k` : `$${v.toFixed(0)}`,
+          formatter: (v: number) => formatCompact(v),
         },
         splitLine: { lineStyle: { color: isDark.value ? '#374151' : '#f3f4f6', type: 'dashed' } },
       },
@@ -162,7 +171,7 @@ function buildOption() {
         gridIndex: 1,
         axisLabel: {
           color: isDark.value ? '#6b7280' : '#9ca3af', fontSize: 10,
-          formatter: (v: number) => `$${Math.abs(v / 1000).toFixed(1)}k`,
+          formatter: (v: number) => formatCompact(Math.abs(v)),
         },
         splitLine: { lineStyle: { color: isDark.value ? '#374151' : '#f3f4f6', type: 'dashed' } },
       },

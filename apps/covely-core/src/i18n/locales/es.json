@@ -228,7 +228,8 @@
       "term_remaining": "Plazo Restante",
       "est_payment": "Pago Estimado",
       "recent_txns": "Transacciones Recientes",
-      "no_txns": "No se encontraron transacciones."
+      "no_txns": "No se encontraron transacciones.",
+      "upcoming_txns": "Transacciones Próximas"
     },
     "validation": {
       "name_req": "El nombre de la cuenta es obligatorio",
@@ -282,7 +283,8 @@
       "items_selected": "{count} elementos seleccionados",
       "item_selected": "{count} elemento seleccionado",
       "save_changes": "Guardar Cambios",
-      "confirm_transfer": "Confirmar Transferencia"
+      "confirm_transfer": "Confirmar Transferencia",
+      "split": "Dividir"
     },
     "columns": {
       "date": "Fecha",

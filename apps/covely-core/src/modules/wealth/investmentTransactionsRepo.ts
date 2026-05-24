@@ -121,11 +121,23 @@ export function createInvestmentTransactionsRepo() {
     await db.execute(`DELETE FROM investment_transactions WHERE id = ?`, [id])
   }
 
+  async function getPotentialDuplicates(accountId: string, baseDate: string, amount: string): Promise<InvestmentTransaction[]> {
+    const rows = await db.select<InvestmentTransaction>(`
+      SELECT * FROM investment_transactions
+      WHERE account_id = ?
+        AND ABS(CAST(amount AS REAL)) = ABS(CAST(? AS REAL))
+        AND occurred_on >= date(?, '-1 day')
+        AND occurred_on <= date(?, '+1 day')
+    `, [accountId, amount, baseDate, baseDate])
+    return rows
+  }
+
   return {
     list,
     getById,
     create,
     update,
     remove,
+    getPotentialDuplicates,
   }
 }

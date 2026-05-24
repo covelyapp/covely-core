@@ -4,6 +4,7 @@ import { createTransactionsRepo } from './transactionsRepo'
 import { createAutomationRulesRepo } from '@/modules/automation/automationRulesRepo'
 import { createAccountsRepo } from '@/modules/accounts/accountsRepo'
 import { createCategoriesRepo } from '@/modules/categories/categoriesRepo'
+import { createInvestmentTransactionsRepo } from '@/modules/wealth/investmentTransactionsRepo'
 import { applyRules } from '@/services/rulesEngineService'
 import type { ParsedCsvRow, PreviewCsvResult } from './importCsvService'
 import type { TransactionType } from './transactionsRepo'
@@ -56,7 +57,17 @@ function ensureXmlCompliance(ofx: string): string {
   const containers = [
     'OFX', 'SIGNONMSGSRSV1', 'SONRS', 'STATUS', 'BANKMSGSRSV1', 
     'STMTTRNRS', 'STMTRS', 'BANKTRANLIST', 'STMTTRN', 
-    'CREDITCARDMSGSRSV1', 'CCSTMTTRNRS', 'CCSTMTRS', 'LEDGERBAL', 'AVAILBAL'
+    'CREDITCARDMSGSRSV1', 'CCSTMTTRNRS', 'CCSTMTRS', 'LEDGERBAL', 'AVAILBAL',
+    
+    // Investment Containers
+    'INVSTMTMSGSRSV1', 'INVSTMTTRNRS', 'INVSTMTRS', 'INVTRANLIST', 
+    'BUYMF', 'SELLMF', 'BUYSTOCK', 'SELLSTOCK', 'BUYOPT', 'SELLOPT', 'BUYDEBT', 'SELLDEBT', 'BUYOTHER', 'SELLOTHER',
+    'INCOME', 'REINVEST', 'INVBUY', 'INVSELL', 'INVTRAN', 'SECID', 'INVBANKTRAN',
+    'SECLISTMSGSRSV1', 'SECLIST', 'STOCKINFO', 'MFINFO', 'OPTINFO', 'DEBTINFO', 'OTHERINFO', 'SECINFO',
+    'EXTDINFO', 'INVPOSLIST', 'INVPOS', 'INVBAL', 'MATCHINFO', 'PORTFOLIO',
+    
+    // Account / Routing Containers
+    'INVACCTFROM', 'BANKACCTFROM', 'CCACCTFROM', 'BANKACCTTO', 'CCACCTTO', 'FI'
   ]
 
   // We look for any tag <TAG> followed by content until the next <.
@@ -126,6 +137,8 @@ export async function parseAndPreviewOfx(options: ParseOfxOptions): Promise<Prev
 
   const accountsRepo = createAccountsRepo()
   const categoriesRepo = createCategoriesRepo()
+  const invRepo = createInvestmentTransactionsRepo()
+  
   const [existingHashes, existingExternalRefs, rules, account, categories] = await Promise.all([
     transactionsRepo.getHashesByAccount(options.accountId),
     transactionsRepo.getExternalRefsByAccount(options.accountId),
@@ -146,6 +159,22 @@ export async function parseAndPreviewOfx(options: ParseOfxOptions): Promise<Prev
       ofxData = fallbackParseOfx(options.rawOfxText)
     }
     
+    // Build Security Name Map
+    const securityMap = new Map<string, string>()
+    const secList = ofxData?.OFX?.SECLISTMSGSRSV1?.SECLIST
+    if (secList) {
+      // Loop over STOCKINFO, MFINFO, OPTINFO, etc.
+      for (const infoType of Object.keys(secList)) {
+        const items = Array.isArray(secList[infoType]) ? secList[infoType] : [secList[infoType]]
+        for (const item of items) {
+          const secInfo = item.SECINFO
+          if (secInfo && secInfo.SECID && secInfo.SECID.UNIQUEID && secInfo.SECNAME) {
+            securityMap.set(secInfo.SECID.UNIQUEID, secInfo.SECNAME)
+          }
+        }
+      }
+    }
+    
     // OFX structure is nested and can vary between Bank and Credit Card
     let transactionsList: any[] = []
     let sourceTotal: string | undefined = undefined
@@ -162,11 +191,57 @@ export async function parseAndPreviewOfx(options: ParseOfxOptions): Promise<Prev
         transactionsList = Array.isArray(ccMsgRs.BANKTRANLIST.STMTTRN) ? ccMsgRs.BANKTRANLIST.STMTTRN : [ccMsgRs.BANKTRANLIST.STMTTRN]
         sourceTotal = ccMsgRs.LEDGERBAL?.BALAMT
       } else {
-        // Try Investment Statement (Fallback to raw STMTTRN array parsing if nested)
+        // Try Investment Statement
         const invMsgRs = ofxData?.OFX?.INVSTMTMSGSRSV1?.INVSTMTTRNRS?.INVSTMTRS
-        if (invMsgRs?.INVTRANLIST?.INVBANKTRAN) {
-           const invTxns = Array.isArray(invMsgRs.INVTRANLIST.INVBANKTRAN) ? invMsgRs.INVTRANLIST.INVBANKTRAN : [invMsgRs.INVTRANLIST.INVBANKTRAN]
-           transactionsList = invTxns.map((t: any) => ({ ...t.STMTTRN, _isInvestment: true }))
+        if (invMsgRs?.INVTRANLIST) {
+          const list = invMsgRs.INVTRANLIST
+          for (const key of Object.keys(list)) {
+            if (key === 'DTSTART' || key === 'DTEND') continue
+            const items = Array.isArray(list[key]) ? list[key] : [list[key]]
+            
+            for (const item of items) {
+               // INVBANKTRAN has { STMTTRN: {...} }
+               if (key === 'INVBANKTRAN' && item.STMTTRN) {
+                 transactionsList.push({ ...item.STMTTRN, _isInvestment: true })
+                 continue
+               }
+               
+               // Look for INVTRAN in the children of `item` (e.g. item.INVBUY.INVTRAN)
+               let found = false
+               for (const subKey of Object.keys(item)) {
+                 const subItem = item[subKey]
+                 if (subItem && typeof subItem === 'object' && subItem.INVTRAN) {
+                   const detail = subItem
+                   const invTran = detail.INVTRAN
+                   transactionsList.push({
+                     DTPOSTED: invTran.DTTRADE || invTran.DTSETTLE || invTran.DTPOSTED,
+                     TRNAMT: detail.TOTAL || detail.TRNAMT || '0', // Investments might be 0 amount
+                     MEMO: invTran.MEMO,
+                     NAME: invTran.NAME || '',
+                     FITID: invTran.FITID,
+                     _isInvestment: true,
+                     ...detail
+                   })
+                   found = true
+                   break
+                 }
+               }
+               
+               // If it wasn't nested under INVBUY/INVSELL, maybe `item` itself has `INVTRAN`?
+               if (!found && item.INVTRAN) {
+                   const invTran = item.INVTRAN
+                   transactionsList.push({
+                     DTPOSTED: invTran.DTTRADE || invTran.DTSETTLE || invTran.DTPOSTED,
+                     TRNAMT: item.TOTAL || item.TRNAMT || '0',
+                     MEMO: invTran.MEMO,
+                     NAME: invTran.NAME || '',
+                     FITID: invTran.FITID,
+                     _isInvestment: true,
+                     ...item
+                   })
+               }
+            }
+          }
         }
       }
     }
@@ -222,27 +297,71 @@ export async function parseAndPreviewOfx(options: ParseOfxOptions): Promise<Prev
         
         if (!resultRow.isDuplicate && options.skipFuzzyDuplicates) {
           const potentialDupes = await transactionsRepo.getPotentialDuplicates(options.accountId, occurred_on, amount)
+          const potentialInvDupes = await invRepo.getPotentialDuplicates(options.accountId, occurred_on, amount)
+          
+          let isFuzzy = false
           if (potentialDupes.some(d => (d.description ?? '').toLowerCase().includes(description.toLowerCase()) || description.toLowerCase().includes((d.description ?? '').toLowerCase()))) {
+             isFuzzy = true
+          }
+          if (!isFuzzy && potentialInvDupes.some(d => description.toLowerCase().includes(d.type) || d.type.includes(description.toLowerCase().replace('market ', '')))) {
+             isFuzzy = true
+          }
+          
+          if (isFuzzy) {
              resultRow.isDuplicateFuzzy = true
           }
         }
 
-        resultRow.mapped = {
-          id: uuid(),
-          account_id: options.accountId,
-          type,
-          status: 'posted',
-          amount,
-          occurred_on,
-          description,
-          merchant_name,
-          notes: memo || null,
-          external_ref: fitid || null,
-          category_id: finalCategoryId,
-          category_name: categories.find(c => c.id === finalCategoryId)?.name || null,
-          hash,
-          currency_code: account.currency_code,
-          tags: item._isInvestment ? ['unsupported_investment'] : []
+        if (item._isInvestment) {
+          const action = (item._invAction || '').toLowerCase()
+          let invType: 'buy' | 'sell' | 'deposit' | 'withdraw' = 'buy'
+          
+          if (action.includes('sell')) invType = 'sell'
+          else if (action.includes('income') || action.includes('reinvest')) invType = 'deposit'
+          else if (action.includes('withdraw')) invType = 'withdraw'
+
+          // Get security name from SECLIST map or fallback to UNIQUEID
+          let securityName = description
+          if (item.SECID && item.SECID.UNIQUEID) {
+            const uid = item.SECID.UNIQUEID
+            securityName = securityMap.get(uid) || uid
+          }
+
+          const qtyStr = item.UNITS || '0'
+          const priceStr = item.UNITPRICE || null
+          const commStr = item.COMMISSION || item.FEES || '0'
+          
+          resultRow.isInvestment = true
+          resultRow.mappedInvestment = {
+            account_id: options.accountId,
+            security_name: securityName,
+            type: invType,
+            occurred_on,
+            units: parseFloat(qtyStr.replace(/,/g, '')) || 0,
+            price: priceStr ? parseFloat(priceStr.replace(/,/g, '')).toFixed(4) : null,
+            amount: Math.abs(parseFloat(amount)).toFixed(4),
+            commission: parseFloat(commStr.replace(/,/g, '')).toFixed(4),
+            notes: memo || null,
+            hash
+          }
+        } else {
+          resultRow.mapped = {
+            id: uuid(),
+            account_id: options.accountId,
+            type,
+            status: 'posted',
+            amount,
+            occurred_on,
+            description,
+            merchant_name,
+            notes: memo || null,
+            external_ref: fitid || null,
+            category_id: finalCategoryId,
+            category_name: categories.find(c => c.id === finalCategoryId)?.name || null,
+            hash,
+            currency_code: account.currency_code,
+            tags: []
+          }
         }
       }
       

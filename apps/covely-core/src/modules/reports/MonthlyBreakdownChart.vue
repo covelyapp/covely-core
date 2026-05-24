@@ -15,7 +15,7 @@ const props = defineProps<{ data: MonthlyBreakdownRow[] }>()
 
 const { t } = useI18n()
 const { formatCurrency } = useFormatting()
-const { isDark } = usePreferences()
+const { isDark, preferences } = usePreferences()
 
 const chartEl = ref<HTMLDivElement | null>(null)
 let chart: echarts.ECharts | null = null
@@ -82,8 +82,12 @@ function buildOption() {
         color: mutedTextColor,
         fontSize: 11,
         formatter: (v: number) => {
-          if (v >= 1000) return `$${(v / 1000).toFixed(0)}k`
-          return `$${v}`
+          return new Intl.NumberFormat(preferences.value.locale || 'en-AU', {
+            style: 'currency',
+            currency: preferences.value.currency || 'AUD',
+            notation: 'compact',
+            maximumFractionDigits: 0
+          }).format(v)
         },
       },
       splitLine: { lineStyle: { color: splitLineColor, type: 'dashed' } },

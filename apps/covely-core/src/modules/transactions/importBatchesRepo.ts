@@ -85,8 +85,13 @@ export function createImportBatchesRepo() {
   }
 
   async function remove(id: string): Promise<void> {
-    // Delete transactions associated with the batch
+    // Delete standard transactions associated with the batch
     await db.execute(`DELETE FROM transactions WHERE import_batch_id = ?`, [id])
+    
+    // Delete investment transactions associated with the batch
+    // Since investment_transactions does not have an import_batch_id column yet,
+    // we injected it into the notes field during import: "[Import Batch: id]"
+    await db.execute(`DELETE FROM investment_transactions WHERE notes LIKE ?`, [`%[Import Batch: ${id}]%`])
     
     // Delete the batch itself
     await db.execute(`DELETE FROM import_batches WHERE id = ?`, [id])

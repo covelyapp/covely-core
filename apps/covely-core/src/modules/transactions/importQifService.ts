@@ -152,8 +152,17 @@ export async function parseAndPreviewQif(options: ParseQifOptions): Promise<Prev
     if (amount === null) resultRow.errors.push('Invalid Amount')
     if (!description) resultRow.errors.push('Missing Payee/Description')
 
-    if (resultRow.errors.length === 0 && occurred_on && amount !== null) {
+    if (resultRow.errors.length === 0 && occurred_on && amount !== null && description) {
       resultRow.isValid = true
+
+      if (description.toLowerCase() === 'opening balance') {
+        resultRow.isOpeningBalance = true
+        resultRow.mappedOpeningBalance = { date: occurred_on, amount }
+        resultRow.hash = `${options.accountId}|${occurred_on}|${amount}|OPENING_BALANCE`
+        parsedRows.push(resultRow)
+        return
+      }
+
       let type: TransactionType = parseFloat(amount) >= 0 ? 'income' : 'expense'
       if (account.type === 'loan' && type === 'income') {
         type = 'loan_payment'

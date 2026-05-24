@@ -18,6 +18,8 @@ import {
   type FormInst,
 } from 'naive-ui'
 
+import { usePreferences } from '@/composables/usePreferences'
+
 const { t } = useI18n()
 const props = defineProps<{
   editingAccount: Account | null
@@ -27,6 +29,8 @@ const emit = defineEmits<{
   submit: [data: CreateAccountInput | UpdateAccountInput]
   cancel: []
 }>()
+
+const { preferences } = usePreferences()
 
 // ── Options ────────────────────────────────────────────────────────────────
 const typeOptions = computed(() => [
@@ -55,7 +59,7 @@ const formValue = ref({
   name: '',
   type: 'checking' as Account['type'],
   classification: 'asset' as Account['classification'],
-  currency_code: 'AUD',
+  currency_code: preferences.value.currency || 'AUD',
   opening_balance_dollars: 0,
   opening_balance_date: null as number | null,
   interest_rate: null as number | null,
@@ -145,7 +149,7 @@ function resetForm() {
     name: '',
     type: 'checking',
     classification: 'asset',
-    currency_code: 'AUD',
+    currency_code: preferences.value.currency || 'AUD',
     opening_balance_dollars: 0,
     opening_balance_date: null,
     interest_rate: null,

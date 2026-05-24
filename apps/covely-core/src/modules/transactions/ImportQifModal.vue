@@ -97,13 +97,14 @@ const previewColumns = computed<DataTableColumns>(() => [
       return h(NTag, { type: 'success' }, { default: () => t('transactions.import.valid_tag') })
     }
   },
-  { title: t('common.date'), key: 'date', render: (row: any) => row.isInvestment ? row.mappedInvestment?.occurred_on : (row.mapped?.occurred_on || '-') },
-  { title: t('common.payee') + ' / Security', key: 'desc', render: (row: any) => row.isInvestment ? (row.mappedInvestment?.security_name || '-') : (row.mapped?.description || '-') },
+  { title: t('common.date'), key: 'date', render: (row: any) => row.isOpeningBalance ? row.mappedOpeningBalance?.date : (row.isInvestment ? row.mappedInvestment?.occurred_on : (row.mapped?.occurred_on || '-')) },
+  { title: t('common.payee') + ' / Security', key: 'desc', render: (row: any) => row.isOpeningBalance ? 'Opening Balance' : (row.isInvestment ? (row.mappedInvestment?.security_name || '-') : (row.mapped?.description || '-')) },
   { title: t('common.amount'), key: 'amount', render: (row: any) => {
-      const amt = row.isInvestment ? row.mappedInvestment?.amount : row.mapped?.amount
+      const amt = row.isOpeningBalance ? row.mappedOpeningBalance?.amount : (row.isInvestment ? row.mappedInvestment?.amount : row.mapped?.amount)
       return amt !== undefined ? Number(amt).toFixed(2) : '-'
   }},
   { title: 'Action / Category', key: 'cat', render: (row: any) => {
+      if (row.isOpeningBalance) return 'Account Setup'
       if (row.isInvestment) {
         const type = row.mappedInvestment?.type?.toUpperCase() || ''
         const units = row.mappedInvestment?.units ? ` (${row.mappedInvestment.units} shares)` : ''

@@ -98,7 +98,10 @@ const allocationOptions = computed(() => {
   }))
 
   return {
-    tooltip: { trigger: 'item', formatter: '{b}: ${c} ({d}%)' },
+    tooltip: { 
+      trigger: 'item',
+      formatter: (params: any) => `${params.name}: ${formatCurrency(params.value)} (${params.percent}%)`
+    },
     legend: { bottom: '0%', left: 'center', icon: 'circle' },
     series: [
       {
@@ -129,7 +132,10 @@ const typeAllocationOptions = computed(() => {
   const data = Array.from(typeMap.entries()).map(([name, value]) => ({ name, value }))
 
   return {
-    tooltip: { trigger: 'item', formatter: '{b}: ${c} ({d}%)' },
+    tooltip: { 
+      trigger: 'item',
+      formatter: (params: any) => `${params.name}: ${formatCurrency(params.value)} (${params.percent}%)`
+    },
     legend: { bottom: '0%', left: 'center', icon: 'circle' },
     series: [
       {

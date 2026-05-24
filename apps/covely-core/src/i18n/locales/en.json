@@ -262,7 +262,8 @@
       "term_remaining": "Term Remaining",
       "est_payment": "Estimated Payment",
       "recent_txns": "Recent Transactions",
-      "no_txns": "No transactions found."
+      "no_txns": "No transactions found.",
+      "upcoming_txns": "Upcoming Transactions"
     },
     "validation": {
       "name_req": "Account name is required",

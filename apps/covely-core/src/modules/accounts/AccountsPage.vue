@@ -216,7 +216,7 @@ function handleViewTransactions(account: AccountWithBalance) {
     <template v-if="viewingAccountId">
       <AccountDetailPanel
         :account-id="viewingAccountId"
-        style="height: 100%; overflow: hidden"
+        style="height: 100%;"
         @close="handleCloseDetail"
       />
     </template>

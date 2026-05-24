@@ -1,14 +1,19 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
 import { ref, onMounted, watch } from 'vue'
-import { NTag, NButton, NSpin, NAlert, NIcon, NStatistic, NGrid, NGridItem } from 'naive-ui'
-import { CashOutline as CashIcon } from '@vicons/ionicons5'
+import { NTag, NButton, NSpin, NAlert, NIcon, NStatistic, NGrid, NGridItem, NPopover } from 'naive-ui'
+import { CashOutline as CashIcon, InformationCircleOutline } from '@vicons/ionicons5'
 import { createAccountsRepo, type AccountWithBalance, calculateMonthlyPayment } from './accountsRepo'
 import { createTransactionsRepo, type Transaction } from '@/modules/transactions/transactionsRepo'
+import { createRecurringRepo, type RecurringPattern } from '@/modules/recurring/recurringRepo'
 import AccountBalanceChart from './AccountBalanceChart.vue'
-import AccountTypeMetadata from './AccountTypeMetadata.vue'
+import AccountTopCategoriesChart from './AccountTopCategoriesChart.vue'
 import { useFormatting } from '@/services/formattingService'
 import { usePreferences } from '@/composables/usePreferences'
+import { useDb } from '@/composables/useDb'
+import Papa from 'papaparse'
+import { save } from '@tauri-apps/plugin-dialog'
+import { writeFile } from '@tauri-apps/plugin-fs'
 
 const props = defineProps<{
   accountId: string
@@ -21,25 +26,86 @@ const emit = defineEmits<{ close: [] }>()
 const { t, locale } = useI18n()
 const repo = createAccountsRepo()
 const txnRepo = createTransactionsRepo()
+const recurringRepo = createRecurringRepo()
+const db = useDb()
 
 const account = ref<AccountWithBalance | null>(null)
 const balanceHistory = ref<{ date: string; balance: number }[]>([])
 const recentTxns = ref<Transaction[]>([])
+const upcomingTxns = ref<RecurringPattern[]>([])
+const topCategories = ref<{ categoryName: string; total: string; categoryColor: string | null }[]>([])
 const dateRange = ref<{ min: string | null; max: string | null }>({ min: null, max: null })
 const loading = ref(true)
 const error = ref<string | null>(null)
 const monthlyPayment = ref<string | null>(null)
+const exporting = ref(false)
 const { formatCurrency } = useFormatting()
+
+async function handleExportCsv() {
+  if (!account.value) return
+  exporting.value = true
+  try {
+    const rows = await db.select<{
+      Date: string | null
+      Payee: string | null
+      Category: string | null
+      Type: string | null
+      Amount: string | null
+      Status: string | null
+      Notes: string | null
+    }>(
+      `SELECT 
+        t.occurred_on as "Date",
+        COALESCE(t.merchant_name, t.description) as "Payee",
+        c.name as "Category",
+        t.type as "Type",
+        t.amount as "Amount",
+        t.status as "Status",
+        t.notes as "Notes"
+      FROM transactions t
+      LEFT JOIN categories c ON c.id = t.category_id
+      WHERE t.account_id = ?
+      ORDER BY t.occurred_on DESC`,
+      [props.accountId]
+    )
+
+    const accountCsv = Papa.unparse([
+      { 'Account Details': 'Account Name', 'Value': account.value.name },
+      { 'Account Details': 'Type', 'Value': account.value.type },
+      { 'Account Details': 'Currency', 'Value': account.value.currency_code },
+      { 'Account Details': 'Current Balance', 'Value': account.value.current_balance || '0' }
+    ])
+    
+    const txnsCsv = Papa.unparse(rows as any[])
+    const csvContent = accountCsv + '\n\n' + txnsCsv
+
+    const destination = await save({
+      title: 'Export Account Data (CSV)',
+      defaultPath: `${account.value.name.replace(/[^a-z0-9]/gi, '_').toLowerCase()}_export.csv`,
+      filters: [{ name: 'CSV File', extensions: ['csv'] }]
+    })
+
+    if (destination) {
+      const encoder = new TextEncoder()
+      await writeFile(destination, encoder.encode(csvContent))
+    }
+  } catch (e: any) {
+    error.value = 'Failed to export CSV: ' + (e.message || String(e))
+  } finally {
+    exporting.value = false
+  }
+}
 
 async function loadData() {
   loading.value = true
   error.value = null
   try {
-    const [acct, history, txns, range] = await Promise.all([
+    const [acct, history, txns, range, patterns] = await Promise.all([
       repo.getWithBalance(props.accountId),
       repo.getBalanceHistory(props.accountId),
-      txnRepo.list({ account_id: props.accountId, limit: 20 }),
+      txnRepo.list({ account_id: props.accountId, limit: 10 }),
       txnRepo.getDateRange(props.accountId),
+      recurringRepo.listPatterns(true)
     ])
     account.value = acct
     balanceHistory.value = history.map(h => ({ ...h, balance: parseFloat(h.balance) }))
@@ -49,6 +115,34 @@ async function loadData() {
     if (acct && acct.type === 'loan') {
       monthlyPayment.value = calculateMonthlyPayment(acct)
     }
+
+    const today = new Date().toISOString().split('T')[0]
+    upcomingTxns.value = patterns
+      .filter(p => p.account_id === props.accountId && p.next_date >= today)
+      .sort((a, b) => a.next_date.localeCompare(b.next_date))
+      .slice(0, 10)
+
+    const catRows = await db.select<{
+      category_name: string | null
+      category_color: string | null
+      total: string
+    }>(
+      `SELECT c.name as category_name, c.color as category_color, SUM(ABS(CAST(t.amount AS REAL))) as total
+       FROM transactions t
+       LEFT JOIN categories c ON c.id = t.category_id
+       WHERE t.account_id = ? AND t.type = 'expense' AND t.status != 'void'
+       GROUP BY t.category_id
+       ORDER BY total DESC
+       LIMIT 10`,
+      [props.accountId]
+    )
+
+    topCategories.value = catRows.map(r => ({
+      categoryName: r.category_name || 'Uncategorised',
+      total: String(r.total || '0'),
+      categoryColor: r.category_color
+    }))
+
   } catch (e: any) {
     error.value = e.message || String(e)
   } finally {
@@ -86,6 +180,10 @@ const typeTagType: Record<string, 'info' | 'success' | 'warning' | 'error' | 'de
       <NButton text size="small" class="back-btn" @click="emit('close')">
         ← {{ $t('accounts.detail.back') }}
       </NButton>
+
+      <NButton size="small" :loading="exporting" @click="handleExportCsv">
+        Export CSV
+      </NButton>
     </div>
 
     <NSpin :show="loading">
@@ -98,6 +196,15 @@ const typeTagType: Record<string, 'info' | 'success' | 'warning' | 'error' | 'de
             <div class="name-row">
               <NIcon v-if="account.type === 'loan'" :component="CashIcon" color="#D444F1" size="24" style="margin-right: 8px" />
               <h1 class="account-name">{{ account.name }}</h1>
+              
+              <NPopover v-if="account.notes" trigger="hover" placement="bottom">
+                <template #trigger>
+                  <NIcon size="18" style="margin-left: 8px; color: #8c8fa8; cursor: pointer;">
+                    <InformationCircleOutline />
+                  </NIcon>
+                </template>
+                <div style="max-width: 300px; white-space: pre-wrap; font-size: 0.85rem;">{{ account.notes }}</div>
+              </NPopover>
             </div>
             <div v-if="account.institution_name" class="account-institution">
               {{ account.institution_name }}
@@ -152,9 +259,7 @@ const typeTagType: Record<string, 'info' | 'success' | 'warning' | 'error' | 'de
               </NStatistic>
             </NGridItem>
             <NGridItem>
-              <NStatistic :label="$t('accounts.form.original_balance')" :value="(account as any).effective_original_balance || '0.00'">
-                <template #prefix>$</template>
-              </NStatistic>
+              <NStatistic :label="$t('accounts.form.original_balance')" :value="formatCurrency((account as any).effective_original_balance || '0.00', account.currency_code)" />
             </NGridItem>
             <NGridItem>
               <NStatistic :label="$t('accounts.detail.term_remaining')" :value="account.term_months || 0">
@@ -162,8 +267,7 @@ const typeTagType: Record<string, 'info' | 'success' | 'warning' | 'error' | 'de
               </NStatistic>
             </NGridItem>
             <NGridItem>
-              <NStatistic :label="$t('accounts.detail.est_payment')" :value="monthlyPayment || '0.00'">
-                <template #prefix>$</template>
+              <NStatistic :label="$t('accounts.detail.est_payment')" :value="formatCurrency(monthlyPayment || '0.00', account.currency_code)">
                 <template #suffix>/mo</template>
               </NStatistic>
             </NGridItem>
@@ -177,40 +281,71 @@ const typeTagType: Record<string, 'info' | 'success' | 'warning' | 'error' | 'de
           :currency-code="account.currency_code || 'AUD'"
         />
 
-        <!-- Type metadata + recent txns -->
+        <!-- Bottom grid (Top Categories, Recent Txns, Upcoming Txns) -->
         <div class="bottom-grid">
-          <AccountTypeMetadata :type="account.type" :notes="account.notes" />
+          <!-- Top Categories -->
+          <div class="grid-col top-categories-wrapper">
+             <AccountTopCategoriesChart :data="topCategories" :currency-code="account.currency_code || 'AUD'" />
+          </div>
 
-          <!-- Recent transactions -->
-          <div class="panel recent-txns" :class="{ 'dark': isDark }">
-            <div class="panel-title" :class="{ 'dark': isDark }">{{ $t('accounts.detail.recent_txns') }}</div>
-            <div v-if="recentTxns.length === 0" class="empty-hint">
-              {{ $t('accounts.detail.no_txns') }}
+          <div class="grid-col stack-col">
+            <!-- Recent transactions -->
+            <div class="panel recent-txns" :class="{ 'dark': isDark }">
+              <div class="panel-title" :class="{ 'dark': isDark }">{{ $t('accounts.detail.recent_txns') }} (Last 10)</div>
+              <div v-if="recentTxns.length === 0" class="empty-hint">
+                {{ $t('accounts.detail.no_txns') }}
+              </div>
+              <table v-else class="txn-table" :class="{ 'dark': isDark }">
+                <thead>
+                  <tr>
+                    <th>{{ $t('common.date') }}</th>
+                    <th>{{ $t('common.description') }}</th>
+                    <th class="right">{{ $t('common.amount') }}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr v-for="txn in recentTxns" :key="txn.id">
+                    <td class="mono date-cell" :class="{ 'dark': isDark }">{{ txn.occurred_on }}</td>
+                    <td class="desc-cell" :class="{ 'dark': isDark }">{{ txn.description ?? txn.merchant_name ?? '—' }}</td>
+                    <td
+                      class="right mono"
+                      :style="{
+                        color: txn.type === 'income' ? '#18a058' : txn.type === 'expense' ? '#d03050' : '#555',
+                        fontWeight: 500,
+                      }"
+                    >
+                      {{ txn.type === 'income' ? '+' : txn.type === 'expense' ? '-' : '' }}{{ formatCurrency(txn.amount, account.currency_code) }}
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
             </div>
-            <table v-else class="txn-table" :class="{ 'dark': isDark }">
-              <thead>
-                <tr>
-                  <th>{{ $t('common.date') }}</th>
-                  <th>{{ $t('common.description') }}</th>
-                  <th class="right">{{ $t('common.amount') }}</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr v-for="txn in recentTxns" :key="txn.id">
-                  <td class="mono date-cell" :class="{ 'dark': isDark }">{{ txn.occurred_on }}</td>
-                  <td class="desc-cell" :class="{ 'dark': isDark }">{{ txn.description ?? txn.merchant_name ?? '—' }}</td>
-                  <td
-                    class="right mono"
-                    :style="{
-                      color: txn.type === 'income' ? '#18a058' : txn.type === 'expense' ? '#d03050' : '#555',
-                      fontWeight: 500,
-                    }"
-                  >
-                    {{ txn.type === 'income' ? '+' : txn.type === 'expense' ? '-' : '' }}{{ formatCurrency(txn.amount, account.currency_code) }}
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+
+            <!-- Upcoming transactions -->
+            <div class="panel upcoming-txns" :class="{ 'dark': isDark }" style="margin-top: 16px;">
+              <div class="panel-title" :class="{ 'dark': isDark }">{{ $t('accounts.detail.upcoming_txns', 'Upcoming Transactions') }}</div>
+              <div v-if="upcomingTxns.length === 0" class="empty-hint" style="padding: 24px 0; text-align: center;">
+                No upcoming transactions scheduled.
+              </div>
+              <table v-else class="txn-table" :class="{ 'dark': isDark }">
+                <thead>
+                  <tr>
+                    <th>{{ $t('common.date') }}</th>
+                    <th>{{ $t('common.description') }}</th>
+                    <th class="right">{{ $t('common.amount') }}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr v-for="txn in upcomingTxns" :key="txn.id">
+                    <td class="mono date-cell" :class="{ 'dark': isDark }">{{ txn.next_date }}</td>
+                    <td class="desc-cell" :class="{ 'dark': isDark }">{{ txn.payee }}</td>
+                    <td class="right mono" style="color: #555; font-weight: 500;">
+                      {{ formatCurrency(String(txn.amount_cents / 100), account.currency_code) }}
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </div>
@@ -237,6 +372,9 @@ const typeTagType: Record<string, 'info' | 'success' | 'warning' | 'error' | 'de
   border-bottom: 1px solid #efeff5;
   background: #fff;
   flex-shrink: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   transition: background 0.3s ease, border-color 0.3s ease;
 }
 
@@ -382,8 +520,14 @@ const typeTagType: Record<string, 'info' | 'success' | 'warning' | 'error' | 'de
 /* Bottom 2-col grid */
 .bottom-grid {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
+  grid-template-columns: 1.2fr 1fr;
   gap: 16px;
+  align-items: start;
+}
+
+.stack-col {
+  display: flex;
+  flex-direction: column;
 }
 
 /* Recent txn panel */

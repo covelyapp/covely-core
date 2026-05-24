@@ -167,7 +167,13 @@ export function createAccountsRepo() {
                 ELSE CAST(COALESCE(t.amount, 0) AS REAL)
               END
             ), 0) FROM transactions t WHERE t.account_id = a.id AND t.parent_id IS NULL AND (LOWER(a.type) != 'loan' OR COALESCE(a.opening_balance_date, '') = '' OR t.occurred_on >= a.opening_balance_date)) +
-            (SELECT COALESCE(SUM(CAST(it.amount AS REAL)), 0) FROM investment_transactions it WHERE it.account_id = a.id AND (LOWER(a.type) != 'loan' OR COALESCE(a.opening_balance_date, '') = '' OR it.occurred_on >= a.opening_balance_date))
+            (SELECT COALESCE(SUM(
+              CASE
+                WHEN it.type IN ('buy', 'withdraw') THEN -ABS(CAST(it.amount AS REAL))
+                WHEN it.type IN ('sell', 'deposit') THEN ABS(CAST(it.amount AS REAL))
+                ELSE CAST(COALESCE(it.amount, 0) AS REAL)
+              END
+            ), 0) FROM investment_transactions it WHERE it.account_id = a.id AND (LOWER(a.type) != 'loan' OR COALESCE(a.opening_balance_date, '') = '' OR it.occurred_on >= a.opening_balance_date))
           ))
         )) AS cash_balance,
         -- Market value of holdings
@@ -303,7 +309,13 @@ export function createAccountsRepo() {
                 ELSE CAST(COALESCE(t.amount, 0) AS REAL)
               END
             ), 0) FROM transactions t WHERE t.account_id = a.id AND t.parent_id IS NULL AND (LOWER(a.type) != 'loan' OR COALESCE(a.opening_balance_date, '') = '' OR t.occurred_on >= a.opening_balance_date)) +
-            (SELECT COALESCE(SUM(CAST(it.amount AS REAL)), 0) FROM investment_transactions it WHERE it.account_id = a.id AND (LOWER(a.type) != 'loan' OR COALESCE(a.opening_balance_date, '') = '' OR it.occurred_on >= a.opening_balance_date))
+            (SELECT COALESCE(SUM(
+              CASE
+                WHEN it.type IN ('buy', 'withdraw') THEN -ABS(CAST(it.amount AS REAL))
+                WHEN it.type IN ('sell', 'deposit') THEN ABS(CAST(it.amount AS REAL))
+                ELSE CAST(COALESCE(it.amount, 0) AS REAL)
+              END
+            ), 0) FROM investment_transactions it WHERE it.account_id = a.id AND (LOWER(a.type) != 'loan' OR COALESCE(a.opening_balance_date, '') = '' OR it.occurred_on >= a.opening_balance_date))
           ))
         )) AS cash_balance,
         -- Market value of holdings
@@ -373,7 +385,11 @@ export function createAccountsRepo() {
           id AS tid,
           occurred_on, 
           created_at,
-          CAST(amount AS REAL) AS delta
+          CASE
+            WHEN type IN ('buy', 'withdraw') THEN -ABS(CAST(amount AS REAL))
+            WHEN type IN ('sell', 'deposit') THEN ABS(CAST(amount AS REAL))
+            ELSE CAST(amount AS REAL)
+          END AS delta
         FROM investment_transactions
         WHERE account_id = ?3 AND (?4 IS NULL OR occurred_on >= ?4)
       )

@@ -14,12 +14,14 @@ import { createRecurringRepo, type RecurringPattern, type RecurringCandidate } f
 import { createRecurringService } from '@/services/recurringService'
 import { useFormatting } from '@/services/formattingService'
 import { useNavigation } from '@/composables/useNavigation'
+import { usePreferences } from '@/composables/usePreferences'
 import RecurringCalendar from './RecurringCalendar.vue'
 
 const { t } = useI18n()
 const message = useMessage()
 const { formatCurrency } = useFormatting()
 const { recurringTab } = useNavigation()
+const { preferences } = usePreferences()
 const repo = createRecurringRepo()
 const service = createRecurringService()
 
@@ -256,7 +258,7 @@ onMounted(loadData)
         </NFormItem>
         <NFormItem :label="t('recurring.form.amount')">
           <NInputNumber v-model:value="editingPattern.amount_cents" :show-button="false">
-             <template #prefix>$</template>
+             <template #prefix>{{ preferences.currency }}</template>
           </NInputNumber>
           <NText depth="3" style="margin-left: 8px">cents</NText>
         </NFormItem>

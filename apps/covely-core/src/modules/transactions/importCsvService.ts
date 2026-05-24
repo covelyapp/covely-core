@@ -54,6 +54,8 @@ export interface ParsedCsvRow {
   raw: Record<string, any>
   mapped?: Partial<Transaction> & { category_name?: string | null }
   mappedInvestment?: MappedInvestment
+  isOpeningBalance?: boolean
+  mappedOpeningBalance?: { date: string, amount: string }
   isInvestment?: boolean
   isValid: boolean
   errors: string[]
@@ -287,6 +289,15 @@ export async function parseAndPreviewCsv(options: ParseCsvOptions): Promise<Prev
 
     if (resultRow.errors.length === 0 && occurred_on && amount !== null && description) {
       resultRow.isValid = true
+
+      if (description.toLowerCase() === 'opening balance') {
+        resultRow.isOpeningBalance = true
+        resultRow.mappedOpeningBalance = { date: occurred_on, amount }
+        resultRow.hash = `${options.accountId}|${occurred_on}|${amount}|OPENING_BALANCE`
+        validCount++
+        parsedRows.push(resultRow)
+        continue
+      }
       
       let type: TransactionType = new Big(amount).gte(0) ? 'income' : 'expense'
       if (account.type === 'loan' && type === 'income') {
@@ -392,7 +403,7 @@ export async function commitImport(
   if (!account) throw new Error('Account not found')
 
   // Expecting validRows to filter out user-rejected rows (e.g., fuzzy dupes if skipped)
-  const validRows = previewResult.parsedRows.filter(r => r.isValid && !r.isDuplicate && !r.isDuplicateFuzzy && (r.mapped || r.mappedInvestment))
+  const validRows = previewResult.parsedRows.filter(r => r.isValid && !r.isDuplicate && !r.isDuplicateFuzzy && (r.mapped || r.mappedInvestment || r.isOpeningBalance))
 
   if (validRows.length === 0) {
     return {
@@ -414,9 +425,30 @@ export async function commitImport(
 
   const now = new Date().toISOString()
   
-  // Split rows into standard vs investment
-  const standardRows = validRows.filter(r => r.mapped && !r.mappedInvestment)
-  const investmentRows = validRows.filter(r => !!r.mappedInvestment)
+  // Split rows into standard vs investment vs opening balance
+  const openingBalanceRows = validRows.filter(r => r.isOpeningBalance)
+  const standardRows = validRows.filter(r => r.mapped && !r.mappedInvestment && !r.isOpeningBalance)
+  const investmentRows = validRows.filter(r => !!r.mappedInvestment && !r.isOpeningBalance)
+
+  if (openingBalanceRows.length > 0) {
+    const ob = openingBalanceRows[0]
+    if (ob.mappedOpeningBalance) {
+      await accountsRepo.update(accountId, {
+        name: account.name,
+        type: account.type,
+        classification: account.classification,
+        currency_code: account.currency_code,
+        opening_balance: ob.mappedOpeningBalance.amount,
+        opening_balance_date: ob.mappedOpeningBalance.date,
+        interest_rate: account.interest_rate,
+        rate_type: account.rate_type,
+        term_months: account.term_months,
+        original_balance: account.original_balance,
+        institution_name: account.institution_name,
+        notes: account.notes
+      })
+    }
+  }
 
   const txnsToInsert: Transaction[] = standardRows.map(r => {
     const m = r.mapped!

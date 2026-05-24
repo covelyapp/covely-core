@@ -124,4 +124,33 @@ L[Checking Account]
     expect(row.mapped?.type).toBe('transfer')
     expect(row.mapped?.category_id).toBeNull()
   })
+
+  it('should detect Opening Balance and flag it accordingly instead of standard transaction', async () => {
+    const rawQifText = `!Type:Bank
+D18/07'2025
+T0.00
+CX
+POpening Balance
+L[T Zopa]
+^
+`
+    const result = await parseAndPreviewQif({
+      accountId: 'acc-1',
+      fileName: 'bank.qif',
+      rawQifText,
+      dateFormat: 'DD/MM/YYYY',
+      skipDuplicates: true,
+      skipFuzzyDuplicates: false,
+    })
+
+    expect(result.totalCount).toBe(1)
+    expect(result.validCount).toBe(1)
+    
+    const row = result.parsedRows[0]
+    expect(row.isValid).toBe(true)
+    expect(row.isOpeningBalance).toBe(true)
+    expect(row.mappedOpeningBalance?.date).toBe('2025-07-18')
+    expect(row.mappedOpeningBalance?.amount).toBe('0.0000')
+    expect(row.mapped).toBeUndefined()
+  })
 })

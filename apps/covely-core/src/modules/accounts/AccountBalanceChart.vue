@@ -4,6 +4,8 @@ import * as echarts from 'echarts/core'
 import { LineChart } from 'echarts/charts'
 import { GridComponent, TooltipComponent, MarkLineComponent } from 'echarts/components'
 import { CanvasRenderer } from 'echarts/renderers'
+import { useFormatting } from '@/services/formattingService'
+import { usePreferences } from '@/composables/usePreferences'
 
 echarts.use([LineChart, GridComponent, TooltipComponent, MarkLineComponent, CanvasRenderer])
 
@@ -21,12 +23,11 @@ const areaColor = props.classification === 'asset'
   ? ['rgba(24,160,88,0.20)', 'rgba(24,160,88,0.02)']
   : ['rgba(208,48,80,0.18)', 'rgba(208,48,80,0.02)']
 
-function fmtAUD(dollars: number) {
-  return dollars.toLocaleString('en-AU', {
-    style: 'currency',
-    currency: props.currencyCode || 'AUD',
-    minimumFractionDigits: 0,
-  })
+const { formatCurrency } = useFormatting()
+const { locale } = usePreferences()
+
+function fmt(dollars: number) {
+  return formatCurrency(dollars, props.currencyCode)
 }
 
 function buildOption() {
@@ -39,7 +40,7 @@ function buildOption() {
       trigger: 'axis',
       formatter(params: any[]) {
         const p = params[0]
-        return `<strong>${p.axisValue}</strong><br/>${p.marker}Balance: <strong>${fmtAUD(p.data)}</strong>`
+        return `<strong>${p.axisValue}</strong><br/>${p.marker}Balance: <strong>${fmt(p.data)}</strong>`
       },
     },
     grid: { top: 12, right: 16, bottom: 36, left: 16, containLabel: true },
@@ -62,10 +63,12 @@ function buildOption() {
         color: '#9ca3af',
         fontSize: 11,
         formatter: (v: number) => {
-          const abs = Math.abs(v)
-          if (abs >= 1000000) return `$${(v / 1000000).toFixed(1)}m`
-          if (abs >= 1000) return `$${(v / 1000).toFixed(0)}k`
-          return `$${v.toFixed(0)}`
+          return new Intl.NumberFormat(locale.value, {
+            style: 'currency',
+            currency: props.currencyCode || 'AUD',
+            notation: 'compact',
+            maximumFractionDigits: 1
+          }).format(v)
         },
       },
       splitLine: { lineStyle: { color: '#f3f4f6', type: 'dashed' } },
@@ -89,7 +92,7 @@ function buildOption() {
         markLine: {
           silent: true,
           lineStyle: { color: '#e5e7eb', type: 'dashed' },
-          data: [{ yAxis: 0, label: { formatter: '$0', position: 'insideEndTop', color: '#9ca3af', fontSize: 10 } }],
+          data: [{ yAxis: 0, label: { formatter: '0', position: 'insideEndTop', color: '#9ca3af', fontSize: 10 } }],
         },
       },
     ],

@@ -228,7 +228,8 @@
       "term_remaining": "残期間",
       "est_payment": "推定支払額",
       "recent_txns": "最近の取引",
-      "no_txns": "取引が見つかりませんでした。"
+      "no_txns": "取引が見つかりませんでした。",
+      "upcoming_txns": "今後の取引"
     },
     "validation": {
       "name_req": "口座名は必須です",
@@ -282,7 +283,8 @@
       "items_selected": "{count}件選択中",
       "item_selected": "{count}件選択中",
       "save_changes": "変更を保存",
-      "confirm_transfer": "振替を確定"
+      "confirm_transfer": "振替を確定",
+      "split": "分割"
     },
     "columns": {
       "date": "日付",
